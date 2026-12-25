@@ -1,0 +1,403 @@
+{
+  "updated_at_ist": "25 Dec 2026, 03:00 PM IST",
+  "edition_slot": "3:00 PM IST Edition (Overnight bundled at 6:00 AM)",
+  "edition_date": "Friday, 25 December 2026",
+  "articles": [
+    {
+      "id": "w1",
+      "sector": "world",
+      "isLead": true,
+      "isPulse": true,
+      "title": "China warns of countermeasures as US moves to tighten AI chip export controls",
+      "summary": "Beijing accused Washington of weaponising trade as President Donald Trump prepares to sign legislation imposing stricter restrictions on AI chip exports to China. While the US and China extended their broader trade truce to July, Beijing is also weighing curbs on rare earth exports.",
+      "source": "Al Jazeera / Reuters",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "3 min read",
+      "url": "https://www.aljazeera.com/"
+    },
+    {
+      "id": "w2",
+      "sector": "world",
+      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "summary": "Severe flooding across Kinshasa has claimed at least 115 lives and damaged homes across thousands of households, prompting urgent humanitarian and municipal rescue operations.",
+      "source": "Al Jazeera",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.aljazeera.com/"
+    },
+    {
+      "id": "w3",
+      "sector": "world",
+      "title": "Japan approves record $82.8 billion defense budget and boosts US troop support",
+      "summary": "Tokyo approved a record $82.8 billion defense budget focused on drones and stealth strike capabilities, alongside a record $10.25 billion five-year spending commitment supporting US forces stationed in Japan.",
+      "source": "The Hindu / Al Jazeera",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/"
+    },
+    {
+      "id": "w4",
+      "sector": "world",
+      "title": "Russia launches strikes across Ukraine hours before Christmas ceasefire",
+      "summary": "Moscow carried out fresh strikes across Ukraine just hours before a proposed Christmas truce took effect, underscoring fragile conditions on the front lines.",
+      "source": "Reuters / Al Jazeera",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.aljazeera.com/"
+    },
+    {
+      "id": "i1",
+      "sector": "india",
+      "isPulse": true,
+      "title": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
+      "summary": "Exercising its extraordinary constitutional powers under Article 142 to deliver complete justice, the Supreme Court ordered the appointment of a Scheduled Caste woman candidate as a Delhi district judge.",
+      "source": "The Hindu",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/latest-news/"
+    },
+    {
+      "id": "i2",
+      "sector": "india",
+      "title": "Lok Sabha clears three GST Bills removing tax officers’ arrest powers and raising prosecution ceiling",
+      "summary": "Parliament’s lower house passed three GST amendment Bills aimed at reducing compliance costs and easing business operations by removing officers’ arrest powers and raising the threshold for prosecution.",
+      "source": "The Hindu",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "3 min read",
+      "url": "https://www.thehindu.com/business/Economy/"
+    },
+    {
+      "id": "i3",
+      "sector": "india",
+      "title": "PM Surya Ghar covers 75 lakh households as rooftop solar subsidy payout tops ₹39,522 crore",
+      "summary": "India’s flagship residential rooftop solar scheme has reached 75 lakh households nationwide, with cumulative government subsidy disbursements crossing ₹39,522 crore.",
+      "source": "The Hindu",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/"
+    },
+    {
+      "id": "i4",
+      "sector": "india",
+      "title": "President Murmu, VP Radhakrishnan and PM Modi honour Atal Bihari Vajpayee on birth anniversary",
+      "summary": "Top national leaders paid floral tributes to former Prime Minister Atal Bihari Vajpayee on his birth anniversary, observed across India as Good Governance Day.",
+      "source": "The Hindu",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/latest-news/"
+    },
+    {
+      "id": "k1",
+      "sector": "karnataka",
+      "isPulse": true,
+      "title": "Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple",
+      "summary": "A section of a five-century-old historic structure collapsed within the Virupaksha temple complex at the UNESCO World Heritage site in Hampi, drawing renewed attention to monument conservation.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/"
+    },
+    {
+      "id": "k2",
+      "sector": "karnataka",
+      "title": "20,300 police personnel and 2,201 CCTV cameras for Bengaluru New Year; Namma Metro extended till 3 a.m.",
+      "summary": "Bengaluru Police announced heavy New Year’s Eve security featuring 112 watchtowers and 41 drones, while Namma Metro confirmed extended late-night operations until 3 a.m. for commuters.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/"
+    },
+    {
+      "id": "k3",
+      "sector": "karnataka",
+      "title": "KEA introduces digital certificates for KSET qualifiers and schedules CET-2027 for April 16–17",
+      "summary": "The Karnataka Examinations Authority rolled out digital qualification certificates for KSET candidates and confirmed that Karnataka CET-2027 will be conducted on April 16 and 17.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/"
+    },
+    {
+      "id": "k4",
+      "sector": "karnataka",
+      "title": "Karnataka reviews Aero India 2027 preparations in Bengaluru; Airport Road traffic upgrades ordered",
+      "summary": "Greater Bengaluru Development Minister Krishna Byre Gowda inspected key junctions along Airport Road and directed targeted traffic improvements ahead of Aero India 2027.",
+      "source": "The Hindu — Bengaluru",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/cities/bangalore/"
+    },
+    {
+      "id": "k5",
+      "sector": "karnataka",
+      "title": "Civic body to extend footpath encroachment drive to all 12 zones in Hubballi-Dharwad",
+      "summary": "The Hubballi-Dharwad municipal administration is expanding its pedestrian safety and footpath clearance campaign across all 12 urban zones.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/"
+    },
+    {
+      "id": "ca1",
+      "sector": "current_affairs",
+      "isCurrentAffairs": true,
+      "title": "Polity & Judiciary: Supreme Court invokes Article 142 for Delhi District Judge appointment",
+      "summary": "The Supreme Court exercised Article 142 of the Indian Constitution to appoint a Scheduled Caste woman as a Delhi district judge, reinforcing the court’s plenary power to ensure complete justice.",
+      "keyFact": "Article 142 empowers the Supreme Court to pass any decree or order necessary for doing \"complete justice\" in any matter pending before it.",
+      "source": "The Hindu · India Polity",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/latest-news/"
+    },
+    {
+      "id": "ca2",
+      "sector": "current_affairs",
+      "isCurrentAffairs": true,
+      "title": "Indian Economy: Direct tax receipts hit ₹19.07 lakh crore; PLI creates 15.11 lakh jobs",
+      "summary": "Net direct tax collections rose 12.16% year-on-year to ₹19.07 lakh crore by December 17 in FY27, while Production-Linked Incentive (PLI) schemes have attracted ₹2.82 lakh crore in investment and generated 15.11 lakh jobs.",
+      "keyFact": "FY27 net direct tax (till Dec 17): ₹19.07 lakh cr (+12.16% YoY) · PLI investment: ₹2.82 lakh cr · PLI jobs: 15.11 lakh.",
+      "source": "Economic Times · Economy",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://m.economictimes.com/news/economy/finance/indias-net-direct-tax-collections-rise-1216-to-1907-lakh-crore-in-fy27/articleshow/136848003.cms"
+    },
+    {
+      "id": "ca3",
+      "sector": "current_affairs",
+      "isCurrentAffairs": true,
+      "title": "Karnataka State Affairs: KEA digital KSET certificates, CET-2027 dates & voluntary Mines OTS",
+      "summary": "Karnataka Examinations Authority introduced digital certificates for KSET qualifiers and set CET-2027 for April 16–17. Separately, the Karnataka Mines Division clarified that its One Time Settlement (OTS) scheme is voluntary and quarry leases will not be cancelled for non-participation.",
+      "keyFact": "Karnataka CET-2027: April 16–17 · KSET certificates digitized by KEA · Mysuru DC directive: banks cannot cite low CIBIL scores to deny government scheme loans.",
+      "source": "The Hindu · Karnataka",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/"
+    },
+    {
+      "id": "ca4",
+      "sector": "current_affairs",
+      "isCurrentAffairs": true,
+      "title": "Energy & Infrastructure: PM Surya Ghar crosses 75 lakh homes; 4 coal gasification projects cleared",
+      "summary": "PM Surya Ghar subsidies have topped ₹39,522 crore across 75 lakh households, while the Centre approved four projects under the ₹37,500-crore coal gasification scheme and confirmed coal stocks at thermal plants rose to 25.1 MT.",
+      "keyFact": "PM Surya Ghar: 75 lakh households, ₹39,522 cr subsidy · Coal gasification outlay: ₹37,500 cr (4 projects approved).",
+      "source": "The Hindu · Schemes",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/"
+    },
+    {
+      "id": "ca5",
+      "sector": "current_affairs",
+      "isCurrentAffairs": true,
+      "title": "Financial Regulation: SEBI scraps FPI Additional Disclosure Framework; RBI notes broadening food inflation",
+      "summary": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors originally introduced in August 2023. Meanwhile, the RBI flagged broadening food price pressures across Indian states.",
+      "keyFact": "SEBI 216th Board meeting scrapped the Aug 2023 FPI Additional Disclosure Framework (ADF) · India also agreed to allow 15 EU bank branches over 4 years under FTA.",
+      "source": "The Hindu · Banking & Markets",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/"
+    },
+    {
+      "id": "b1",
+      "sector": "business",
+      "isPulse": true,
+      "title": "India’s net direct tax collections rise 12.16% to ₹19.07 lakh crore in FY27",
+      "summary": "Gross direct tax collections grew 13.91% to ₹22.80 lakh crore as of December 17, 2026, led by strong advance corporate tax receipts of ₹7.09 lakh crore and securities transaction tax collections of ₹62,194.90 crore.",
+      "source": "Economic Times",
+      "publishedAt": "18 Dec 2026",
+      "readTime": "3 min read",
+      "url": "https://m.economictimes.com/news/economy/finance/indias-net-direct-tax-collections-rise-1216-to-1907-lakh-crore-in-fy27/articleshow/136848003.cms"
+    },
+    {
+      "id": "b2",
+      "sector": "business",
+      "title": "India’s net FDI climbs to $9.6 billion in April–October as FPI inflows gather pace",
+      "summary": "Foreign direct investment into India strengthened to $9.6 billion during the April–October period alongside accelerating foreign portfolio investment inflows.",
+      "source": "The Hindu Business",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/"
+    },
+    {
+      "id": "b3",
+      "sector": "business",
+      "title": "Banking cyberattacks mount as Bank of India and CSB Bank report security breaches",
+      "summary": "Bank of India temporarily suspended select fund transfer and beneficiary addition features across internet banking platforms while conducting a security assessment following cyber incidents.",
+      "source": "The Hindu Business",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/"
+    },
+    {
+      "id": "b4",
+      "sector": "business",
+      "title": "Bank loan write-offs fall to five-year low of ₹1.36 lakh crore in 2025–26 as recoveries rise",
+      "summary": "Improved asset quality and stronger recovery efforts pushed Indian bank loan write-offs down to a five-year low of ₹1.36 lakh crore during FY 2025–26.",
+      "source": "The Hindu Business",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/"
+    },
+    {
+      "id": "t1",
+      "sector": "tech",
+      "isPulse": true,
+      "title": "OpenAI’s Sam Altman urges stronger US federal oversight as AI reaches a turning point",
+      "summary": "Calling for a dedicated US federal agency to oversee AI safety, Sam Altman warned that frontier models have reached a pivotal moment requiring clear national governance frameworks.",
+      "source": "ET Enterprise AI",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "3 min read",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news"
+    },
+    {
+      "id": "t2",
+      "sector": "tech",
+      "title": "SK Hynix commits $10 billion investment in AI and semiconductors",
+      "summary": "South Korean memory giant SK Hynix unveiled a $10 billion investment plan targeting next-generation AI accelerators and high-bandwidth semiconductor capacity.",
+      "source": "ET Enterprise AI",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news"
+    },
+    {
+      "id": "t3",
+      "sector": "tech",
+      "title": "Tata Group building enterprise cyber shield as AI-driven threats increase, says N. Chandrasekaran",
+      "summary": "Tata Sons chairman N. Chandrasekaran outlined plans to fortify group-wide cyber defenses as AI tools lower the cost and complexity of coordinated enterprise cyberattacks.",
+      "source": "ET Enterprise AI",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news"
+    },
+    {
+      "id": "t4",
+      "sector": "tech",
+      "title": "Indian enterprises ramp up AI adoption, though only 13% achieve advanced maturity: PwC",
+      "summary": "A new PwC study finds rapid enterprise experimentation with generative and agentic AI across India, while noting that governance and production scaling remain bottlenecks for most firms.",
+      "source": "ET Enterprise AI",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://enterpriseai.economictimes.indiatimes.com/news"
+    },
+    {
+      "id": "sc1",
+      "sector": "science",
+      "title": "Newly discovered star S301 racing around Milky Way’s black hole puts Einstein’s gravity to the test",
+      "summary": "Astronomers tracking star S301 near Sagittarius A* found its closest orbital approach shifts by roughly 2 degrees every orbit, creating an unprecedented laboratory to probe Einstein’s general relativity.",
+      "source": "ScienceDaily",
+      "publishedAt": "23 Dec 2026",
+      "readTime": "3 min read",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm"
+    },
+    {
+      "id": "sc2",
+      "sector": "science",
+      "title": "NASA’s Roman Space Telescope images Orion Nebula among 2026’s standout physics milestones",
+      "summary": "Fresh imagery from NASA’s newest Roman Space Telescope leads physicists’ year-end highlights alongside advances in dark matter detection and AI-assisted theoretical physics.",
+      "source": "The Wire Science",
+      "publishedAt": "07 Dec 2026",
+      "readTime": "3 min read",
+      "url": "https://m.thewire.in/science/the-years-top-science-stories-physicists-highlight-strides-and-surprises-in-2026"
+    },
+    {
+      "id": "sc3",
+      "sector": "science",
+      "title": "NASA’s Europa Clipper completes December Earth gravity-assist flyby en route to Jupiter",
+      "summary": "The Jupiter-bound spacecraft swung past Earth to harness our planet’s gravity for added velocity, staying on track for its scheduled 2030 arrival at Jupiter’s icy moon Europa.",
+      "source": "NASA JPL",
+      "publishedAt": "01 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.jpl.nasa.gov/videos/whats-up-december-2026-skywatching-tips-from-nasa/"
+    },
+    {
+      "id": "sc4",
+      "sector": "science",
+      "title": "Bengaluru to host International Women’s Midlife Health Conference on Karnataka’s health policy",
+      "summary": "Medical specialists and policymakers are convening in Bengaluru to examine Karnataka’s women’s health initiatives and preventive care frameworks for midlife wellness.",
+      "source": "The Hindu — Bengaluru",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/cities/bangalore/"
+    },
+    {
+      "id": "sp1",
+      "sector": "sports",
+      "title": "Ishan Kishan’s match-winning 82 powers India past Sri Lanka as India marks 2,000th international match",
+      "summary": "Defending 192, India restricted Sri Lanka to 161/7 in the second T20I while becoming only the third men’s cricket team after England and Australia to complete 2,000 international matches.",
+      "source": "ANI Sports",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.aninews.in/news/sports/cricket/back-is-fine-ishan-kishan-addresses-fitness-concerns-after-match-winning-82-against-sri-lanka-in-second-t20i20261225113321/"
+    },
+    {
+      "id": "sp2",
+      "sector": "sports",
+      "title": "Cristiano Ronaldo scores as Al-Nassr beats Al-Ahli 3–1 to lift Saudi Super Cup",
+      "summary": "Cristiano Ronaldo found the net in Al-Nassr’s 3–1 final triumph over Al-Ahli, moving closer to the historic 1,000 career goals milestone.",
+      "source": "Al Jazeera Sports",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.aljazeera.com/"
+    },
+    {
+      "id": "sp3",
+      "sector": "sports",
+      "title": "Boxing Day Test: South Africa faces tough challenge against England at Centurion",
+      "summary": "Following defeat at the Wanderers, hosts South Africa head into SuperSport Park under pressure to level the Test series against an in-form England side.",
+      "source": "ANI Sports",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.aninews.in/news/sports/cricket/back-is-fine-ishan-kishan-addresses-fitness-concerns-after-match-winning-82-against-sri-lanka-in-second-t20i20261225113321/"
+    },
+    {
+      "id": "sp4",
+      "sector": "sports",
+      "title": "IND-W vs SA-W T20I series: India Women look to fine-tune combinations and keep momentum",
+      "summary": "India’s women’s squad aims to build on recent form and test squad depth across the ongoing T20I series against South Africa.",
+      "source": "The Hindu Sport",
+      "publishedAt": "25 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/latest-news/"
+    },
+    {
+      "id": "c1",
+      "sector": "culture",
+      "title": "Madhuri Dixit moves Delhi High Court over AI-generated deepfake audio and video clips",
+      "summary": "The actor approached the Delhi High Court seeking legal protection of her personality rights against unauthorized AI-generated deepfake videos and synthetic audio clips.",
+      "source": "Hindustan Times",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.hindustantimes.com/htcity/2026-rewind-bollywood-s-biggest-controversies-101798092998507.html"
+    },
+    {
+      "id": "c2",
+      "sector": "culture",
+      "title": "Two plays at Bengaluru’s Ranga Shankara revisit enduring questions from The Mahabharata",
+      "summary": "Bengaluru’s premier theatre venue is staging two contemporary interpretations that examine ethics, duty, and memory through the lens of the epic.",
+      "source": "The Hindu — Bengaluru",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/cities/bangalore/"
+    },
+    {
+      "id": "c3",
+      "sector": "culture",
+      "title": "1ShanthiRoad Studio/Gallery in Bengaluru’s Shanti Nagar prepares to mark 25 years",
+      "summary": "One of Bengaluru’s most influential independent contemporary art spaces is gearing up to celebrate a quarter-century of exhibitions, residencies, and community dialogues.",
+      "source": "The Hindu — Bengaluru",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/cities/bangalore/"
+    },
+    {
+      "id": "c4",
+      "sector": "culture",
+      "title": "Freedom at Midnight 2 leads 2026’s standout Indian OTT series picks",
+      "summary": "Critics’ year-end streaming roundups spotlight historical drama Freedom at Midnight 2 alongside notable documentary and drama releases across Indian platforms.",
+      "source": "The Indian Express",
+      "publishedAt": "24 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://indianexpress.com/section/entertainment/"
+    }
+  ]
+}
