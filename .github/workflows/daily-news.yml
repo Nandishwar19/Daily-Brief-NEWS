@@ -4,7 +4,8 @@ on:
   schedule:
     # Runs every 3 hours from 6:00 AM to 6:00 PM IST (6 AM, 9 AM, 12 PM, 3 PM, 6 PM)
     # Quiet overnight; night news is delivered at 6:00 AM IST
-    - cron: '30 0,3,6,9,12 * * *'
+   - cron: '30 0,2,4,6,8,10,12,14,16,17 * * *'
+
   workflow_dispatch:
 
 permissions:
