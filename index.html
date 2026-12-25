@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Morning Brief — World, India &amp; Karnataka Daily Edition</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Newsreader', 'Iowan Old Style', 'Georgia', 'serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+          },
+          colors: {
+            paper: '#FAF9F6',
+            ink: '#141413',
+            slatewarm: '#52504B',
+            muted: '#7A7770',
+            hairline: '#E6E4DF',
+            petrol: {
+              DEFAULT: '#0F4C5C',
+              light: '#EDF5F7',
+              dark: '#0B3945',
+            },
+            ambered: {
+              DEFAULT: '#9A3412',
+              bg: '#FFF9F0',
+              border: '#F3DFC1',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #141413;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .editorial-card {
+      background: #FFFFFF;
+      border: 1px solid #E6E4DF;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .editorial-card:hover {
+      transform: translateY(-2px);
+      border-color: #D2CFC7;
+      box-shadow: 0 10px 26px -14px rgba(20, 20, 19, 0.14);
+    }
+    .double-rule {
+      border-top: 2px solid #141413;
+      border-bottom: 1px solid #D6D3CD;
+      height: 5px;
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .line-clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="font-sans min-h-screen flex flex-col selection:bg-petrol-light selection:text-petrol">
+
+  <!-- Top Utility Strip -->
+  <div class="bg-white border-b border-hairline text-xs text-slatewarm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="inline-flex items-center gap-1.5 font-medium text-ink truncate">
+          <span class="w-2 h-2 rounded-full bg-emerald-600 shrink-0"></span>
+          <span id="editionDateLabel">Friday, 25 December 2026</span>
+        </span>
+        <span class="hidden sm:inline text-hairline">|</span>
+        <span id="refreshCountdown" class="hidden sm:inline text-muted truncate">Next refresh in --</span>
+      </div>
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <button id="openDeployGuideBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-hairline bg-paper hover:bg-petrol-light hover:border-petrol/30 hover:text-petrol font-medium transition-colors">
+          <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+          <span>GitHub Setup</span>
+        </button>
+        <button id="headerSavedBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-hairline bg-white hover:border-ink/30 text-ink font-medium transition-colors">
+          <i data-lucide="bookmark" class="w-3.5 h-3.5 text-petrol"></i>
+          <span>Saved</span>
+          <span id="headerSavedCount" class="px-1.5 py-0.2 rounded-full bg-petrol-light text-petrol text-[11px] font-semibold">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Editorial Masthead -->
+  <header class="bg-white pt-6 pb-5 sm:pt-8 sm:pb-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.22em] text-petrol font-semibold mb-1.5">Personal Daily Briefing · Refreshes Every 3h (6 AM – 6 PM IST) · Overnight at 6 AM</p>
+          <h1 id="mastheadTitle" class="font-serif text-3xl sm:text-5xl font-semibold tracking-tight text-ink leading-none">
+            The Morning Brief
+          </h1>
+          <p class="mt-2 text-sm text-slatewarm">
+            World · India · Karnataka · Current Affairs · Business · Tech &amp; AI · Science · Sports · Culture
+          </p>
+        </div>
+
+        <!-- Crisp Search Bar -->
+        <div class="w-full md:w-80">
+          <label for="searchInput" class="sr-only">Search headlines</label>
+          <div class="relative flex items-center">
+            <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 pointer-events-none"></i>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search topics, Karnataka, AI, RBI..."
+              class="w-full pl-10 pr-9 py-2.5 text-sm bg-paper border border-hairline rounded-full text-ink placeholder:text-muted focus:outline-none focus:bg-white focus:border-petrol focus:ring-2 focus:ring-petrol/15 transition-all"
+            />
+            <button id="clearSearchBtn" type="button" aria-label="Clear search" class="hidden absolute right-3 text-muted hover:text-ink p-0.5 rounded-full">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="double-rule mt-5"></div>
+    </div>
+  </header>
+
+  <!-- Sticky Sector Navigation -->
+  <nav aria-label="News sectors" class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="sectorTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2.5">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9">
+
+    <!-- Status / Filter Banner (when searching or live-loaded) -->
+    <div id="statusBar" class="mb-6 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
+      <div class="flex items-center gap-2">
+        <span id="feedStatusDot" class="w-1.5 h-1.5 rounded-full bg-petrol"></span>
+        <span id="feedStatusText">Edition loaded · Updated 6:00 AM IST · 38 curated stories across 9 sectors</span>
+      </div>
+      <div id="searchSummary" class="hidden items-center gap-2 text-ink font-medium">
+        <span id="searchSummaryText"></span>
+        <button id="resetFiltersBtn" type="button" class="text-petrol hover:underline font-semibold">Reset</button>
+      </div>
+    </div>
+
+    <!-- All Sectors Hero (Lead + Morning Pulse + Current Affairs Spotlight) -->
+    <section id="heroSection" class="mb-10 space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Lead Story (7 cols) -->
+        <div id="leadStoryContainer" class="lg:col-span-7 flex"></div>
+
+        <!-- Morning Pulse Quick-Scan (5 cols) -->
+        <aside class="lg:col-span-5 bg-white border border-hairline rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-hairline">
+              <div class="flex items-center gap-2">
+                <span id="pulseIconWrap" class="inline-flex"><i data-lucide="sunrise" class="w-4 h-4 text-petrol"></i></span>
+                <h2 id="pulseHeading" class="text-xs font-bold uppercase tracking-[0.16em] text-ink">Morning Pulse · 2-Min Scan</h2>
+              </div>
+              <span class="text-[11px] text-muted">Top 5 Today</span>
+            </div>
+            <ol id="pulseList" class="divide-y divide-hairline"></ol>
+          </div>
+          <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs text-muted">
+            <span>Click any headline for quick brief</span>
+            <button id="jumpToKarnatakaBtn" type="button" class="font-semibold text-petrol hover:underline inline-flex items-center gap-1">
+              <span>Karnataka Desk</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Current Affairs Spotlight Band (India & Karnataka) -->
+      <div class="rounded-2xl border border-ambered-border bg-ambered-bg p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-ambered-border/80">
+          <div class="flex items-center gap-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-white border border-ambered-border text-ambered">
+              <i data-lucide="book-open-check" class="w-4 h-4"></i>
+            </span>
+            <div>
+              <h2 class="font-serif text-xl font-semibold text-ink leading-tight">Current Affairs — India &amp; Karnataka</h2>
+              <p class="text-xs text-slatewarm">Key policy, constitutional, economic &amp; state updates for daily awareness</p>
+            </div>
+          </div>
+          <button id="viewAllCurrentAffairsBtn" type="button" class="self-start sm:self-auto inline-flex items-center gap-1.5 text-xs font-semibold text-ambered hover:underline">
+            <span>View all Current Affairs</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+        <div id="caSpotlightGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- Section Header for Grid -->
+    <div id="gridHeader" class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5 pb-3 border-b border-hairline">
+      <div>
+        <h2 id="gridTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-ink">All Sectors</h2>
+        <p id="gridSubtitle" class="text-sm text-slatewarm mt-0.5">Fresh verified reporting across global, national, and Karnataka desks.</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <span id="storyCountBadge" class="text-xs font-medium px-3 py-1 rounded-full bg-white border border-hairline text-slatewarm">0 stories</span>
+        <button id="clearSavedBtn" type="button" class="hidden text-xs font-semibold px-3 py-1 rounded-full border border-red-200 bg-red-50 text-red-700 hover:bg-red-100 transition-colors">
+          Clear Saved
+        </button>
+      </div>
+    </div>
+
+    <!-- Confirm Clear Saved Inline Banner -->
+    <div id="confirmClearBar" class="hidden mb-5 p-3.5 rounded-xl bg-red-50 border border-red-200 flex flex-wrap items-center justify-between gap-3 text-sm">
+      <span class="text-red-900 font-medium">Remove all bookmarked stories from this browser?</span>
+      <div class="flex items-center gap-2">
+        <button id="cancelClearSavedBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white border border-hairline text-xs font-semibold text-ink hover:bg-paper">Cancel</button>
+        <button id="confirmClearSavedBtn" type="button" class="px-3 py-1.5 rounded-lg bg-red-700 text-white text-xs font-semibold hover:bg-red-800">Yes, clear all</button>
+      </div>
+    </div>
+
+    <!-- Articles Grid -->
+    <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden py-16 text-center bg-white border border-hairline rounded-2xl px-6">
+      <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-paper border border-hairline flex items-center justify-center text-muted">
+        <i data-lucide="newspaper" class="w-5 h-5"></i>
+      </div>
+      <h3 id="emptyTitle" class="font-serif text-xl font-semibold text-ink">No matching stories</h3>
+      <p id="emptyDesc" class="text-sm text-slatewarm mt-1 max-w-md mx-auto">Try clearing your search or switching to another sector.</p>
+      <button id="emptyResetBtn" type="button" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-petrol text-white text-xs font-semibold hover:bg-petrol-dark transition-colors">
+        Back to All Sectors
+      </button>
+    </div>
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="mt-12 bg-white border-t border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+      <div class="flex items-center gap-2">
+        <span id="footerBrand" class="font-serif font-semibold text-ink text-sm">The Morning Brief</span>
+        <span>·</span>
+        <span>Auto-refreshes every 3h (6 AM – 6 PM IST) · Overnight news delivered at 6:00 AM IST</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="footerDeployBtn" type="button" class="hover:text-petrol font-medium transition-colors">GitHub Pages Setup Guide</button>
+        <button id="scrollTopBtn" type="button" class="hover:text-ink font-medium inline-flex items-center gap-1 transition-colors">
+          <span>Back to top</span>
+          <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reader Modal -->
+  <div id="readerModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/40 backdrop-blur-[2px]" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="bg-white border border-hairline rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-white/95 backdrop-blur border-b border-hairline px-6 py-4 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span id="readerSectorBadge" class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full"></span>
+          <span id="readerSourceMeta" class="text-xs text-muted"></span>
+        </div>
+        <button id="closeReaderBtn" type="button" aria-label="Close reader" class="p-1.5 rounded-full text-muted hover:text-ink hover:bg-paper transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="px-6 py-6 sm:px-8 sm:py-7">
+        <h2 id="readerTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-ink leading-snug"></h2>
+        <p id="readerDateLine" class="mt-2 text-xs text-muted"></p>
+
+        <div id="readerKeyFactBox" class="hidden mt-5 p-4 rounded-xl bg-ambered-bg border border-ambered-border">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-ambered mb-1">Key Takeaway · Current Affairs</p>
+          <p id="readerKeyFactText" class="text-sm text-ink leading-relaxed font-medium"></p>
+        </div>
+
+        <p id="readerSummary" class="mt-5 text-base text-slatewarm leading-relaxed"></p>
+
+        <div class="mt-7 pt-5 border-t border-hairline flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <button id="readerSaveBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-hairline text-xs font-semibold text-ink hover:bg-paper transition-colors">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+              <span id="readerSaveLabel">Save Story</span>
+            </button>
+            <button id="readerCopyBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-hairline text-xs font-semibold text-ink hover:bg-paper transition-colors">
+              <i data-lucide="link" class="w-3.5 h-3.5"></i>
+              <span>Copy Link</span>
+            </button>
+          </div>
+          <a id="readerExternalLink" href="https://www.thehindu.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-petrol text-white text-xs font-semibold hover:bg-petrol-dark transition-colors">
+            <span>Read Full Article</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Beginner GitHub Pages Deployment Guide Modal -->
+  <div id="deployModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/40 backdrop-blur-[2px]" role="dialog" aria-modal="true" aria-labelledby="deployModalTitle">
+    <div class="bg-white border border-hairline rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-white/95 backdrop-blur border-b border-hairline px-6 py-4 flex items-center justify-between">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-petrol">No Coding Needed · 5-Minute Setup</p>
+          <h2 id="deployModalTitle" class="font-serif text-2xl font-semibold text-ink">Publish Free on GitHub Pages</h2>
+        </div>
+        <button id="closeDeployBtn" type="button" aria-label="Close setup guide" class="p-1.5 rounded-full text-muted hover:text-ink hover:bg-paper transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="px-6 py-6 space-y-4 text-sm text-slatewarm">
+        <p class="leading-relaxed">
+          Your downloadable <code class="px-1.5 py-0.5 rounded bg-paper border border-hairline text-ink text-xs">morning-brief-github.zip</code> contains everything needed for a live personal news site that automatically fetches fresh headlines every 3 hours from <strong class="text-ink">6:00 AM to 6:00 PM IST</strong> (6 AM, 9 AM, 12 PM, 3 PM, 6 PM), with all overnight news bundled into the <strong class="text-ink">6:00 AM IST</strong> morning edition.
+        </p>
+
+        <ol class="space-y-3">
+          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
+            <p class="font-semibold text-ink">1. Create a free GitHub account &amp; repository</p>
+            <p class="mt-1 text-xs leading-relaxed">Sign up at <strong>github.com</strong>, click the <strong>+</strong> icon (top right) &rarr; <strong>New repository</strong>, name it <code class="text-ink">morning-news</code>, select <strong>Public</strong>, and click <strong>Create repository</strong>.</p>
+          </li>
+          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
+            <p class="font-semibold text-ink">2. Upload the unzipped project files</p>
+            <p class="mt-1 text-xs leading-relaxed">Unzip <code class="text-ink">morning-brief-github.zip</code> on your Mac. On GitHub, click <strong>uploading an existing file</strong> and drag all files inside the folder (<code class="text-ink">index.html</code>, <code class="text-ink">fetch_news.py</code>, <code class="text-ink">data/</code>, and <code class="text-ink">.github/</code>) into the page, then click <strong>Commit changes</strong>.</p>
+          </li>
+          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
+            <p class="font-semibold text-ink">3. Turn on GitHub Pages (makes your website live)</p>
+            <p class="mt-1 text-xs leading-relaxed">Open <strong>Settings &rarr; Pages</strong>. Under <em>Build and deployment &rarr; Branch</em>, select <strong>main</strong> and <strong>/(root)</strong>, then click <strong>Save</strong>. Your live link (<code class="text-ink">https://yourname.github.io/morning-news/</code>) appears in ~1 minute.</p>
+          </li>
+          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
+            <p class="font-semibold text-ink">4. Allow automatic 3-hour daytime updates</p>
+            <p class="mt-1 text-xs leading-relaxed">Go to <strong>Settings &rarr; Actions &rarr; General</strong>, scroll to <em>Workflow permissions</em>, select <strong>Read and write permissions</strong>, and click <strong>Save</strong>.</p>
+          </li>
+          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
+            <p class="font-semibold text-ink">5. Test your first live fetch anytime</p>
+            <p class="mt-1 text-xs leading-relaxed">Click the <strong>Actions</strong> tab &rarr; <strong>Daily Morning News Refresh</strong> &rarr; <strong>Run workflow</strong>. From then on, it refreshes automatically at 6 AM, 9 AM, 12 PM, 3 PM &amp; 6 PM IST, delivering overnight news every morning at 6:00 AM IST!</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 opacity-0 translate-y-2 transition-all duration-200 bg-ink text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg">
+    Link copied
+  </div>
+
+  <script>
+    const SECTORS = [
+      { id: 'all', label: 'All Sectors', desc: 'Fresh verified reporting across global, national, and Karnataka desks.', dot: '#0F4C5C', badgeBg: '#EDF5F7', badgeText: '#0F4C5C' },
+      { id: 'world', label: 'World', desc: 'International affairs, diplomacy, and global developments.', dot: '#1D4ED8', badgeBg: '#EFF6FF', badgeText: '#1E40AF' },
+      { id: 'india', label: 'India', desc: 'National governance, courts, parliament, and major domestic news.', dot: '#0F4C5C', badgeBg: '#EDF5F7', badgeText: '#0F4C5C' },
+      { id: 'karnataka', label: 'Karnataka', desc: 'Bengaluru, state administration, heritage, education, and district updates.', dot: '#15803D', badgeBg: '#F0FDF4', badgeText: '#166534' },
+      { id: 'current_affairs', label: 'Current Affairs', desc: 'India & Karnataka polity, economy, schemes, and exam-ready facts.', dot: '#B45309', badgeBg: '#FFF7ED', badgeText: '#9A3412' },
+      { id: 'business', label: 'Business', desc: 'Markets, taxation, banking, FDI, and corporate developments.', dot: '#0369A1', badgeBg: '#F0F9FF', badgeText: '#075985' },
+      { id: 'tech', label: 'Tech & AI', desc: 'Artificial intelligence, semiconductors, cybersecurity, and enterprise tech.', dot: '#6D28D9', badgeBg: '#F5F3FF', badgeText: '#5B21B6' },
+      { id: 'science', label: 'Science', desc: 'Space missions, physics, environment, and public health.', dot: '#0F766E', badgeBg: '#F0FDFA', badgeText: '#115E59' },
+      { id: 'sports', label: 'Sports', desc: 'Cricket, football, and major international fixtures.', dot: '#BE123C', badgeBg: '#FFF1F2', badgeText: '#9F1239' },
+      { id: 'culture', label: 'Culture', desc: 'Cinema, theatre, arts, and Bengaluru cultural highlights.', dot: '#9333EA', badgeBg: '#FAF5FF', badgeText: '#7E22CE' },
+      { id: 'saved', label: 'Saved', desc: 'Stories you bookmarked to read later in this browser.', dot: '#141413', badgeBg: '#F5F5F4', badgeText: '#141413' },
+    ];
+
+    const FALLBACK_EDITION = {
+      updated_at_ist: '25 Dec 2026, 03:00 PM IST',
+      edition_slot: '3:00 PM IST Edition (Overnight bundled at 6:00 AM)',
+      edition_date: 'Friday, 25 December 2026',
+      articles: [
+        // WORLD
+        {
+          id: 'w1',
+          sector: 'world',
+          isLead: true,
+          isPulse: true,
+          title: 'China warns of countermeasures as US moves to tighten AI chip export controls',
+          summary: 'Beijing accused Washington of weaponising trade as President Donald Trump prepares to sign legislation imposing stricter restrictions on AI chip exports to China. While the US and China extended their broader trade truce to July, Beijing is also weighing curbs on rare earth exports.',
+          source: 'Al Jazeera / Reuters',
+          publishedAt: '25 Dec 2026',
+          readTime: '3 min read',
+          url: 'https://www.aljazeera.com/'
+        },
+        {
+          id: 'w2',
+          sector: 'world',
+          title: 'Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households',
+          summary: 'Severe flooding across Kinshasa has claimed at least 115 lives and damaged homes across thousands of households, prompting urgent humanitarian and municipal rescue operations.',
+          source: 'Al Jazeera',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.aljazeera.com/'
+        },
+        {
+          id: 'w3',
+          sector: 'world',
+          title: 'Japan approves record $82.8 billion defense budget and boosts US troop support',
+          summary: 'Tokyo approved a record $82.8 billion defense budget focused on drones and stealth strike capabilities, alongside a record $10.25 billion five-year spending commitment supporting US forces stationed in Japan.',
+          source: 'The Hindu / Al Jazeera',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/business/Economy/'
+        },
+        {
+          id: 'w4',
+          sector: 'world',
+          title: 'Russia launches strikes across Ukraine hours before Christmas ceasefire',
+          summary: 'Moscow carried out fresh strikes across Ukraine just hours before a proposed Christmas truce took effect, underscoring fragile conditions on the front lines.',
+          source: 'Reuters / Al Jazeera',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.aljazeera.com/'
+        },
+
+        // INDIA
+        {
+          id: 'i1',
+          sector: 'india',
+          isPulse: true,
+          title: 'Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge',
+          summary: 'Exercising its extraordinary constitutional powers under Article 142 to deliver complete justice, the Supreme Court ordered the appointment of a Scheduled Caste woman candidate as a Delhi district judge.',
+          source: 'The Hindu',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/latest-news/'
+        },
+        {
+          id: 'i2',
+          sector: 'india',
+          title: 'Lok Sabha clears three GST Bills removing tax officers’ arrest powers and raising prosecution ceiling',
+          summary: 'Parliament’s lower house passed three GST amendment Bills aimed at reducing compliance costs and easing business operations by removing officers’ arrest powers and raising the threshold for prosecution.',
+          source: 'The Hindu',
+          publishedAt: '25 Dec 2026',
+          readTime: '3 min read',
+          url: 'https://www.thehindu.com/business/Economy/'
+        },
+        {
+          id: 'i3',
+          sector: 'india',
+          title: 'PM Surya Ghar covers 75 lakh households as rooftop solar subsidy payout tops ₹39,522 crore',
+          summary: 'India’s flagship residential rooftop solar scheme has reached 75 lakh households nationwide, with cumulative government subsidy disbursements crossing ₹39,522 crore.',
+          source: 'The Hindu',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/business/Economy/'
+        },
+        {
+          id: 'i4',
+          sector: 'india',
+          title: 'President Murmu, VP Radhakrishnan and PM Modi honour Atal Bihari Vajpayee on birth anniversary',
+          summary: 'Top national leaders paid floral tributes to former Prime Minister Atal Bihari Vajpayee on his birth anniversary, observed across India as Good Governance Day.',
+          source: 'The Hindu',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/latest-news/'
+        },
+
+        // KARNATAKA
+        {
+          id: 'k1',
+          sector: 'karnataka',
+          isPulse: true,
+          title: 'Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple',
+          summary: 'A section of a five-century-old historic structure collapsed within the Virupaksha temple complex at the UNESCO World Heritage site in Hampi, drawing renewed attention to monument conservation.',
+          source: 'The Hindu — Karnataka',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/national/karnataka/'
+        },
+        {
+          id: 'k2',
+          sector: 'karnataka',
+          title: '20,300 police personnel and 2,201 CCTV cameras for Bengaluru New Year; Namma Metro extended till 3 a.m.',
+          summary: 'Bengaluru Police announced heavy New Year’s Eve security featuring 112 watchtowers and 41 drones, while Namma Metro confirmed extended late-night operations until 3 a.m. for commuters.',
+          source: 'The Hindu — Karnataka',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/national/karnataka/'
+        },
+        {
+          id: 'k3',
+          sector: 'karnataka',
+          title: 'KEA introduces digital certificates for KSET qualifiers and schedules CET-2027 for April 16–17',
+          summary: 'The Karnataka Examinations Authority rolled out digital qualification certificates for KSET candidates and confirmed that Karnataka CET-2027 will be conducted on April 16 and 17.',
+          source: 'The Hindu — Karnataka',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/national/karnataka/'
+        },
+        {
+          id: 'k4',
+          sector: 'karnataka',
+          title: 'Karnataka reviews Aero India 2027 preparations in Bengaluru; Airport Road traffic upgrades ordered',
+          summary: 'Greater Bengaluru Development Minister Krishna Byre Gowda inspected key junctions along Airport Road and directed targeted traffic improvements ahead of Aero India 2027.',
+          source: 'The Hindu — Bengaluru',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/cities/bangalore/'
+        },
+        {
+          id: 'k5',
+          sector: 'karnataka',
+          title: 'Civic body to extend footpath encroachment drive to all 12 zones in Hubballi-Dharwad',
+          summary: 'The Hubballi-Dharwad municipal administration is expanding its pedestrian safety and footpath clearance campaign across all 12 urban zones.',
+          source: 'The Hindu — Karnataka',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/national/karnataka/'
+        },
+
+        // CURRENT AFFAIRS (INDIA & KARNATAKA)
+        {
+          id: 'ca1',
+          sector: 'current_affairs',
+          isCurrentAffairs: true,
+          title: 'Polity & Judiciary: Supreme Court invokes Article 142 for Delhi District Judge appointment',
+          summary: 'The Supreme Court exercised Article 142 of the Indian Constitution to appoint a Scheduled Caste woman as a Delhi district judge, reinforcing the court’s plenary power to ensure complete justice.',
+          keyFact: 'Article 142 empowers the Supreme Court to pass any decree or order necessary for doing "complete justice" in any matter pending before it.',
+          source: 'The Hindu · India Polity',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/latest-news/'
+        },
+        {
+          id: 'ca2',
+          sector: 'current_affairs',
+          isCurrentAffairs: true,
+          title: 'Indian Economy: Direct tax receipts hit ₹19.07 lakh crore; PLI creates 15.11 lakh jobs',
+          summary: 'Net direct tax collections rose 12.16% year-on-year to ₹19.07 lakh crore by December 17 in FY27, while Production-Linked Incentive (PLI) schemes have attracted ₹2.82 lakh crore in investment and generated 15.11 lakh jobs.',
+          keyFact: 'FY27 net direct tax (till Dec 17): ₹19.07 lakh cr (+12.16% YoY) · PLI investment: ₹2.82 lakh cr · PLI jobs: 15.11 lakh.',
+          source: 'Economic Times · Economy',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://m.economictimes.com/news/economy/finance/indias-net-direct-tax-collections-rise-1216-to-1907-lakh-crore-in-fy27/articleshow/136848003.cms'
+        },
+        {
+          id: 'ca3',
+          sector: 'current_affairs',
+          isCurrentAffairs: true,
+          title: 'Karnataka State Affairs: KEA digital KSET certificates, CET-2027 dates & voluntary Mines OTS',
+          summary: 'Karnataka Examinations Authority introduced digital certificates for KSET qualifiers and set CET-2027 for April 16–17. Separately, the Karnataka Mines Division clarified that its One Time Settlement (OTS) scheme is voluntary and quarry leases will not be cancelled for non-participation.',
+          keyFact: 'Karnataka CET-2027: April 16–17 · KSET certificates digitized by KEA · Mysuru DC directive: banks cannot cite low CIBIL scores to deny government scheme loans.',
+          source: 'The Hindu · Karnataka',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/national/karnataka/'
+        },
+        {
+          id: 'ca4',
+          sector: 'current_affairs',
+          isCurrentAffairs: true,
+          title: 'Energy & Infrastructure: PM Surya Ghar crosses 75 lakh homes; 4 coal gasification projects cleared',
+          summary: 'PM Surya Ghar subsidies have topped ₹39,522 crore across 75 lakh households, while the Centre approved four projects under the ₹37,500-crore coal gasification scheme and confirmed coal stocks at thermal plants rose to 25.1 MT.',
+          keyFact: 'PM Surya Ghar: 75 lakh households, ₹39,522 cr subsidy · Coal gasification outlay: ₹37,500 cr (4 projects approved).',
+          source: 'The Hindu · Schemes',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/business/Economy/'
+        },
+        {
+          id: 'ca5',
+          sector: 'current_affairs',
+          isCurrentAffairs: true,
+          title: 'Financial Regulation: SEBI scraps FPI Additional Disclosure Framework; RBI notes broadening food inflation',
+          summary: 'At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors originally introduced in August 2023. Meanwhile, the RBI flagged broadening food price pressures across Indian states.',
+          keyFact: 'SEBI 216th Board meeting scrapped the Aug 2023 FPI Additional Disclosure Framework (ADF) · India also agreed to allow 15 EU bank branches over 4 years under FTA.',
+          source: 'The Hindu · Banking & Markets',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/business/Economy/'
+        },
+
+        // BUSINESS
+        {
+          id: 'b1',
+          sector: 'business',
+          isPulse: true,
+          title: 'India’s net direct tax collections rise 12.16% to ₹19.07 lakh crore in FY27',
+          summary: 'Gross direct tax collections grew 13.91% to ₹22.80 lakh crore as of December 17, 2026, led by strong advance corporate tax receipts of ₹7.09 lakh crore and securities transaction tax collections of ₹62,194.90 crore.',
+          source: 'Economic Times',
+          publishedAt: '18 Dec 2026',
+          readTime: '3 min read',
+          url: 'https://m.economictimes.com/news/economy/finance/indias-net-direct-tax-collections-rise-1216-to-1907-lakh-crore-in-fy27/articleshow/136848003.cms'
+        },
+        {
+          id: 'b2',
+          sector: 'business',
+          title: 'India’s net FDI climbs to $9.6 billion in April–October as FPI inflows gather pace',
+          summary: 'Foreign direct investment into India strengthened to $9.6 billion during the April–October period alongside accelerating foreign portfolio investment inflows.',
+          source: 'The Hindu Business',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/business/'
+        },
+        {
+          id: 'b3',
+          sector: 'business',
+          title: 'Banking cyberattacks mount as Bank of India and CSB Bank report security breaches',
+          summary: 'Bank of India temporarily suspended select fund transfer and beneficiary addition features across internet banking platforms while conducting a security assessment following cyber incidents.',
+          source: 'The Hindu Business',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/business/'
+        },
+        {
+          id: 'b4',
+          sector: 'business',
+          title: 'Bank loan write-offs fall to five-year low of ₹1.36 lakh crore in 2025–26 as recoveries rise',
+          summary: 'Improved asset quality and stronger recovery efforts pushed Indian bank loan write-offs down to a five-year low of ₹1.36 lakh crore during FY 2025–26.',
+          source: 'The Hindu Business',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/business/Economy/'
+        },
+
+        // TECH & AI
+        {
+          id: 't1',
+          sector: 'tech',
+          isPulse: true,
+          title: 'OpenAI’s Sam Altman urges stronger US federal oversight as AI reaches a turning point',
+          summary: 'Calling for a dedicated US federal agency to oversee AI safety, Sam Altman warned that frontier models have reached a pivotal moment requiring clear national governance frameworks.',
+          source: 'ET Enterprise AI',
+          publishedAt: '25 Dec 2026',
+          readTime: '3 min read',
+          url: 'https://enterpriseai.economictimes.indiatimes.com/news'
+        },
+        {
+          id: 't2',
+          sector: 'tech',
+          title: 'SK Hynix commits $10 billion investment in AI and semiconductors',
+          summary: 'South Korean memory giant SK Hynix unveiled a $10 billion investment plan targeting next-generation AI accelerators and high-bandwidth semiconductor capacity.',
+          source: 'ET Enterprise AI',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://enterpriseai.economictimes.indiatimes.com/news'
+        },
+        {
+          id: 't3',
+          sector: 'tech',
+          title: 'Tata Group building enterprise cyber shield as AI-driven threats increase, says N. Chandrasekaran',
+          summary: 'Tata Sons chairman N. Chandrasekaran outlined plans to fortify group-wide cyber defenses as AI tools lower the cost and complexity of coordinated enterprise cyberattacks.',
+          source: 'ET Enterprise AI',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://enterpriseai.economictimes.indiatimes.com/news'
+        },
+        {
+          id: 't4',
+          sector: 'tech',
+          title: 'Indian enterprises ramp up AI adoption, though only 13% achieve advanced maturity: PwC',
+          summary: 'A new PwC study finds rapid enterprise experimentation with generative and agentic AI across India, while noting that governance and production scaling remain bottlenecks for most firms.',
+          source: 'ET Enterprise AI',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://enterpriseai.economictimes.indiatimes.com/news'
+        },
+
+        // SCIENCE & HEALTH
+        {
+          id: 'sc1',
+          sector: 'science',
+          title: 'Newly discovered star S301 racing around Milky Way’s black hole puts Einstein’s gravity to the test',
+          summary: 'Astronomers tracking star S301 near Sagittarius A* found its closest orbital approach shifts by roughly 2 degrees every orbit, creating an unprecedented laboratory to probe Einstein’s general relativity.',
+          source: 'ScienceDaily',
+          publishedAt: '23 Dec 2026',
+          readTime: '3 min read',
+          url: 'https://www.sciencedaily.com/releases/2026/12/261216074042.htm'
+        },
+        {
+          id: 'sc2',
+          sector: 'science',
+          title: 'NASA’s Roman Space Telescope images Orion Nebula among 2026’s standout physics milestones',
+          summary: 'Fresh imagery from NASA’s newest Roman Space Telescope leads physicists’ year-end highlights alongside advances in dark matter detection and AI-assisted theoretical physics.',
+          source: 'The Wire Science',
+          publishedAt: '07 Dec 2026',
+          readTime: '3 min read',
+          url: 'https://m.thewire.in/science/the-years-top-science-stories-physicists-highlight-strides-and-surprises-in-2026'
+        },
+        {
+          id: 'sc3',
+          sector: 'science',
+          title: 'NASA’s Europa Clipper completes December Earth gravity-assist flyby en route to Jupiter',
+          summary: 'The Jupiter-bound spacecraft swung past Earth to harness our planet’s gravity for added velocity, staying on track for its scheduled 2030 arrival at Jupiter’s icy moon Europa.',
+          source: 'NASA JPL',
+          publishedAt: '01 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.jpl.nasa.gov/videos/whats-up-december-2026-skywatching-tips-from-nasa/'
+        },
+        {
+          id: 'sc4',
+          sector: 'science',
+          title: 'Bengaluru to host International Women’s Midlife Health Conference on Karnataka’s health policy',
+          summary: 'Medical specialists and policymakers are convening in Bengaluru to examine Karnataka’s women’s health initiatives and preventive care frameworks for midlife wellness.',
+          source: 'The Hindu — Bengaluru',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/cities/bangalore/'
+        },
+
+        // SPORTS
+        {
+          id: 'sp1',
+          sector: 'sports',
+          title: 'Ishan Kishan’s match-winning 82 powers India past Sri Lanka as India marks 2,000th international match',
+          summary: 'Defending 192, India restricted Sri Lanka to 161/7 in the second T20I while becoming only the third men’s cricket team after England and Australia to complete 2,000 international matches.',
+          source: 'ANI Sports',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.aninews.in/news/sports/cricket/back-is-fine-ishan-kishan-addresses-fitness-concerns-after-match-winning-82-against-sri-lanka-in-second-t20i20261225113321/'
+        },
+        {
+          id: 'sp2',
+          sector: 'sports',
+          title: 'Cristiano Ronaldo scores as Al-Nassr beats Al-Ahli 3–1 to lift Saudi Super Cup',
+          summary: 'Cristiano Ronaldo found the net in Al-Nassr’s 3–1 final triumph over Al-Ahli, moving closer to the historic 1,000 career goals milestone.',
+          source: 'Al Jazeera Sports',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.aljazeera.com/'
+        },
+        {
+          id: 'sp3',
+          sector: 'sports',
+          title: 'Boxing Day Test: South Africa faces tough challenge against England at Centurion',
+          summary: 'Following defeat at the Wanderers, hosts South Africa head into SuperSport Park under pressure to level the Test series against an in-form England side.',
+          source: 'ANI Sports',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.aninews.in/news/sports/cricket/back-is-fine-ishan-kishan-addresses-fitness-concerns-after-match-winning-82-against-sri-lanka-in-second-t20i20261225113321/'
+        },
+        {
+          id: 'sp4',
+          sector: 'sports',
+          title: 'IND-W vs SA-W T20I series: India Women look to fine-tune combinations and keep momentum',
+          summary: 'India’s women’s squad aims to build on recent form and test squad depth across the ongoing T20I series against South Africa.',
+          source: 'The Hindu Sport',
+          publishedAt: '25 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/latest-news/'
+        },
+
+        // CULTURE
+        {
+          id: 'c1',
+          sector: 'culture',
+          title: 'Madhuri Dixit moves Delhi High Court over AI-generated deepfake audio and video clips',
+          summary: 'The actor approached the Delhi High Court seeking legal protection of her personality rights against unauthorized AI-generated deepfake videos and synthetic audio clips.',
+          source: 'Hindustan Times',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.hindustantimes.com/htcity/2026-rewind-bollywood-s-biggest-controversies-101798092998507.html'
+        },
+        {
+          id: 'c2',
+          sector: 'culture',
+          title: 'Two plays at Bengaluru’s Ranga Shankara revisit enduring questions from The Mahabharata',
+          summary: 'Bengaluru’s premier theatre venue is staging two contemporary interpretations that examine ethics, duty, and memory through the lens of the epic.',
+          source: 'The Hindu — Bengaluru',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/cities/bangalore/'
+        },
+        {
+          id: 'c3',
+          sector: 'culture',
+          title: '1ShanthiRoad Studio/Gallery in Bengaluru’s Shanti Nagar prepares to mark 25 years',
+          summary: 'One of Bengaluru’s most influential independent contemporary art spaces is gearing up to celebrate a quarter-century of exhibitions, residencies, and community dialogues.',
+          source: 'The Hindu — Bengaluru',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://www.thehindu.com/news/cities/bangalore/'
+        },
+        {
+          id: 'c4',
+          sector: 'culture',
+          title: 'Freedom at Midnight 2 leads 2026’s standout Indian OTT series picks',
+          summary: 'Critics’ year-end streaming roundups spotlight historical drama Freedom at Midnight 2 alongside notable documentary and drama releases across Indian platforms.',
+          source: 'The Indian Express',
+          publishedAt: '24 Dec 2026',
+          readTime: '2 min read',
+          url: 'https://indianexpress.com/section/entertainment/'
+        }
+      ]
+    };
+
+    const STORAGE_KEY = 'morning_brief_saved_v1';
+
+    const state = {
+      edition: FALLBACK_EDITION,
+      isLiveData: false,
+      activeSector: 'all',
+      searchQuery: '',
+      savedIds: new Set(),
+      activeArticleId: null,
+    };
+
+    function loadSaved() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            state.savedIds = new Set(parsed);
+          }
+        }
+      } catch (e) {
+        state.savedIds = new Set();
+      }
+    }
+
+    function persistSaved() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(state.savedIds)));
+      } catch (e) {
+        // Storage unavailable in restricted context
+      }
+    }
+
+    function getSectorMeta(id) {
+      return SECTORS.find((s) => s.id === id) || SECTORS[0];
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const el = document.getElementById('toast');
+      el.textContent = message;
+      el.classList.remove('opacity-0', 'translate-y-2');
+      el.classList.add('opacity-100', 'translate-y-0');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove('opacity-100', 'translate-y-0');
+        el.classList.add('opacity-0', 'translate-y-2');
+      }, 2200);
+    }
+
+    function formatSlotHour(h) {
+      if (h === 12) return '12:00 PM IST';
+      return h > 12 ? `${h - 12}:00 PM IST` : `${h}:00 AM IST`;
+    }
+
+    function getTimePeriod(istHour) {
+      if (istHour >= 5 && istHour < 12) {
+        return { title: 'The Morning Brief', pulse: 'Morning Pulse · 2-Min Scan', icon: 'sunrise' };
+      }
+      if (istHour >= 12 && istHour < 17) {
+        return { title: 'The Afternoon Brief', pulse: 'Afternoon Pulse · 2-Min Scan', icon: 'sun' };
+      }
+      if (istHour >= 17 && istHour < 21) {
+        return { title: 'The Evening Brief', pulse: 'Evening Pulse · 2-Min Scan', icon: 'sunset' };
+      }
+      return { title: 'The Night Brief', pulse: 'Night Pulse · 2-Min Scan', icon: 'moon' };
+    }
+
+    function updateTimeBranding(istNow) {
+      const period = getTimePeriod(istNow.getHours());
+      const titleEl = document.getElementById('mastheadTitle');
+      const pulseEl = document.getElementById('pulseHeading');
+      const iconWrap = document.getElementById('pulseIconWrap');
+      const footerEl = document.getElementById('footerBrand');
+
+      if (titleEl && titleEl.textContent.trim() !== period.title) {
+        titleEl.textContent = period.title;
+      }
+      if (pulseEl && pulseEl.textContent.trim() !== period.pulse) {
+        pulseEl.textContent = period.pulse;
+      }
+      if (footerEl && footerEl.textContent.trim() !== period.title) {
+        footerEl.textContent = period.title;
+      }
+      if (iconWrap && iconWrap.getAttribute('data-current-icon') !== period.icon) {
+        iconWrap.setAttribute('data-current-icon', period.icon);
+        iconWrap.innerHTML = `<i data-lucide="${period.icon}" class="w-4 h-4 text-petrol"></i>`;
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
+      }
+      document.title = `${period.title} — World, India & Karnataka Daily Edition`;
+    }
+
+    function updateCountdown() {
+      const now = new Date();
+      // Compute IST (UTC+5:30)
+      const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+      const istNow = new Date(utcMs + 5.5 * 3600000);
+      updateTimeBranding(istNow);
+      const slots = [6, 9, 12, 15, 18];
+      let nextSlot = null;
+      let isOvernight = false;
+
+      for (const h of slots) {
+        const candidate = new Date(istNow);
+        candidate.setHours(h, 0, 0, 0);
+        if (candidate > istNow) {
+          nextSlot = candidate;
+          isOvernight = (h === 6);
+          break;
+        }
+      }
+      if (!nextSlot) {
+        nextSlot = new Date(istNow);
+        nextSlot.setDate(nextSlot.getDate() + 1);
+        nextSlot.setHours(6, 0, 0, 0);
+        isOvernight = true;
+      }
+
+      const diffMs = nextSlot - istNow;
+      const hrs = Math.floor(diffMs / 3600000);
+      const mins = Math.floor((diffMs % 3600000) / 60000);
+      const label = document.getElementById('refreshCountdown');
+      if (label) {
+        label.textContent = isOvernight
+          ? `Overnight news arrives at 6:00 AM IST (in ${hrs}h ${mins}m)`
+          : `Next refresh at ${formatSlotHour(nextSlot.getHours())} (in ${hrs}h ${mins}m)`;
+      }
+    }
+
+    function toggleSave(articleId) {
+      if (state.savedIds.has(articleId)) {
+        state.savedIds.delete(articleId);
+        showToast('Removed from Saved');
+      } else {
+        state.savedIds.add(articleId);
+        showToast('Saved for later reading');
+      }
+      persistSaved();
+      renderAll();
+      if (state.activeArticleId === articleId) {
+        syncReaderSaveBtn(articleId);
+      }
+    }
+
+    function getFilteredArticles() {
+      const q = state.searchQuery.trim().toLowerCase();
+      return state.edition.articles.filter((art) => {
+        if (state.activeSector === 'saved') {
+          if (!state.savedIds.has(art.id)) return false;
+        } else if (state.activeSector !== 'all') {
+          if (art.sector !== state.activeSector) return false;
+        }
+        if (q) {
+          const hay = `${art.title} ${art.summary} ${art.source} ${art.keyFact || ''} ${art.sector}`.toLowerCase();
+          return hay.includes(q);
+        }
+        return true;
+      });
+    }
+
+    function renderTabs() {
+      const container = document.getElementById('sectorTabs');
+      container.innerHTML = SECTORS.map((sec) => {
+        const isActive = state.activeSector === sec.id;
+        const count = sec.id === 'saved' ? state.savedIds.size : null;
+        const activeClasses = isActive
+          ? 'bg-ink text-white border-ink shadow-xs'
+          : 'bg-transparent text-slatewarm border-transparent hover:bg-paper hover:text-ink';
+        return `
+          <button
+            type="button"
+            data-sector="${sec.id}"
+            class="sector-tab shrink-0 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors ${activeClasses}"
+          >
+            ${!isActive && sec.id !== 'all' && sec.id !== 'saved' ? `<span class="w-1.5 h-1.5 rounded-full" style="background:${sec.dot}"></span>` : ''}
+            <span>${escapeHtml(sec.label)}</span>
+            ${count !== null ? `<span class="px-1.5 py-0.2 rounded-full text-[10px] ${isActive ? 'bg-white/20 text-white' : 'bg-petrol-light text-petrol'}">${count}</span>` : ''}
+          </button>
+        `;
+      }).join('');
+
+      document.getElementById('headerSavedCount').textContent = state.savedIds.size;
+    }
+
+    function renderHero() {
+      const hero = document.getElementById('heroSection');
+      const showHero = state.activeSector === 'all' && !state.searchQuery.trim();
+      hero.classList.toggle('hidden', !showHero);
+      if (!showHero) return;
+
+      const articles = state.edition.articles;
+      const lead = articles.find((a) => a.isLead) || articles[0];
+      const leadMeta = getSectorMeta(lead.sector);
+      const isLeadSaved = state.savedIds.has(lead.id);
+
+      document.getElementById('leadStoryContainer').innerHTML = `
+        <article class="editorial-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between w-full cursor-pointer" data-open-id="${lead.id}">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="flex items-center gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full" style="background:${leadMeta.badgeBg}; color:${leadMeta.badgeText}">
+                  Lead Story · ${escapeHtml(leadMeta.label)}
+                </span>
+                <span class="text-xs text-muted">${escapeHtml(lead.publishedAt)}</span>
+              </div>
+              <button type="button" data-save-id="${lead.id}" aria-label="Bookmark story" class="save-btn p-2 rounded-full border border-hairline hover:bg-paper transition-colors ${isLeadSaved ? 'text-petrol bg-petrol-light border-petrol/30' : 'text-muted'}">
+                <i data-lucide="bookmark" class="w-4 h-4 ${isLeadSaved ? 'fill-current' : ''}"></i>
+              </button>
+            </div>
+            <h2 class="font-serif text-2xl sm:text-4xl font-semibold text-ink leading-[1.18] tracking-tight">
+              ${escapeHtml(lead.title)}
+            </h2>
+            <p class="mt-4 text-sm sm:text-base text-slatewarm leading-relaxed">
+              ${escapeHtml(lead.summary)}
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-hairline flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2 text-xs text-muted">
+              <span class="font-semibold text-ink">${escapeHtml(lead.source)}</span>
+              <span>·</span>
+              <span>${escapeHtml(lead.readTime || '2 min read')}</span>
+            </div>
+            <span class="inline-flex items-center gap-1 text-xs font-semibold text-petrol">
+              <span>Open Full Brief</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+        </article>
+      `;
+
+      const pulseItems = articles.filter((a) => a.isPulse).slice(0, 5);
+      const pulseFinal = pulseItems.length >= 5 ? pulseItems : articles.slice(0, 5);
+      document.getElementById('pulseList').innerHTML = pulseFinal.map((item, idx) => {
+        const meta = getSectorMeta(item.sector);
+        return `
+          <li class="py-3 first:pt-0 last:pb-0">
+            <button type="button" data-open-id="${item.id}" class="w-full text-left group flex items-start gap-3">
+              <span class="font-serif text-lg font-semibold text-muted/70 group-hover:text-petrol leading-snug w-5 shrink-0">0${idx + 1}</span>
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5 mb-0.5">
+                  <span class="w-1.5 h-1.5 rounded-full shrink-0" style="background:${meta.dot}"></span>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-muted">${escapeHtml(meta.label)}</span>
+                </div>
+                <p class="text-sm font-medium text-ink group-hover:text-petrol leading-snug transition-colors line-clamp-2">
+                  ${escapeHtml(item.title)}
+                </p>
+              </div>
+            </button>
+          </li>
+        `;
+      }).join('');
+
+      const caItems = articles.filter((a) => a.sector === 'current_affairs').slice(0, 3);
+      document.getElementById('caSpotlightGrid').innerHTML = caItems.map((item) => `
+        <article class="bg-white rounded-xl border border-ambered-border p-4 flex flex-col justify-between hover:shadow-md transition-shadow cursor-pointer" data-open-id="${item.id}">
+          <div>
+            <p class="text-[11px] font-semibold text-ambered mb-1.5">${escapeHtml(item.source)}</p>
+            <h3 class="font-serif text-base font-semibold text-ink leading-snug line-clamp-2">${escapeHtml(item.title)}</h3>
+            ${item.keyFact ? `<p class="mt-2 text-xs text-slatewarm bg-ambered-bg px-2.5 py-2 rounded-lg border border-ambered-border/70 leading-relaxed line-clamp-2">${escapeHtml(item.keyFact)}</p>` : ''}
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-hairline flex items-center justify-between text-[11px] text-muted">
+            <span>${escapeHtml(item.publishedAt)}</span>
+            <span class="font-semibold text-ambered">Read Note &rarr;</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderGrid() {
+      const filtered = getFilteredArticles();
+      const meta = getSectorMeta(state.activeSector);
+      const isSearching = Boolean(state.searchQuery.trim());
+
+      document.getElementById('gridTitle').textContent = isSearching
+        ? `Search Results`
+        : state.activeSector === 'all'
+          ? 'Latest Across All Sectors'
+          : meta.label;
+      document.getElementById('gridSubtitle').textContent = isSearching
+        ? `Showing stories matching "${state.searchQuery.trim()}"`
+        : meta.desc;
+
+      const clearSavedBtn = document.getElementById('clearSavedBtn');
+      clearSavedBtn.classList.toggle('hidden', !(state.activeSector === 'saved' && state.savedIds.size > 0));
+      if (state.activeSector !== 'saved') {
+        document.getElementById('confirmClearBar').classList.add('hidden');
+      }
+
+      const searchSummary = document.getElementById('searchSummary');
+      if (isSearching || state.activeSector !== 'all') {
+        searchSummary.classList.remove('hidden');
+        searchSummary.classList.add('flex');
+        document.getElementById('searchSummaryText').textContent = `${filtered.length} ${filtered.length === 1 ? 'story' : 'stories'}`;
+      } else {
+        searchSummary.classList.add('hidden');
+        searchSummary.classList.remove('flex');
+      }
+
+      // Exclude lead story from main grid only on unfiltered All Sectors view
+      const leadId = (state.edition.articles.find((a) => a.isLead) || state.edition.articles[0] || {}).id;
+      const displayList = (state.activeSector === 'all' && !isSearching)
+        ? filtered.filter((a) => a.id !== leadId)
+        : filtered;
+
+      document.getElementById('storyCountBadge').textContent = `${displayList.length} ${displayList.length === 1 ? 'story' : 'stories'}`;
+
+      const grid = document.getElementById('articlesGrid');
+      const empty = document.getElementById('emptyState');
+
+      if (displayList.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        document.getElementById('emptyTitle').textContent = state.activeSector === 'saved'
+          ? 'No saved stories yet'
+          : 'No matching stories found';
+        document.getElementById('emptyDesc').textContent = state.activeSector === 'saved'
+          ? 'Tap the bookmark icon on any story card to save it for later reading.'
+          : 'Try a different keyword or switch back to All Sectors.';
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = displayList.map((art) => {
+        const sec = getSectorMeta(art.sector);
+        const saved = state.savedIds.has(art.id);
+        return `
+          <article class="editorial-card rounded-2xl p-5 flex flex-col justify-between cursor-pointer" data-open-id="${art.id}">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full" style="background:${sec.badgeBg}; color:${sec.badgeText}">
+                  <span class="w-1.5 h-1.5 rounded-full" style="background:${sec.dot}"></span>
+                  ${escapeHtml(sec.label)}
+                </span>
+                <button type="button" data-save-id="${art.id}" aria-label="Bookmark story" class="save-btn p-1.5 rounded-full border border-transparent hover:border-hairline hover:bg-paper transition-colors ${saved ? 'text-petrol' : 'text-muted'}">
+                  <i data-lucide="bookmark" class="w-4 h-4 ${saved ? 'fill-current' : ''}"></i>
+                </button>
+              </div>
+              <h3 class="font-serif text-lg font-semibold text-ink leading-snug mb-2">
+                ${escapeHtml(art.title)}
+              </h3>
+              <p class="text-sm text-slatewarm leading-relaxed line-clamp-3">
+                ${escapeHtml(art.summary)}
+              </p>
+              ${art.keyFact && state.activeSector === 'current_affairs' ? `
+                <div class="mt-3 p-2.5 rounded-lg bg-ambered-bg border border-ambered-border text-xs text-ink leading-relaxed">
+                  <span class="font-bold text-ambered uppercase text-[10px] tracking-wider block mb-0.5">Key Fact</span>
+                  ${escapeHtml(art.keyFact)}
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-hairline flex items-center justify-between gap-2 text-xs text-muted">
+              <span class="font-medium text-ink/80 truncate">${escapeHtml(art.source)}</span>
+              <span class="shrink-0">${escapeHtml(art.publishedAt)}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderAll() {
+      document.getElementById('editionDateLabel').textContent = state.edition.edition_date || 'Daily Morning Edition';
+      const slotLabel = state.edition.edition_slot || (state.isLiveData ? 'Live GitHub Edition' : '3:00 PM IST Edition');
+      document.getElementById('feedStatusText').textContent = `${slotLabel} · Updated ${state.edition.updated_at_ist} · ${state.edition.articles.length} stories across 9 sectors`;
+      renderTabs();
+      renderHero();
+      renderGrid();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function syncReaderSaveBtn(articleId) {
+      const saved = state.savedIds.has(articleId);
+      const btn = document.getElementById('readerSaveBtn');
+      const label = document.getElementById('readerSaveLabel');
+      label.textContent = saved ? 'Saved' : 'Save Story';
+      btn.classList.toggle('bg-petrol-light', saved);
+      btn.classList.toggle('text-petrol', saved);
+      btn.classList.toggle('border-petrol/30', saved);
+    }
+
+    function openReader(articleId) {
+      const art = state.edition.articles.find((a) => a.id === articleId);
+      if (!art) return;
+      state.activeArticleId = articleId;
+      const sec = getSectorMeta(art.sector);
+
+      const badge = document.getElementById('readerSectorBadge');
+      badge.textContent = sec.label;
+      badge.style.background = sec.badgeBg;
+      badge.style.color = sec.badgeText;
+
+      document.getElementById('readerSourceMeta').textContent = art.source;
+      document.getElementById('readerTitle').textContent = art.title;
+      document.getElementById('readerDateLine').textContent = `${art.publishedAt} · ${art.readTime || '2 min read'}`;
+      document.getElementById('readerSummary').textContent = art.summary;
+
+      const kfBox = document.getElementById('readerKeyFactBox');
+      if (art.keyFact) {
+        kfBox.classList.remove('hidden');
+        document.getElementById('readerKeyFactText').textContent = art.keyFact;
+      } else {
+        kfBox.classList.add('hidden');
+      }
+
+      document.getElementById('readerExternalLink').href = art.url || 'https://www.thehindu.com/';
+      syncReaderSaveBtn(articleId);
+
+      document.getElementById('readerModal').classList.remove('hidden');
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function closeReader() {
+      state.activeArticleId = null;
+      document.getElementById('readerModal').classList.add('hidden');
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('Article link copied')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Article link copied');
+      } catch (e) {
+        showToast('Unable to copy link');
+      }
+      document.body.removeChild(ta);
+    }
+
+    async function tryLoadLiveEdition() {
+      // Automatically loads ./data/news.json when hosted on GitHub Pages
+      if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+        try {
+          const res = await fetch(`./data/news.json?v=${Date.now()}`, { cache: 'no-store' });
+          if (res.ok) {
+            const data = await res.json();
+            if (data && Array.isArray(data.articles) && data.articles.length > 0) {
+              state.edition = data;
+              state.isLiveData = true;
+              renderAll();
+            }
+          }
+        } catch (e) {
+          // Graceful fallback to embedded edition in preview mode
+        }
+      }
+    }
+
+    function bindEvents() {
+      // Sector tabs delegation
+      document.getElementById('sectorTabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.sector-tab');
+        if (!btn) return;
+        state.activeSector = btn.getAttribute('data-sector');
+        renderAll();
+      });
+
+      // Card clicks & save buttons delegation on main
+      document.querySelector('main').addEventListener('click', (e) => {
+        const saveBtn = e.target.closest('[data-save-id]');
+        if (saveBtn) {
+          e.stopPropagation();
+          toggleSave(saveBtn.getAttribute('data-save-id'));
+          return;
+        }
+        const openEl = e.target.closest('[data-open-id]');
+        if (openEl) {
+          openReader(openEl.getAttribute('data-open-id'));
+        }
+      });
+
+      // Search input
+      const searchInput = document.getElementById('searchInput');
+      const clearSearchBtn = document.getElementById('clearSearchBtn');
+      searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        clearSearchBtn.classList.toggle('hidden', !state.searchQuery);
+        renderAll();
+      });
+      clearSearchBtn.addEventListener('click', () => {
+        state.searchQuery = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderAll();
+        searchInput.focus();
+      });
+
+      // Quick navigation buttons
+      document.getElementById('headerSavedBtn').addEventListener('click', () => {
+        state.activeSector = 'saved';
+        renderAll();
+      });
+      document.getElementById('jumpToKarnatakaBtn').addEventListener('click', () => {
+        state.activeSector = 'karnataka';
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      document.getElementById('viewAllCurrentAffairsBtn').addEventListener('click', () => {
+        state.activeSector = 'current_affairs';
+        renderAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+      document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+        state.activeSector = 'all';
+        state.searchQuery = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderAll();
+      });
+      document.getElementById('emptyResetBtn').addEventListener('click', () => {
+        state.activeSector = 'all';
+        state.searchQuery = '';
+        searchInput.value = '';
+        clearSearchBtn.classList.add('hidden');
+        renderAll();
+      });
+
+      // Clear Saved flow (in-page confirmation)
+      document.getElementById('clearSavedBtn').addEventListener('click', () => {
+        document.getElementById('confirmClearBar').classList.remove('hidden');
+      });
+      document.getElementById('cancelClearSavedBtn').addEventListener('click', () => {
+        document.getElementById('confirmClearBar').classList.add('hidden');
+      });
+      document.getElementById('confirmClearSavedBtn').addEventListener('click', () => {
+        state.savedIds.clear();
+        persistSaved();
+        document.getElementById('confirmClearBar').classList.add('hidden');
+        showToast('Cleared all saved stories');
+        renderAll();
+      });
+
+      // Reader modal controls
+      document.getElementById('closeReaderBtn').addEventListener('click', closeReader);
+      document.getElementById('readerModal').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) closeReader();
+      });
+      document.getElementById('readerSaveBtn').addEventListener('click', () => {
+        if (state.activeArticleId) toggleSave(state.activeArticleId);
+      });
+      document.getElementById('readerCopyBtn').addEventListener('click', () => {
+        const art = state.edition.articles.find((a) => a.id === state.activeArticleId);
+        if (art) copyText(art.url);
+      });
+
+      // Deploy Guide modal controls
+      const openDeploy = () => document.getElementById('deployModal').classList.remove('hidden');
+      const closeDeploy = () => document.getElementById('deployModal').classList.add('hidden');
+      document.getElementById('openDeployGuideBtn').addEventListener('click', openDeploy);
+      document.getElementById('footerDeployBtn').addEventListener('click', openDeploy);
+      document.getElementById('closeDeployBtn').addEventListener('click', closeDeploy);
+      document.getElementById('deployModal').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) closeDeploy();
+      });
+
+      // Scroll to top
+      document.getElementById('scrollTopBtn').addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Escape key closes modals
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeReader();
+          closeDeploy();
+        }
+      });
+    }
+
+    loadSaved();
+    bindEvents();
+    renderAll();
+    updateCountdown();
+    setInterval(updateCountdown, 60000);
+    tryLoadLiveEdition();
+  </script>
+</body>
+</html>
