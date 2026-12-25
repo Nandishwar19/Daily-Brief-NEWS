@@ -84,6 +84,27 @@ def format_pub_date(raw_date: str, fallback: str) -> str:
         return fallback
 
 
+def extract_image(item, raw_desc: str) -> str:
+    # Check media:content, media:thumbnail, and enclosure tags
+    for child in item:
+        tag = child.tag.lower()
+        if tag.endswith("content") or tag.endswith("thumbnail"):
+            u = (child.attrib.get("url") or "").strip()
+            if u.startswith("https://"):
+                return u
+        if tag.endswith("enclosure"):
+            u = (child.attrib.get("url") or "").strip()
+            t = (child.attrib.get("type") or "").lower()
+            if u.startswith("https://") and ("image" in t or re.search(r"\.(jpg|jpeg|png|webp)(\?|$)", u, re.I)):
+                return u
+    # Fallback: <img src="https://..."> inside description HTML
+    if raw_desc:
+        m = re.search(r'<img[^>]+src=["\'](https://[^"\']+)["\']', raw_desc, re.I)
+        if m:
+            return m.group(1).strip()
+    return ""
+
+
 def fetch_rss(url: str):
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=TIMEOUT_SEC) as resp:
@@ -93,11 +114,13 @@ def fetch_rss(url: str):
     # Standard RSS 2.0
     for item in root.findall(".//item"):
         title = clean_text(item.findtext("title") or "", max_len=160)
-        desc = clean_text(item.findtext("description") or "", max_len=280)
+        raw_desc = item.findtext("description") or ""
+        desc = clean_text(raw_desc, max_len=280)
         link = (item.findtext("link") or "").strip()
         pub = (item.findtext("pubDate") or "").strip()
+        image = extract_image(item, raw_desc)
         if title and link:
-            items.append((title, desc, link, pub))
+            items.append((title, desc, link, pub, image))
     return items
 
 
@@ -109,20 +132,20 @@ def main():
     updated_at_ist = now_ist.strftime("%d %b %Y, %I:%M %p IST")
 
     hour_ist = now_ist.hour
-    if hour_ist < 8:
+    if hour_ist < 7:
         edition_slot = "6:00 AM IST · Morning + Overnight Edition"
-        per_sector_limit = 8  # Extra stories to capture full overnight coverage
-    elif hour_ist < 11:
-        edition_slot = "9:00 AM IST Edition"
-        per_sector_limit = 6
-    elif hour_ist < 14:
-        edition_slot = "12:00 PM IST Edition"
+        per_sector_limit = 8  # Extra stories to capture 12 AM–5 AM overnight news
+    elif hour_ist < 12:
+        edition_slot = f"{now_ist.strftime('%I:00 %p').lstrip('0')} IST Morning Edition"
         per_sector_limit = 6
     elif hour_ist < 17:
-        edition_slot = "3:00 PM IST Edition"
+        edition_slot = f"{now_ist.strftime('%I:00 %p').lstrip('0')} IST Afternoon Edition"
+        per_sector_limit = 6
+    elif hour_ist < 21:
+        edition_slot = f"{now_ist.strftime('%I:00 %p').lstrip('0')} IST Evening Edition"
         per_sector_limit = 6
     else:
-        edition_slot = "6:00 PM IST Evening Edition"
+        edition_slot = f"{now_ist.strftime('%I:00 %p').lstrip('0')} IST Night Edition"
         per_sector_limit = 6
 
     seen_titles = set()
@@ -137,7 +160,7 @@ def main():
             except Exception as exc:
                 print(f"[warn] Failed {source_name} ({feed_url}): {exc}")
                 continue
-            for title, desc, link, pub in raw_items:
+            for title, desc, link, pub, image in raw_items:
                 norm = re.sub(r"[^a-z0-9]+", "", title.lower())
                 if norm in seen_titles or len(norm) < 12:
                     continue
@@ -152,6 +175,7 @@ def main():
                     "publishedAt": format_pub_date(pub, today_short),
                     "readTime": "2 min read",
                     "url": link,
+                    "image": image,
                 })
                 counter += 1
                 if len(sector_items) >= per_sector_limit:
@@ -180,6 +204,7 @@ def main():
                 "publishedAt": item["publishedAt"],
                 "readTime": "2 min read",
                 "url": item["url"],
+                "image": item.get("image", ""),
             })
         if len(ca_picked) >= 6:
             break

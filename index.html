@@ -1,72 +1,265 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-type-scale="default">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Morning Brief — World, India &amp; Karnataka Daily Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>The Morning Brief — World, India &amp; Karnataka</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            serif: ['Newsreader', 'Iowan Old Style', 'Georgia', 'serif'],
-            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
-          },
-          colors: {
-            paper: '#FAF9F6',
-            ink: '#141413',
-            slatewarm: '#52504B',
-            muted: '#7A7770',
-            hairline: '#E6E4DF',
-            petrol: {
-              DEFAULT: '#0F4C5C',
-              light: '#EDF5F7',
-              dark: '#0B3945',
-            },
-            ambered: {
-              DEFAULT: '#9A3412',
-              bg: '#FFF9F0',
-              border: '#F3DFC1',
-            },
-          },
-        },
-      },
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap" rel="stylesheet" />
   <style>
+    /* ============================================================
+       Apple Human Interface Guidelines — Semantic & Adaptive Tokens
+       ============================================================ */
+    :root {
+      /* Semantic Accents & Status (Light Mode — Display P3 aware) */
+      --system-blue: #007AFF;
+      --system-blue-tint: rgba(0, 122, 255, 0.11);
+      --system-red: #FF3B30;
+      --system-red-tint: rgba(255, 59, 48, 0.11);
+      --system-green: #248A3D;
+      --system-green-tint: rgba(52, 199, 89, 0.14);
+      --system-orange: #C93400;
+      --system-orange-tint: rgba(255, 149, 0, 0.14);
+      --system-indigo: #5856D6;
+      --system-indigo-tint: rgba(88, 86, 214, 0.11);
+      --system-teal: #0071A4;
+      --system-teal-tint: rgba(48, 176, 199, 0.14);
+      --system-purple: #8944AB;
+      --system-purple-tint: rgba(175, 82, 222, 0.12);
+      --system-pink: #D70015;
+      --system-pink-tint: rgba(255, 45, 85, 0.11);
+
+      /* Background Hierarchy (Grouped) */
+      --bg-grouped: #F2F2F7;
+      --bg-primary: #FFFFFF;
+      --bg-secondary: #FFFFFF;
+      --bg-tertiary: #F2F2F7;
+
+      /* Semantic Labels */
+      --label-primary: rgba(0, 0, 0, 0.90);
+      --label-secondary: rgba(60, 60, 67, 0.72);
+      --label-tertiary: rgba(60, 60, 67, 0.50);
+
+      /* Semantic Fills & Separators */
+      --fill-primary: rgba(120, 120, 128, 0.16);
+      --fill-secondary: rgba(120, 120, 128, 0.12);
+      --fill-tertiary: rgba(118, 118, 128, 0.08);
+      --separator: rgba(60, 60, 67, 0.14);
+      --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -16px rgba(0, 0, 0, 0.08);
+      --card-shadow-hover: 0 4px 12px rgba(0, 0, 0, 0.06), 0 16px 32px -18px rgba(0, 0, 0, 0.12);
+
+      /* Liquid Glass (Navigation & Control Layers ONLY) */
+      --glass-bg: rgba(255, 255, 255, 0.72);
+      --glass-bg-elevated: rgba(255, 255, 255, 0.84);
+      --glass-border: rgba(255, 255, 255, 0.85);
+      --glass-outer-ring: rgba(0, 0, 0, 0.06);
+      --glass-shadow: 0 8px 28px -8px rgba(0, 0, 0, 0.10), 0 1px 2px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+
+      /* Current Affairs Warm Grouped Surface */
+      --ca-surface: #FFFFFF;
+      --ca-inset: rgba(255, 149, 0, 0.08);
+      --ca-border: rgba(255, 149, 0, 0.24);
+
+      /* Dynamic Type Scale (iOS Baseline, scalable via --type-mult) */
+      --type-mult: 1;
+      --t-large-title: calc(34px * var(--type-mult));
+      --t-title-1: calc(28px * var(--type-mult));
+      --t-title-2: calc(22px * var(--type-mult));
+      --t-title-3: calc(20px * var(--type-mult));
+      --t-headline: calc(17px * var(--type-mult));
+      --t-body: calc(17px * var(--type-mult));
+      --t-callout: calc(16px * var(--type-mult));
+      --t-subhead: calc(15px * var(--type-mult));
+      --t-footnote: calc(13px * var(--type-mult));
+      --t-caption-1: calc(12px * var(--type-mult));
+      --t-caption-2: calc(11px * var(--type-mult));
+
+      /* Font Families (SF Pro + New York Editorial Serif) */
+      --font-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", system-ui, sans-serif;
+      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+      --font-serif: "New York", ui-serif, "Newsreader", Georgia, serif;
+    }
+
+    /* Dark Mode Adaptive Palette */
+    [data-theme="dark"] {
+      --system-blue: #0A84FF;
+      --system-blue-tint: rgba(10, 132, 255, 0.20);
+      --system-red: #FF453A;
+      --system-red-tint: rgba(255, 69, 58, 0.20);
+      --system-green: #30D158;
+      --system-green-tint: rgba(48, 209, 88, 0.18);
+      --system-orange: #FF9F0A;
+      --system-orange-tint: rgba(255, 159, 10, 0.18);
+      --system-indigo: #5E5CE6;
+      --system-indigo-tint: rgba(94, 92, 230, 0.22);
+      --system-teal: #40C8E0;
+      --system-teal-tint: rgba(64, 200, 224, 0.18);
+      --system-purple: #BF5AF2;
+      --system-purple-tint: rgba(191, 90, 242, 0.20);
+      --system-pink: #FF375F;
+      --system-pink-tint: rgba(255, 55, 95, 0.20);
+
+      --bg-grouped: #000000;
+      --bg-primary: #1C1C1E;
+      --bg-secondary: #1C1C1E;
+      --bg-tertiary: #2C2C2E;
+
+      --label-primary: rgba(255, 255, 255, 0.94);
+      --label-secondary: rgba(235, 235, 245, 0.68);
+      --label-tertiary: rgba(235, 235, 245, 0.46);
+
+      --fill-primary: rgba(120, 120, 128, 0.36);
+      --fill-secondary: rgba(120, 120, 128, 0.28);
+      --fill-tertiary: rgba(118, 118, 128, 0.22);
+      --separator: rgba(84, 84, 88, 0.55);
+      --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --card-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.45);
+
+      --glass-bg: rgba(34, 34, 38, 0.72);
+      --glass-bg-elevated: rgba(44, 44, 48, 0.84);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --glass-outer-ring: rgba(255, 255, 255, 0.08);
+      --glass-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+
+      --ca-surface: #1C1C1E;
+      --ca-inset: rgba(255, 159, 10, 0.12);
+      --ca-border: rgba(255, 159, 10, 0.30);
+    }
+
+    /* Increased Contrast Accessibility Variant */
+    @media (prefers-contrast: more) {
+      :root {
+        --system-blue: #0040DD;
+        --label-primary: #000000;
+        --label-secondary: #1C1C1E;
+        --separator: rgba(0, 0, 0, 0.35);
+      }
+      [data-theme="dark"] {
+        --system-blue: #409CFF;
+        --label-primary: #FFFFFF;
+        --label-secondary: #E5E5EA;
+        --separator: rgba(255, 255, 255, 0.42);
+      }
+    }
+
+    /* Dynamic Type User Scale Modes */
+    [data-type-scale="large"] { --type-mult: 1.12; }
+    [data-type-scale="xl"] { --type-mult: 1.24; }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      background-color: #FAF9F6;
-      color: #141413;
+      margin: 0;
+      font-family: var(--font-ui);
+      background-color: var(--bg-grouped);
+      color: var(--label-primary);
+      font-size: var(--t-body);
+      line-height: 1.47;
+      letter-spacing: -0.008em;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: env(safe-area-inset-bottom);
+      transition: background-color 0.22s ease, color 0.22s ease;
     }
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
+
+    /* Typography Helpers */
+    .sf-large-title {
+      font-family: var(--font-serif);
+      font-size: var(--t-large-title);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.024em;
     }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+    .sf-title-1 {
+      font-family: var(--font-serif);
+      font-size: var(--t-title-1);
+      font-weight: 600;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
     }
-    .editorial-card {
-      background: #FFFFFF;
-      border: 1px solid #E6E4DF;
-      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    .sf-title-2 {
+      font-family: var(--font-display);
+      font-size: var(--t-title-2);
+      font-weight: 700;
+      line-height: 1.24;
+      letter-spacing: -0.018em;
     }
-    .editorial-card:hover {
+    .sf-title-3 {
+      font-family: var(--font-serif);
+      font-size: var(--t-title-3);
+      font-weight: 600;
+      line-height: 1.28;
+      letter-spacing: -0.014em;
+    }
+    .sf-headline {
+      font-family: var(--font-ui);
+      font-size: var(--t-headline);
+      font-weight: 600;
+      line-height: 1.32;
+      letter-spacing: -0.012em;
+    }
+    .sf-body {
+      font-size: var(--t-body);
+      line-height: 1.5;
+    }
+    .sf-callout {
+      font-size: var(--t-callout);
+      line-height: 1.48;
+    }
+    .sf-subhead {
+      font-size: var(--t-subhead);
+      line-height: 1.42;
+    }
+    .sf-footnote {
+      font-size: var(--t-footnote);
+      line-height: 1.38;
+    }
+    .sf-caption-1 {
+      font-size: var(--t-caption-1);
+      line-height: 1.34;
+    }
+    .sf-caption-2 {
+      font-size: var(--t-caption-2);
+      line-height: 1.3;
+    }
+
+    /* Liquid Glass Chrome (Functional Navigation & Controls ONLY) */
+    .liquid-glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(26px) saturate(190%);
+      -webkit-backdrop-filter: blur(26px) saturate(190%);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow), 0 0 0 0.5px var(--glass-outer-ring);
+    }
+
+    /* Grouped Content Cards (Solid Secondary Background — No Glass Wallpaper) */
+    .hig-card {
+      background: var(--bg-secondary);
+      border: 0.5px solid var(--separator);
+      border-radius: 20px;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .hig-card-interactive:hover {
       transform: translateY(-2px);
-      border-color: #D2CFC7;
-      box-shadow: 0 10px 26px -14px rgba(20, 20, 19, 0.14);
+      box-shadow: var(--card-shadow-hover);
     }
-    .double-rule {
-      border-top: 2px solid #141413;
-      border-bottom: 1px solid #D6D3CD;
-      height: 5px;
+
+    /* 44pt Minimum Touch Target */
+    .tap-target {
+      min-height: 44px;
+      min-width: 44px;
     }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
     .line-clamp-2 {
       display: -webkit-box;
       -webkit-line-clamp: 2;
@@ -79,312 +272,314 @@
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
+
+    /* Focus Ring using Primary Semantic Accent */
+    button:focus-visible, input:focus-visible, a:focus-visible {
+      outline: 2px solid var(--system-blue);
+      outline-offset: 2px;
+    }
   </style>
 </head>
-<body class="font-sans min-h-screen flex flex-col selection:bg-petrol-light selection:text-petrol">
+<body class="min-h-screen flex flex-col">
 
-  <!-- Top Utility Strip -->
-  <div class="bg-white border-b border-hairline text-xs text-slatewarm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 min-w-0">
-        <span class="inline-flex items-center gap-1.5 font-medium text-ink truncate">
-          <span class="w-2 h-2 rounded-full bg-emerald-600 shrink-0"></span>
-          <span id="editionDateLabel">Friday, 25 December 2026</span>
-        </span>
-        <span class="hidden sm:inline text-hairline">|</span>
-        <span id="refreshCountdown" class="hidden sm:inline text-muted truncate">Next refresh in --</span>
-      </div>
-      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
-        <button id="openDeployGuideBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-hairline bg-paper hover:bg-petrol-light hover:border-petrol/30 hover:text-petrol font-medium transition-colors">
-          <i data-lucide="globe" class="w-3.5 h-3.5"></i>
-          <span>GitHub Setup</span>
-        </button>
-        <button id="headerSavedBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-hairline bg-white hover:border-ink/30 text-ink font-medium transition-colors">
-          <i data-lucide="bookmark" class="w-3.5 h-3.5 text-petrol"></i>
-          <span>Saved</span>
-          <span id="headerSavedCount" class="px-1.5 py-0.2 rounded-full bg-petrol-light text-petrol text-[11px] font-semibold">0</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Editorial Masthead -->
-  <header class="bg-white pt-6 pb-5 sm:pt-8 sm:pb-6">
+  <!-- Top Lightweight Navigation Header (8pt Grid) -->
+  <header class="pt-6 pb-4 sm:pt-8 sm:pb-6">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Top Status Row -->
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="w-2 h-2 rounded-full shrink-0" style="background: var(--system-green);"></span>
+          <span id="editionDateLabel" class="sf-footnote font-semibold truncate" style="color: var(--label-primary);">Friday, 25 December 2026</span>
+          <span class="hidden sm:inline sf-footnote" style="color: var(--label-tertiary);">·</span>
+          <span id="refreshCountdown" class="hidden sm:inline sf-footnote truncate" style="color: var(--label-secondary);">Next refresh in --</span>
+        </div>
+
+        <!-- Floating Liquid Glass Utility Controls (44pt Hit Areas) -->
+        <div class="liquid-glass rounded-full p-1 inline-flex items-center gap-1">
+          <button id="typeScaleBtn" type="button" title="Adjust text size (Dynamic Type)" aria-label="Adjust text size" class="tap-target px-3 rounded-full inline-flex items-center justify-center gap-1 sf-footnote font-semibold transition-colors hover:bg-black/5" style="color: var(--label-primary);">
+            <span>Aa</span>
+            <span id="typeScaleLabel" class="sf-caption-2" style="color: var(--label-tertiary);">100%</span>
+          </button>
+          <span class="w-px h-5" style="background: var(--separator);"></span>
+          <button id="themeToggleBtn" type="button" title="Switch Light or Dark appearance" aria-label="Switch Light or Dark appearance" class="tap-target w-11 rounded-full inline-flex items-center justify-center transition-colors hover:bg-black/5" style="color: var(--label-primary);">
+            <span id="themeIconWrap" class="inline-flex"><i data-lucide="moon" class="w-4 h-4"></i></span>
+          </button>
+          <span class="w-px h-5" style="background: var(--separator);"></span>
+          <button id="headerSavedBtn" type="button" class="tap-target px-3.5 rounded-full inline-flex items-center justify-center gap-1.5 sf-footnote font-semibold transition-colors hover:bg-black/5" style="color: var(--system-blue);">
+            <i data-lucide="bookmark" class="w-4 h-4"></i>
+            <span>Saved</span>
+            <span id="headerSavedCount" class="px-2 py-0.5 rounded-full sf-caption-2 font-bold" style="background: var(--system-blue-tint); color: var(--system-blue);">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Masthead Title + Search Field -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div>
-          <p class="text-[11px] uppercase tracking-[0.22em] text-petrol font-semibold mb-1.5">Personal Daily Briefing · Refreshes Every 3h (6 AM – 6 PM IST) · Overnight at 6 AM</p>
-          <h1 id="mastheadTitle" class="font-serif text-3xl sm:text-5xl font-semibold tracking-tight text-ink leading-none">
+        <div class="min-w-0">
+          <h1 id="mastheadTitle" class="sf-large-title" style="color: var(--label-primary);">
             The Morning Brief
           </h1>
-          <p class="mt-2 text-sm text-slatewarm">
-            World · India · Karnataka · Current Affairs · Business · Tech &amp; AI · Science · Sports · Culture
+          <p class="sf-subhead mt-1" style="color: var(--label-secondary);">
+            World · India · Karnataka · Current Affairs · Markets · Tech &amp; AI
           </p>
         </div>
 
-        <!-- Crisp Search Bar -->
+        <!-- Apple-style Search Capsule (44pt height) -->
         <div class="w-full md:w-80">
           <label for="searchInput" class="sr-only">Search headlines</label>
           <div class="relative flex items-center">
-            <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3.5 pointer-events-none"></i>
+            <i data-lucide="search" class="w-4 h-4 absolute left-3.5 pointer-events-none" style="color: var(--label-tertiary);"></i>
             <input
               id="searchInput"
               type="text"
-              placeholder="Search topics, Karnataka, AI, RBI..."
-              class="w-full pl-10 pr-9 py-2.5 text-sm bg-paper border border-hairline rounded-full text-ink placeholder:text-muted focus:outline-none focus:bg-white focus:border-petrol focus:ring-2 focus:ring-petrol/15 transition-all"
+              placeholder="Search headlines, Karnataka, AI..."
+              class="tap-target w-full pl-10 pr-11 rounded-full sf-subhead transition-all border-0"
+              style="background: var(--fill-secondary); color: var(--label-primary);"
             />
-            <button id="clearSearchBtn" type="button" aria-label="Clear search" class="hidden absolute right-3 text-muted hover:text-ink p-0.5 rounded-full">
-              <i data-lucide="x" class="w-4 h-4"></i>
+            <button id="clearSearchBtn" type="button" aria-label="Clear search" class="hidden tap-target w-11 absolute right-0 inline-flex items-center justify-center rounded-full" style="color: var(--label-tertiary);">
+              <i data-lucide="x-circle" class="w-4 h-4"></i>
             </button>
           </div>
         </div>
       </div>
-
-      <div class="double-rule mt-5"></div>
     </div>
   </header>
 
-  <!-- Sticky Sector Navigation -->
-  <nav aria-label="News sectors" class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-hairline">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div id="sectorTabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2.5">
-        <!-- Rendered by JS -->
+  <!-- Floating Liquid Glass Sector Bar (Sticky Navigation Layer) -->
+  <nav aria-label="News sectors" class="sticky top-3 z-30 px-4 sm:px-6 lg:px-8 mb-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="liquid-glass rounded-full p-1.5">
+        <div id="sectorTabs" class="flex items-center gap-1 overflow-x-auto no-scrollbar">
+          <!-- Rendered by JS -->
+        </div>
       </div>
     </div>
   </nav>
 
-  <!-- Main Content -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9">
+  <!-- Main Content (8pt Grid Rhythm) -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-12">
 
-    <!-- Status / Filter Banner (when searching or live-loaded) -->
-    <div id="statusBar" class="mb-6 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
-      <div class="flex items-center gap-2">
-        <span id="feedStatusDot" class="w-1.5 h-1.5 rounded-full bg-petrol"></span>
-        <span id="feedStatusText">Edition loaded · Updated 6:00 AM IST · 38 curated stories across 9 sectors</span>
-      </div>
-      <div id="searchSummary" class="hidden items-center gap-2 text-ink font-medium">
-        <span id="searchSummaryText"></span>
-        <button id="resetFiltersBtn" type="button" class="text-petrol hover:underline font-semibold">Reset</button>
+    <!-- Edition Meta Strip -->
+    <div class="mb-6 flex flex-wrap items-center justify-between gap-2 sf-footnote" style="color: var(--label-secondary);">
+      <span id="feedStatusText">Edition loaded · 38 stories across 9 sectors</span>
+      <div id="searchSummary" class="hidden items-center gap-3">
+        <span id="searchSummaryText" class="font-semibold" style="color: var(--label-primary);"></span>
+        <button id="resetFiltersBtn" type="button" class="tap-target px-3 rounded-full font-semibold" style="color: var(--system-blue); background: var(--system-blue-tint);">Reset</button>
       </div>
     </div>
 
-    <!-- All Sectors Hero (Lead + Morning Pulse + Current Affairs Spotlight) -->
-    <section id="heroSection" class="mb-10 space-y-8">
+    <!-- All Sectors Hero (Lead + Pulse + Current Affairs Spotlight) -->
+    <section id="heroSection" class="mb-10 space-y-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         <!-- Lead Story (7 cols) -->
         <div id="leadStoryContainer" class="lg:col-span-7 flex"></div>
 
-        <!-- Morning Pulse Quick-Scan (5 cols) -->
-        <aside class="lg:col-span-5 bg-white border border-hairline rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
+        <!-- Grouped Pulse Card (5 cols) -->
+        <aside class="lg:col-span-5 hig-card p-6 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between pb-3 mb-4 border-b border-hairline">
+            <div class="flex items-center justify-between pb-4 mb-4" style="border-bottom: 0.5px solid var(--separator);">
               <div class="flex items-center gap-2">
-                <span id="pulseIconWrap" class="inline-flex"><i data-lucide="sunrise" class="w-4 h-4 text-petrol"></i></span>
-                <h2 id="pulseHeading" class="text-xs font-bold uppercase tracking-[0.16em] text-ink">Morning Pulse · 2-Min Scan</h2>
+                <span id="pulseIconWrap" class="inline-flex" style="color: var(--system-blue);"><i data-lucide="sunrise" class="w-4 h-4"></i></span>
+                <h2 id="pulseHeading" class="sf-footnote font-bold uppercase tracking-wider" style="color: var(--label-primary);">Morning Pulse · 2-Min Scan</h2>
               </div>
-              <span class="text-[11px] text-muted">Top 5 Today</span>
+              <span class="sf-caption-1 font-medium" style="color: var(--label-tertiary);">Top 5</span>
             </div>
-            <ol id="pulseList" class="divide-y divide-hairline"></ol>
+            <ol id="pulseList" class="divide-y" style="--tw-divide-opacity: 1;"></ol>
           </div>
-          <div class="pt-4 mt-4 border-t border-hairline flex items-center justify-between text-xs text-muted">
-            <span>Click any headline for quick brief</span>
-            <button id="jumpToKarnatakaBtn" type="button" class="font-semibold text-petrol hover:underline inline-flex items-center gap-1">
-              <span>Karnataka Desk</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          <div class="pt-4 mt-4 flex items-center justify-between gap-2" style="border-top: 0.5px solid var(--separator);">
+            <span class="sf-caption-1" style="color: var(--label-tertiary);">Tap any story to read brief</span>
+            <button id="jumpToKarnatakaBtn" type="button" class="tap-target px-3 rounded-full sf-footnote font-semibold inline-flex items-center gap-1" style="color: var(--system-blue);">
+              <span>Karnataka</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
             </button>
           </div>
         </aside>
       </div>
 
-      <!-- Current Affairs Spotlight Band (India & Karnataka) -->
-      <div class="rounded-2xl border border-ambered-border bg-ambered-bg p-5 sm:p-6">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-ambered-border/80">
-          <div class="flex items-center gap-2.5">
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-white border border-ambered-border text-ambered">
-              <i data-lucide="book-open-check" class="w-4 h-4"></i>
+      <!-- Current Affairs Grouped Spotlight -->
+      <div class="hig-card p-6" style="border-color: var(--ca-border);">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-4" style="border-bottom: 0.5px solid var(--separator);">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-xl inline-flex items-center justify-center shrink-0" style="background: var(--system-orange-tint); color: var(--system-orange);">
+              <i data-lucide="book-open-check" class="w-5 h-5"></i>
             </span>
             <div>
-              <h2 class="font-serif text-xl font-semibold text-ink leading-tight">Current Affairs — India &amp; Karnataka</h2>
-              <p class="text-xs text-slatewarm">Key policy, constitutional, economic &amp; state updates for daily awareness</p>
+              <h2 class="sf-title-3" style="color: var(--label-primary);">Current Affairs — India &amp; Karnataka</h2>
+              <p class="sf-footnote" style="color: var(--label-secondary);">Polity, economy, schemes &amp; state updates curated for daily awareness</p>
             </div>
           </div>
-          <button id="viewAllCurrentAffairsBtn" type="button" class="self-start sm:self-auto inline-flex items-center gap-1.5 text-xs font-semibold text-ambered hover:underline">
-            <span>View all Current Affairs</span>
-            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          <button id="viewAllCurrentAffairsBtn" type="button" class="tap-target self-start sm:self-auto px-4 rounded-full inline-flex items-center gap-1 sf-footnote font-semibold" style="background: var(--system-orange-tint); color: var(--system-orange);">
+            <span>See All</span>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
           </button>
         </div>
         <div id="caSpotlightGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
       </div>
     </section>
 
-    <!-- Section Header for Grid -->
-    <div id="gridHeader" class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5 pb-3 border-b border-hairline">
+    <!-- Topic Hero Banner (Shown at top of each sector tab) -->
+    <section id="topicBanner" class="hidden mb-8">
+      <div class="relative overflow-hidden rounded-[22px] h-52 sm:h-64 shadow-sm" style="border: 0.5px solid var(--separator);">
+        <img id="topicBannerImg" src="" alt="" class="w-full h-full object-cover" />
+        <div class="absolute inset-0" style="background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.28) 45%, rgba(0,0,0,0.74) 100%);"></div>
+        <div class="absolute inset-x-0 bottom-0 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <span id="topicBannerPill" class="inline-flex items-center gap-1.5 sf-caption-1 font-semibold px-3 py-1 rounded-full mb-2 text-white" style="background: rgba(255,255,255,0.22); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);"></span>
+            <h2 id="topicBannerTitle" class="sf-title-1 text-white"></h2>
+            <p id="topicBannerDesc" class="sf-subhead text-white/85 mt-1 max-w-2xl"></p>
+          </div>
+          <span id="topicBannerCount" class="self-start sm:self-auto sf-footnote font-semibold px-3.5 py-1.5 rounded-full text-white shrink-0" style="background: rgba(255,255,255,0.20); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Header -->
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
       <div>
-        <h2 id="gridTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-ink">All Sectors</h2>
-        <p id="gridSubtitle" class="text-sm text-slatewarm mt-0.5">Fresh verified reporting across global, national, and Karnataka desks.</p>
+        <h2 id="gridTitle" class="sf-title-2" style="color: var(--label-primary);">Latest Stories</h2>
+        <p id="gridSubtitle" class="sf-subhead mt-0.5" style="color: var(--label-secondary);">Fresh verified reporting across global, national, and Karnataka desks.</p>
       </div>
       <div class="flex items-center gap-2">
-        <span id="storyCountBadge" class="text-xs font-medium px-3 py-1 rounded-full bg-white border border-hairline text-slatewarm">0 stories</span>
-        <button id="clearSavedBtn" type="button" class="hidden text-xs font-semibold px-3 py-1 rounded-full border border-red-200 bg-red-50 text-red-700 hover:bg-red-100 transition-colors">
+        <span id="storyCountBadge" class="sf-footnote font-semibold px-3.5 py-2 rounded-full" style="background: var(--fill-tertiary); color: var(--label-secondary);">0 stories</span>
+        <button id="clearSavedBtn" type="button" class="hidden tap-target px-4 rounded-full sf-footnote font-semibold" style="background: var(--system-red-tint); color: var(--system-red);">
           Clear Saved
         </button>
       </div>
     </div>
 
-    <!-- Confirm Clear Saved Inline Banner -->
-    <div id="confirmClearBar" class="hidden mb-5 p-3.5 rounded-xl bg-red-50 border border-red-200 flex flex-wrap items-center justify-between gap-3 text-sm">
-      <span class="text-red-900 font-medium">Remove all bookmarked stories from this browser?</span>
+    <!-- In-Page Confirm Clear Saved Banner -->
+    <div id="confirmClearBar" class="hidden mb-6 p-4 rounded-2xl flex flex-wrap items-center justify-between gap-3" style="background: var(--system-red-tint); border: 0.5px solid var(--system-red);">
+      <span class="sf-subhead font-semibold" style="color: var(--label-primary);">Remove all bookmarked stories from this browser?</span>
       <div class="flex items-center gap-2">
-        <button id="cancelClearSavedBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white border border-hairline text-xs font-semibold text-ink hover:bg-paper">Cancel</button>
-        <button id="confirmClearSavedBtn" type="button" class="px-3 py-1.5 rounded-lg bg-red-700 text-white text-xs font-semibold hover:bg-red-800">Yes, clear all</button>
+        <button id="cancelClearSavedBtn" type="button" class="tap-target px-4 rounded-full sf-footnote font-semibold" style="background: var(--bg-secondary); color: var(--label-primary);">Cancel</button>
+        <button id="confirmClearSavedBtn" type="button" class="tap-target px-4 rounded-full sf-footnote font-semibold text-white" style="background: var(--system-red);">Clear All</button>
       </div>
     </div>
 
-    <!-- Articles Grid -->
-    <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    <!-- Stories Grid (8pt Multiple Gaps: 16px / 24px) -->
+    <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
     <!-- Empty State -->
-    <div id="emptyState" class="hidden py-16 text-center bg-white border border-hairline rounded-2xl px-6">
-      <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-paper border border-hairline flex items-center justify-center text-muted">
-        <i data-lucide="newspaper" class="w-5 h-5"></i>
+    <div id="emptyState" class="hidden hig-card py-16 px-6 text-center">
+      <div class="w-12 h-12 mx-auto mb-3 rounded-2xl inline-flex items-center justify-center" style="background: var(--fill-tertiary); color: var(--label-tertiary);">
+        <i data-lucide="newspaper" class="w-6 h-6"></i>
       </div>
-      <h3 id="emptyTitle" class="font-serif text-xl font-semibold text-ink">No matching stories</h3>
-      <p id="emptyDesc" class="text-sm text-slatewarm mt-1 max-w-md mx-auto">Try clearing your search or switching to another sector.</p>
-      <button id="emptyResetBtn" type="button" class="mt-4 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-petrol text-white text-xs font-semibold hover:bg-petrol-dark transition-colors">
-        Back to All Sectors
+      <h3 id="emptyTitle" class="sf-title-3" style="color: var(--label-primary);">No matching stories</h3>
+      <p id="emptyDesc" class="sf-subhead mt-1 max-w-md mx-auto" style="color: var(--label-secondary);">Try clearing your search or switching back to All Sectors.</p>
+      <button id="emptyResetBtn" type="button" class="tap-target mt-5 px-5 rounded-full sf-subhead font-semibold text-white" style="background: var(--system-blue);">
+        Show All Sectors
       </button>
     </div>
   </main>
 
-  <!-- Minimal Editorial Footer -->
-  <footer class="mt-12 bg-white border-t border-hairline">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
-      <div class="flex items-center gap-2">
-        <span id="footerBrand" class="font-serif font-semibold text-ink text-sm">The Morning Brief</span>
+  <!-- Minimal Apple-style Footer (No GitHub text) -->
+  <footer class="py-6" style="border-top: 0.5px solid var(--separator);">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 sf-footnote" style="color: var(--label-tertiary);">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+        <span id="footerBrand" class="font-semibold" style="color: var(--label-primary);">The Morning Brief</span>
         <span>·</span>
-        <span>Auto-refreshes every 3h (6 AM – 6 PM IST) · Overnight news delivered at 6:00 AM IST</span>
+        <span>Refreshes every 2 hours (6 AM – 11 PM IST) · Overnight (12 AM – 5 AM) at 6 AM IST</span>
       </div>
-      <div class="flex items-center gap-4">
-        <button id="footerDeployBtn" type="button" class="hover:text-petrol font-medium transition-colors">GitHub Pages Setup Guide</button>
-        <button id="scrollTopBtn" type="button" class="hover:text-ink font-medium inline-flex items-center gap-1 transition-colors">
-          <span>Back to top</span>
-          <i data-lucide="arrow-up" class="w-3.5 h-3.5"></i>
-        </button>
-      </div>
+      <button id="scrollTopBtn" type="button" class="tap-target px-3 rounded-full font-semibold inline-flex items-center gap-1" style="color: var(--system-blue);">
+        <span>Top</span>
+        <i data-lucide="arrow-up" class="w-4 h-4"></i>
+      </button>
     </div>
   </footer>
 
-  <!-- Reader Modal -->
-  <div id="readerModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/40 backdrop-blur-[2px]" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
-    <div class="bg-white border border-hairline rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
-      <div class="sticky top-0 bg-white/95 backdrop-blur border-b border-hairline px-6 py-4 flex items-center justify-between gap-3">
-        <div class="flex items-center gap-2">
-          <span id="readerSectorBadge" class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full"></span>
-          <span id="readerSourceMeta" class="text-xs text-muted"></span>
+  <!-- Translucent Material Reader Sheet -->
+  <div id="readerModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4" style="background: rgba(0, 0, 0, 0.36); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="hig-card max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl" style="border-radius: 24px;">
+      <div class="sticky top-0 px-6 py-3 flex items-center justify-between gap-3" style="background: var(--glass-bg-elevated); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 0.5px solid var(--separator);">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="readerSectorBadge" class="sf-caption-1 font-semibold px-3 py-1 rounded-full shrink-0"></span>
+          <span id="readerSourceMeta" class="sf-footnote truncate" style="color: var(--label-secondary);"></span>
         </div>
-        <button id="closeReaderBtn" type="button" aria-label="Close reader" class="p-1.5 rounded-full text-muted hover:text-ink hover:bg-paper transition-colors">
+        <button id="closeReaderBtn" type="button" aria-label="Close reader" class="tap-target w-11 rounded-full inline-flex items-center justify-center shrink-0" style="background: var(--fill-tertiary); color: var(--label-primary);">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
 
-      <div class="px-6 py-6 sm:px-8 sm:py-7">
-        <h2 id="readerTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-ink leading-snug"></h2>
-        <p id="readerDateLine" class="mt-2 text-xs text-muted"></p>
+      <div id="readerImgWrap" class="w-full aspect-video overflow-hidden" style="background: var(--bg-tertiary);">
+        <img id="readerImg" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+      <div class="p-6 sm:p-8">
+        <h2 id="readerTitle" class="sf-title-1" style="color: var(--label-primary);"></h2>
+        <p id="readerDateLine" class="mt-2 sf-footnote" style="color: var(--label-tertiary);"></p>
 
-        <div id="readerKeyFactBox" class="hidden mt-5 p-4 rounded-xl bg-ambered-bg border border-ambered-border">
-          <p class="text-[11px] font-bold uppercase tracking-wider text-ambered mb-1">Key Takeaway · Current Affairs</p>
-          <p id="readerKeyFactText" class="text-sm text-ink leading-relaxed font-medium"></p>
+        <div id="readerKeyFactBox" class="hidden mt-5 p-4 rounded-2xl" style="background: var(--ca-inset); border: 0.5px solid var(--ca-border);">
+          <p class="sf-caption-2 font-bold uppercase tracking-wider mb-1" style="color: var(--system-orange);">Key Takeaway · Current Affairs</p>
+          <p id="readerKeyFactText" class="sf-subhead font-medium" style="color: var(--label-primary);"></p>
         </div>
 
-        <p id="readerSummary" class="mt-5 text-base text-slatewarm leading-relaxed"></p>
+        <p id="readerSummary" class="mt-5 sf-body" style="color: var(--label-secondary);"></p>
 
-        <div class="mt-7 pt-5 border-t border-hairline flex flex-wrap items-center justify-between gap-3">
+        <div class="mt-8 pt-5 flex flex-wrap items-center justify-between gap-3" style="border-top: 0.5px solid var(--separator);">
           <div class="flex items-center gap-2">
-            <button id="readerSaveBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-hairline text-xs font-semibold text-ink hover:bg-paper transition-colors">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
-              <span id="readerSaveLabel">Save Story</span>
+            <button id="readerSaveBtn" type="button" class="tap-target px-4 rounded-full sf-footnote font-semibold inline-flex items-center gap-1.5" style="background: var(--fill-tertiary); color: var(--label-primary);">
+              <i data-lucide="bookmark" class="w-4 h-4"></i>
+              <span id="readerSaveLabel">Save</span>
             </button>
-            <button id="readerCopyBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-hairline text-xs font-semibold text-ink hover:bg-paper transition-colors">
-              <i data-lucide="link" class="w-3.5 h-3.5"></i>
+            <button id="readerCopyBtn" type="button" class="tap-target px-4 rounded-full sf-footnote font-semibold inline-flex items-center gap-1.5" style="background: var(--fill-tertiary); color: var(--label-primary);">
+              <i data-lucide="link" class="w-4 h-4"></i>
               <span>Copy Link</span>
             </button>
           </div>
-          <a id="readerExternalLink" href="https://www.thehindu.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-petrol text-white text-xs font-semibold hover:bg-petrol-dark transition-colors">
-            <span>Read Full Article</span>
-            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          <a id="readerExternalLink" href="https://www.thehindu.com/" target="_blank" rel="noopener noreferrer" class="tap-target px-5 rounded-full sf-footnote font-semibold text-white inline-flex items-center gap-1.5" style="background: var(--system-blue);">
+            <span>Read Full Story</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
           </a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Beginner GitHub Pages Deployment Guide Modal -->
-  <div id="deployModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/40 backdrop-blur-[2px]" role="dialog" aria-modal="true" aria-labelledby="deployModalTitle">
-    <div class="bg-white border border-hairline rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
-      <div class="sticky top-0 bg-white/95 backdrop-blur border-b border-hairline px-6 py-4 flex items-center justify-between">
-        <div>
-          <p class="text-[11px] font-bold uppercase tracking-wider text-petrol">No Coding Needed · 5-Minute Setup</p>
-          <h2 id="deployModalTitle" class="font-serif text-2xl font-semibold text-ink">Publish Free on GitHub Pages</h2>
-        </div>
-        <button id="closeDeployBtn" type="button" aria-label="Close setup guide" class="p-1.5 rounded-full text-muted hover:text-ink hover:bg-paper transition-colors">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-
-      <div class="px-6 py-6 space-y-4 text-sm text-slatewarm">
-        <p class="leading-relaxed">
-          Your downloadable <code class="px-1.5 py-0.5 rounded bg-paper border border-hairline text-ink text-xs">morning-brief-github.zip</code> contains everything needed for a live personal news site that automatically fetches fresh headlines every 3 hours from <strong class="text-ink">6:00 AM to 6:00 PM IST</strong> (6 AM, 9 AM, 12 PM, 3 PM, 6 PM), with all overnight news bundled into the <strong class="text-ink">6:00 AM IST</strong> morning edition.
-        </p>
-
-        <ol class="space-y-3">
-          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
-            <p class="font-semibold text-ink">1. Create a free GitHub account &amp; repository</p>
-            <p class="mt-1 text-xs leading-relaxed">Sign up at <strong>github.com</strong>, click the <strong>+</strong> icon (top right) &rarr; <strong>New repository</strong>, name it <code class="text-ink">morning-news</code>, select <strong>Public</strong>, and click <strong>Create repository</strong>.</p>
-          </li>
-          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
-            <p class="font-semibold text-ink">2. Upload the unzipped project files</p>
-            <p class="mt-1 text-xs leading-relaxed">Unzip <code class="text-ink">morning-brief-github.zip</code> on your Mac. On GitHub, click <strong>uploading an existing file</strong> and drag all files inside the folder (<code class="text-ink">index.html</code>, <code class="text-ink">fetch_news.py</code>, <code class="text-ink">data/</code>, and <code class="text-ink">.github/</code>) into the page, then click <strong>Commit changes</strong>.</p>
-          </li>
-          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
-            <p class="font-semibold text-ink">3. Turn on GitHub Pages (makes your website live)</p>
-            <p class="mt-1 text-xs leading-relaxed">Open <strong>Settings &rarr; Pages</strong>. Under <em>Build and deployment &rarr; Branch</em>, select <strong>main</strong> and <strong>/(root)</strong>, then click <strong>Save</strong>. Your live link (<code class="text-ink">https://yourname.github.io/morning-news/</code>) appears in ~1 minute.</p>
-          </li>
-          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
-            <p class="font-semibold text-ink">4. Allow automatic 3-hour daytime updates</p>
-            <p class="mt-1 text-xs leading-relaxed">Go to <strong>Settings &rarr; Actions &rarr; General</strong>, scroll to <em>Workflow permissions</em>, select <strong>Read and write permissions</strong>, and click <strong>Save</strong>.</p>
-          </li>
-          <li class="p-3.5 rounded-xl bg-paper border border-hairline">
-            <p class="font-semibold text-ink">5. Test your first live fetch anytime</p>
-            <p class="mt-1 text-xs leading-relaxed">Click the <strong>Actions</strong> tab &rarr; <strong>Daily Morning News Refresh</strong> &rarr; <strong>Run workflow</strong>. From then on, it refreshes automatically at 6 AM, 9 AM, 12 PM, 3 PM &amp; 6 PM IST, delivering overnight news every morning at 6:00 AM IST!</p>
-          </li>
-        </ol>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Notification -->
-  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 opacity-0 translate-y-2 transition-all duration-200 bg-ink text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg">
+  <!-- Liquid Glass Toast Pill -->
+  <div id="toast" class="pointer-events-none fixed bottom-6 right-6 z-50 opacity-0 translate-y-2 transition-all duration-200 liquid-glass sf-footnote font-semibold px-4 py-2.5 rounded-full" style="color: var(--label-primary);">
     Link copied
   </div>
 
   <script>
     const SECTORS = [
-      { id: 'all', label: 'All Sectors', desc: 'Fresh verified reporting across global, national, and Karnataka desks.', dot: '#0F4C5C', badgeBg: '#EDF5F7', badgeText: '#0F4C5C' },
-      { id: 'world', label: 'World', desc: 'International affairs, diplomacy, and global developments.', dot: '#1D4ED8', badgeBg: '#EFF6FF', badgeText: '#1E40AF' },
-      { id: 'india', label: 'India', desc: 'National governance, courts, parliament, and major domestic news.', dot: '#0F4C5C', badgeBg: '#EDF5F7', badgeText: '#0F4C5C' },
-      { id: 'karnataka', label: 'Karnataka', desc: 'Bengaluru, state administration, heritage, education, and district updates.', dot: '#15803D', badgeBg: '#F0FDF4', badgeText: '#166534' },
-      { id: 'current_affairs', label: 'Current Affairs', desc: 'India & Karnataka polity, economy, schemes, and exam-ready facts.', dot: '#B45309', badgeBg: '#FFF7ED', badgeText: '#9A3412' },
-      { id: 'business', label: 'Business', desc: 'Markets, taxation, banking, FDI, and corporate developments.', dot: '#0369A1', badgeBg: '#F0F9FF', badgeText: '#075985' },
-      { id: 'tech', label: 'Tech & AI', desc: 'Artificial intelligence, semiconductors, cybersecurity, and enterprise tech.', dot: '#6D28D9', badgeBg: '#F5F3FF', badgeText: '#5B21B6' },
-      { id: 'science', label: 'Science', desc: 'Space missions, physics, environment, and public health.', dot: '#0F766E', badgeBg: '#F0FDFA', badgeText: '#115E59' },
-      { id: 'sports', label: 'Sports', desc: 'Cricket, football, and major international fixtures.', dot: '#BE123C', badgeBg: '#FFF1F2', badgeText: '#9F1239' },
-      { id: 'culture', label: 'Culture', desc: 'Cinema, theatre, arts, and Bengaluru cultural highlights.', dot: '#9333EA', badgeBg: '#FAF5FF', badgeText: '#7E22CE' },
-      { id: 'saved', label: 'Saved', desc: 'Stories you bookmarked to read later in this browser.', dot: '#141413', badgeBg: '#F5F5F4', badgeText: '#141413' },
+      { id: 'all', label: 'All', desc: 'Fresh verified reporting across global, national, and Karnataka desks.', colorVar: '--system-blue', tintVar: '--system-blue-tint' },
+      { id: 'world', label: 'World', desc: 'International affairs, diplomacy, and global developments.', colorVar: '--system-blue', tintVar: '--system-blue-tint' },
+      { id: 'india', label: 'India', desc: 'National governance, courts, parliament, and major domestic news.', colorVar: '--system-indigo', tintVar: '--system-indigo-tint' },
+      { id: 'karnataka', label: 'Karnataka', desc: 'Bengaluru, state administration, heritage, education, and district updates.', colorVar: '--system-green', tintVar: '--system-green-tint' },
+      { id: 'current_affairs', label: 'Current Affairs', desc: 'India & Karnataka polity, economy, schemes, and exam-ready facts.', colorVar: '--system-orange', tintVar: '--system-orange-tint' },
+      { id: 'business', label: 'Business', desc: 'Markets, taxation, banking, FDI, and corporate developments.', colorVar: '--system-teal', tintVar: '--system-teal-tint' },
+      { id: 'tech', label: 'Tech & AI', desc: 'Artificial intelligence, semiconductors, cybersecurity, and enterprise tech.', colorVar: '--system-purple', tintVar: '--system-purple-tint' },
+      { id: 'science', label: 'Science', desc: 'Space missions, physics, environment, and public health.', colorVar: '--system-teal', tintVar: '--system-teal-tint' },
+      { id: 'sports', label: 'Sports', desc: 'Cricket, football, and major international fixtures.', colorVar: '--system-pink', tintVar: '--system-pink-tint' },
+      { id: 'culture', label: 'Culture', desc: 'Cinema, theatre, arts, and Bengaluru cultural highlights.', colorVar: '--system-purple', tintVar: '--system-purple-tint' },
+      { id: 'saved', label: 'Saved', desc: 'Stories you bookmarked to read later in this browser.', colorVar: '--system-blue', tintVar: '--system-blue-tint' },
     ];
 
+    const SECTOR_IMAGES = {
+      world: "./assets/world.jpg",
+      india: "./assets/india.jpg",
+      karnataka: "./assets/karnataka.jpg",
+      current_affairs: "./assets/current_affairs.jpg",
+      business: "./assets/business.jpg",
+      tech: "./assets/tech.jpg",
+      science: "./assets/science.jpg",
+      sports: "./assets/sports.jpg",
+      culture: "./assets/culture.jpg",
+    };
+
+    function getArticleImage(art) {
+      if (art && art.image && /^https:\/\//.test(art.image)) {
+        return art.image;
+      }
+      return SECTOR_IMAGES[art && art.sector] || SECTOR_IMAGES.world;
+    }
+
+    function getFallbackImage(sector) {
+      return SECTOR_IMAGES[sector] || SECTOR_IMAGES.world;
+    }
+
     const FALLBACK_EDITION = {
-      updated_at_ist: '25 Dec 2026, 03:00 PM IST',
-      edition_slot: '3:00 PM IST Edition (Overnight bundled at 6:00 AM)',
+      updated_at_ist: '25 Dec 2026, 08:00 PM IST',
+      edition_slot: '8:00 PM IST Evening Edition',
       edition_date: 'Friday, 25 December 2026',
       articles: [
         // WORLD
@@ -804,6 +999,13 @@
     };
 
     const STORAGE_KEY = 'morning_brief_saved_v1';
+    const PREFS_KEY = 'morning_brief_prefs_v1';
+
+    const TYPE_SCALES = [
+      { id: 'default', label: '100%' },
+      { id: 'large', label: '112%' },
+      { id: 'xl', label: '124%' },
+    ];
 
     const state = {
       edition: FALLBACK_EDITION,
@@ -812,27 +1014,59 @@
       searchQuery: '',
       savedIds: new Set(),
       activeArticleId: null,
+      theme: 'light',
+      typeScaleIdx: 0,
     };
 
-    function loadSaved() {
+    function loadPrefs() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          if (Array.isArray(parsed)) {
-            state.savedIds = new Set(parsed);
+          if (Array.isArray(parsed)) state.savedIds = new Set(parsed);
+        }
+        const prefsRaw = localStorage.getItem(PREFS_KEY);
+        if (prefsRaw) {
+          const prefs = JSON.parse(prefsRaw);
+          if (prefs.theme === 'dark' || prefs.theme === 'light') state.theme = prefs.theme;
+          if (typeof prefs.typeScaleIdx === 'number' && TYPE_SCALES[prefs.typeScaleIdx]) {
+            state.typeScaleIdx = prefs.typeScaleIdx;
           }
         }
       } catch (e) {
-        state.savedIds = new Set();
+        // Storage unavailable
       }
+      applyAppearance();
     }
 
     function persistSaved() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(state.savedIds)));
-      } catch (e) {
-        // Storage unavailable in restricted context
+      } catch (e) {}
+    }
+
+    function persistPrefs() {
+      try {
+        localStorage.setItem(PREFS_KEY, JSON.stringify({
+          theme: state.theme,
+          typeScaleIdx: state.typeScaleIdx,
+        }));
+      } catch (e) {}
+    }
+
+    function applyAppearance() {
+      document.documentElement.setAttribute('data-theme', state.theme);
+      const scale = TYPE_SCALES[state.typeScaleIdx] || TYPE_SCALES[0];
+      document.documentElement.setAttribute('data-type-scale', scale.id);
+      const scaleLbl = document.getElementById('typeScaleLabel');
+      if (scaleLbl) scaleLbl.textContent = scale.label;
+      const iconWrap = document.getElementById('themeIconWrap');
+      if (iconWrap) {
+        const iconName = state.theme === 'dark' ? 'sun' : 'moon';
+        iconWrap.innerHTML = `<i data-lucide="${iconName}" class="w-4 h-4"></i>`;
+        if (window.lucide && typeof window.lucide.createIcons === 'function') {
+          window.lucide.createIcons();
+        }
       }
     }
 
@@ -898,21 +1132,21 @@
       }
       if (iconWrap && iconWrap.getAttribute('data-current-icon') !== period.icon) {
         iconWrap.setAttribute('data-current-icon', period.icon);
-        iconWrap.innerHTML = `<i data-lucide="${period.icon}" class="w-4 h-4 text-petrol"></i>`;
+        iconWrap.innerHTML = `<i data-lucide="${period.icon}" class="w-4 h-4"></i>`;
         if (window.lucide && typeof window.lucide.createIcons === 'function') {
           window.lucide.createIcons();
         }
       }
-      document.title = `${period.title} — World, India & Karnataka Daily Edition`;
+      document.title = `${period.title} — World, India & Karnataka`;
     }
 
     function updateCountdown() {
       const now = new Date();
-      // Compute IST (UTC+5:30)
       const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
       const istNow = new Date(utcMs + 5.5 * 3600000);
       updateTimeBranding(istNow);
-      const slots = [6, 9, 12, 15, 18];
+
+      const slots = [6, 8, 10, 12, 14, 16, 18, 20, 22, 23];
       let nextSlot = null;
       let isOvernight = false;
 
@@ -949,7 +1183,7 @@
         showToast('Removed from Saved');
       } else {
         state.savedIds.add(articleId);
-        showToast('Saved for later reading');
+        showToast('Saved for later');
       }
       persistSaved();
       renderAll();
@@ -979,18 +1213,19 @@
       container.innerHTML = SECTORS.map((sec) => {
         const isActive = state.activeSector === sec.id;
         const count = sec.id === 'saved' ? state.savedIds.size : null;
-        const activeClasses = isActive
-          ? 'bg-ink text-white border-ink shadow-xs'
-          : 'bg-transparent text-slatewarm border-transparent hover:bg-paper hover:text-ink';
+        const styleAttr = isActive
+          ? 'background: var(--system-blue); color: #FFFFFF;'
+          : 'background: transparent; color: var(--label-primary);';
         return `
           <button
             type="button"
             data-sector="${sec.id}"
-            class="sector-tab shrink-0 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors ${activeClasses}"
+            class="sector-tab tap-target shrink-0 inline-flex items-center justify-center gap-1.5 px-4 rounded-full sf-footnote font-semibold transition-all"
+            style="${styleAttr}"
           >
-            ${!isActive && sec.id !== 'all' && sec.id !== 'saved' ? `<span class="w-1.5 h-1.5 rounded-full" style="background:${sec.dot}"></span>` : ''}
+            ${!isActive && sec.id !== 'all' && sec.id !== 'saved' ? `<span class="w-2 h-2 rounded-full shrink-0" style="background: var(${sec.colorVar});"></span>` : ''}
             <span>${escapeHtml(sec.label)}</span>
-            ${count !== null ? `<span class="px-1.5 py-0.2 rounded-full text-[10px] ${isActive ? 'bg-white/20 text-white' : 'bg-petrol-light text-petrol'}">${count}</span>` : ''}
+            ${count !== null ? `<span class="px-1.5 py-0.5 rounded-full sf-caption-2 font-bold" style="${isActive ? 'background: rgba(255,255,255,0.22); color: #FFFFFF;' : 'background: var(--system-blue-tint); color: var(--system-blue);'}">${count}</span>` : ''}
           </button>
         `;
       }).join('');
@@ -1009,37 +1244,44 @@
       const leadMeta = getSectorMeta(lead.sector);
       const isLeadSaved = state.savedIds.has(lead.id);
 
+      const leadImg = getArticleImage(lead);
+      const leadFallback = getFallbackImage(lead.sector);
       document.getElementById('leadStoryContainer').innerHTML = `
-        <article class="editorial-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between w-full cursor-pointer" data-open-id="${lead.id}">
+        <article class="hig-card hig-card-interactive overflow-hidden flex flex-col justify-between w-full cursor-pointer" data-open-id="${lead.id}">
+          <div class="w-full aspect-video overflow-hidden" style="background: var(--bg-tertiary);">
+            <img src="${escapeHtml(leadImg)}" data-fallback="${escapeHtml(leadFallback)}" alt="${escapeHtml(lead.title)}" class="story-img w-full h-full object-cover" loading="lazy" />
+          </div>
+          <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <div class="flex items-center gap-2">
-                <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full" style="background:${leadMeta.badgeBg}; color:${leadMeta.badgeText}">
-                  Lead Story · ${escapeHtml(leadMeta.label)}
+                <span class="sf-caption-1 font-semibold px-3 py-1 rounded-full" style="background: var(${leadMeta.tintVar}); color: var(${leadMeta.colorVar});">
+                  Top Story · ${escapeHtml(leadMeta.label)}
                 </span>
-                <span class="text-xs text-muted">${escapeHtml(lead.publishedAt)}</span>
+                <span class="sf-caption-1" style="color: var(--label-tertiary);">${escapeHtml(lead.publishedAt)}</span>
               </div>
-              <button type="button" data-save-id="${lead.id}" aria-label="Bookmark story" class="save-btn p-2 rounded-full border border-hairline hover:bg-paper transition-colors ${isLeadSaved ? 'text-petrol bg-petrol-light border-petrol/30' : 'text-muted'}">
+              <button type="button" data-save-id="${lead.id}" aria-label="Bookmark story" class="save-btn tap-target w-11 rounded-full inline-flex items-center justify-center transition-colors" style="${isLeadSaved ? 'background: var(--system-blue-tint); color: var(--system-blue);' : 'background: var(--fill-tertiary); color: var(--label-secondary);'}">
                 <i data-lucide="bookmark" class="w-4 h-4 ${isLeadSaved ? 'fill-current' : ''}"></i>
               </button>
             </div>
-            <h2 class="font-serif text-2xl sm:text-4xl font-semibold text-ink leading-[1.18] tracking-tight">
+            <h2 class="sf-title-1" style="color: var(--label-primary);">
               ${escapeHtml(lead.title)}
             </h2>
-            <p class="mt-4 text-sm sm:text-base text-slatewarm leading-relaxed">
+            <p class="mt-4 sf-callout" style="color: var(--label-secondary);">
               ${escapeHtml(lead.summary)}
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-hairline flex flex-wrap items-center justify-between gap-3">
-            <div class="flex items-center gap-2 text-xs text-muted">
-              <span class="font-semibold text-ink">${escapeHtml(lead.source)}</span>
+          <div class="mt-6 pt-4 flex flex-wrap items-center justify-between gap-3" style="border-top: 0.5px solid var(--separator);">
+            <div class="flex items-center gap-2 sf-footnote" style="color: var(--label-tertiary);">
+              <span class="font-semibold" style="color: var(--label-primary);">${escapeHtml(lead.source)}</span>
               <span>·</span>
               <span>${escapeHtml(lead.readTime || '2 min read')}</span>
             </div>
-            <span class="inline-flex items-center gap-1 text-xs font-semibold text-petrol">
-              <span>Open Full Brief</span>
-              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            <span class="inline-flex items-center gap-1 sf-footnote font-semibold" style="color: var(--system-blue);">
+              <span>Read Brief</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
             </span>
+          </div>
           </div>
         </article>
       `;
@@ -1049,15 +1291,15 @@
       document.getElementById('pulseList').innerHTML = pulseFinal.map((item, idx) => {
         const meta = getSectorMeta(item.sector);
         return `
-          <li class="py-3 first:pt-0 last:pb-0">
-            <button type="button" data-open-id="${item.id}" class="w-full text-left group flex items-start gap-3">
-              <span class="font-serif text-lg font-semibold text-muted/70 group-hover:text-petrol leading-snug w-5 shrink-0">0${idx + 1}</span>
+          <li class="py-2 first:pt-0 last:pb-0" style="border-color: var(--separator);">
+            <button type="button" data-open-id="${item.id}" class="tap-target w-full text-left group flex items-start gap-3 py-1.5 rounded-xl">
+              <span class="sf-headline w-6 shrink-0" style="color: var(--label-tertiary);">0${idx + 1}</span>
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5 mb-0.5">
-                  <span class="w-1.5 h-1.5 rounded-full shrink-0" style="background:${meta.dot}"></span>
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-muted">${escapeHtml(meta.label)}</span>
+                  <span class="w-1.5 h-1.5 rounded-full shrink-0" style="background: var(${meta.colorVar});"></span>
+                  <span class="sf-caption-2 font-semibold uppercase tracking-wider" style="color: var(${meta.colorVar});">${escapeHtml(meta.label)}</span>
                 </div>
-                <p class="text-sm font-medium text-ink group-hover:text-petrol leading-snug transition-colors line-clamp-2">
+                <p class="sf-subhead font-semibold leading-snug line-clamp-2" style="color: var(--label-primary);">
                   ${escapeHtml(item.title)}
                 </p>
               </div>
@@ -1068,15 +1310,15 @@
 
       const caItems = articles.filter((a) => a.sector === 'current_affairs').slice(0, 3);
       document.getElementById('caSpotlightGrid').innerHTML = caItems.map((item) => `
-        <article class="bg-white rounded-xl border border-ambered-border p-4 flex flex-col justify-between hover:shadow-md transition-shadow cursor-pointer" data-open-id="${item.id}">
+        <article class="rounded-2xl p-4 flex flex-col justify-between cursor-pointer transition-transform hover:-translate-y-0.5" style="background: var(--bg-tertiary); border: 0.5px solid var(--separator);" data-open-id="${item.id}">
           <div>
-            <p class="text-[11px] font-semibold text-ambered mb-1.5">${escapeHtml(item.source)}</p>
-            <h3 class="font-serif text-base font-semibold text-ink leading-snug line-clamp-2">${escapeHtml(item.title)}</h3>
-            ${item.keyFact ? `<p class="mt-2 text-xs text-slatewarm bg-ambered-bg px-2.5 py-2 rounded-lg border border-ambered-border/70 leading-relaxed line-clamp-2">${escapeHtml(item.keyFact)}</p>` : ''}
+            <p class="sf-caption-1 font-semibold mb-1.5" style="color: var(--system-orange);">${escapeHtml(item.source)}</p>
+            <h3 class="sf-headline line-clamp-2" style="color: var(--label-primary);">${escapeHtml(item.title)}</h3>
+            ${item.keyFact ? `<p class="mt-2.5 sf-footnote px-3 py-2 rounded-xl line-clamp-2" style="background: var(--bg-secondary); color: var(--label-secondary); border: 0.5px solid var(--separator);">${escapeHtml(item.keyFact)}</p>` : ''}
           </div>
-          <div class="mt-3 pt-2.5 border-t border-hairline flex items-center justify-between text-[11px] text-muted">
+          <div class="mt-3 pt-2.5 flex items-center justify-between sf-caption-1" style="border-top: 0.5px solid var(--separator); color: var(--label-tertiary);">
             <span>${escapeHtml(item.publishedAt)}</span>
-            <span class="font-semibold text-ambered">Read Note &rarr;</span>
+            <span class="font-semibold" style="color: var(--system-blue);">Read &rsaquo;</span>
           </div>
         </article>
       `).join('');
@@ -1087,11 +1329,23 @@
       const meta = getSectorMeta(state.activeSector);
       const isSearching = Boolean(state.searchQuery.trim());
 
+      const topicBanner = document.getElementById('topicBanner');
+      const showTopicBanner = !isSearching && Boolean(SECTOR_IMAGES[state.activeSector]);
+      topicBanner.classList.toggle('hidden', !showTopicBanner);
+      if (showTopicBanner) {
+        document.getElementById('topicBannerImg').src = SECTOR_IMAGES[state.activeSector];
+        document.getElementById('topicBannerImg').alt = `${meta.label} news`;
+        document.getElementById('topicBannerPill').textContent = `${meta.label} Desk`;
+        document.getElementById('topicBannerTitle').textContent = meta.label;
+        document.getElementById('topicBannerDesc').textContent = meta.desc;
+        document.getElementById('topicBannerCount').textContent = `${filtered.length} ${filtered.length === 1 ? 'story' : 'stories'}`;
+      }
+
       document.getElementById('gridTitle').textContent = isSearching
-        ? `Search Results`
+        ? 'Search Results'
         : state.activeSector === 'all'
           ? 'Latest Across All Sectors'
-          : meta.label;
+          : `${meta.label} Headlines`;
       document.getElementById('gridSubtitle').textContent = isSearching
         ? `Showing stories matching "${state.searchQuery.trim()}"`
         : meta.desc;
@@ -1112,7 +1366,6 @@
         searchSummary.classList.remove('flex');
       }
 
-      // Exclude lead story from main grid only on unfiltered All Sectors view
       const leadId = (state.edition.articles.find((a) => a.isLead) || state.edition.articles[0] || {}).id;
       const displayList = (state.activeSector === 'all' && !isSearching)
         ? filtered.filter((a) => a.id !== leadId)
@@ -1128,9 +1381,9 @@
         empty.classList.remove('hidden');
         document.getElementById('emptyTitle').textContent = state.activeSector === 'saved'
           ? 'No saved stories yet'
-          : 'No matching stories found';
+          : 'No matching stories';
         document.getElementById('emptyDesc').textContent = state.activeSector === 'saved'
-          ? 'Tap the bookmark icon on any story card to save it for later reading.'
+          ? 'Tap the bookmark icon on any story card to save it for later.'
           : 'Try a different keyword or switch back to All Sectors.';
         return;
       }
@@ -1139,35 +1392,42 @@
       grid.innerHTML = displayList.map((art) => {
         const sec = getSectorMeta(art.sector);
         const saved = state.savedIds.has(art.id);
+        const artImg = getArticleImage(art);
+        const artFallback = getFallbackImage(art.sector);
         return `
-          <article class="editorial-card rounded-2xl p-5 flex flex-col justify-between cursor-pointer" data-open-id="${art.id}">
+          <article class="hig-card hig-card-interactive overflow-hidden flex flex-col justify-between cursor-pointer" data-open-id="${art.id}">
+            <div class="w-full aspect-video overflow-hidden" style="background: var(--bg-tertiary);">
+              <img src="${escapeHtml(artImg)}" data-fallback="${escapeHtml(artFallback)}" alt="${escapeHtml(art.title)}" class="story-img w-full h-full object-cover" loading="lazy" />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full" style="background:${sec.badgeBg}; color:${sec.badgeText}">
-                  <span class="w-1.5 h-1.5 rounded-full" style="background:${sec.dot}"></span>
+                <span class="inline-flex items-center gap-1.5 sf-caption-1 font-semibold px-3 py-1 rounded-full" style="background: var(${sec.tintVar}); color: var(${sec.colorVar});">
+                  <span class="w-1.5 h-1.5 rounded-full" style="background: var(${sec.colorVar});"></span>
                   ${escapeHtml(sec.label)}
                 </span>
-                <button type="button" data-save-id="${art.id}" aria-label="Bookmark story" class="save-btn p-1.5 rounded-full border border-transparent hover:border-hairline hover:bg-paper transition-colors ${saved ? 'text-petrol' : 'text-muted'}">
+                <button type="button" data-save-id="${art.id}" aria-label="Bookmark story" class="save-btn tap-target w-11 -mr-2 rounded-full inline-flex items-center justify-center transition-colors" style="${saved ? 'color: var(--system-blue);' : 'color: var(--label-tertiary);'}">
                   <i data-lucide="bookmark" class="w-4 h-4 ${saved ? 'fill-current' : ''}"></i>
                 </button>
               </div>
-              <h3 class="font-serif text-lg font-semibold text-ink leading-snug mb-2">
+              <h3 class="sf-title-3 mb-2" style="color: var(--label-primary);">
                 ${escapeHtml(art.title)}
               </h3>
-              <p class="text-sm text-slatewarm leading-relaxed line-clamp-3">
+              <p class="sf-subhead line-clamp-3" style="color: var(--label-secondary);">
                 ${escapeHtml(art.summary)}
               </p>
               ${art.keyFact && state.activeSector === 'current_affairs' ? `
-                <div class="mt-3 p-2.5 rounded-lg bg-ambered-bg border border-ambered-border text-xs text-ink leading-relaxed">
-                  <span class="font-bold text-ambered uppercase text-[10px] tracking-wider block mb-0.5">Key Fact</span>
+                <div class="mt-4 p-3 rounded-xl sf-footnote" style="background: var(--ca-inset); border: 0.5px solid var(--ca-border); color: var(--label-primary);">
+                  <span class="sf-caption-2 font-bold uppercase tracking-wider block mb-0.5" style="color: var(--system-orange);">Key Fact</span>
                   ${escapeHtml(art.keyFact)}
                 </div>
               ` : ''}
             </div>
 
-            <div class="mt-4 pt-3 border-t border-hairline flex items-center justify-between gap-2 text-xs text-muted">
-              <span class="font-medium text-ink/80 truncate">${escapeHtml(art.source)}</span>
+            <div class="mt-5 pt-3 flex items-center justify-between gap-2 sf-caption-1" style="border-top: 0.5px solid var(--separator); color: var(--label-tertiary);">
+              <span class="font-semibold truncate" style="color: var(--label-secondary);">${escapeHtml(art.source)}</span>
               <span class="shrink-0">${escapeHtml(art.publishedAt)}</span>
+            </div>
             </div>
           </article>
         `;
@@ -1175,12 +1435,19 @@
     }
 
     function renderAll() {
-      document.getElementById('editionDateLabel').textContent = state.edition.edition_date || 'Daily Morning Edition';
-      const slotLabel = state.edition.edition_slot || (state.isLiveData ? 'Live GitHub Edition' : '3:00 PM IST Edition');
-      document.getElementById('feedStatusText').textContent = `${slotLabel} · Updated ${state.edition.updated_at_ist} · ${state.edition.articles.length} stories across 9 sectors`;
+      document.getElementById('editionDateLabel').textContent = state.edition.edition_date || 'Daily Edition';
+      const slotLabel = state.edition.edition_slot || 'Daily Edition';
+      document.getElementById('feedStatusText').textContent = `${slotLabel} · Updated ${state.edition.updated_at_ist} · ${state.edition.articles.length} stories`;
       renderTabs();
       renderHero();
       renderGrid();
+      document.querySelectorAll('img.story-img').forEach((img) => {
+        img.onerror = () => {
+          img.onerror = null;
+          const fb = img.getAttribute('data-fallback');
+          if (fb && img.src !== fb) img.src = fb;
+        };
+      });
       if (window.lucide && typeof window.lucide.createIcons === 'function') {
         window.lucide.createIcons();
       }
@@ -1190,10 +1457,9 @@
       const saved = state.savedIds.has(articleId);
       const btn = document.getElementById('readerSaveBtn');
       const label = document.getElementById('readerSaveLabel');
-      label.textContent = saved ? 'Saved' : 'Save Story';
-      btn.classList.toggle('bg-petrol-light', saved);
-      btn.classList.toggle('text-petrol', saved);
-      btn.classList.toggle('border-petrol/30', saved);
+      label.textContent = saved ? 'Saved' : 'Save';
+      btn.style.background = saved ? 'var(--system-blue-tint)' : 'var(--fill-tertiary)';
+      btn.style.color = saved ? 'var(--system-blue)' : 'var(--label-primary)';
     }
 
     function openReader(articleId) {
@@ -1204,10 +1470,14 @@
 
       const badge = document.getElementById('readerSectorBadge');
       badge.textContent = sec.label;
-      badge.style.background = sec.badgeBg;
-      badge.style.color = sec.badgeText;
+      badge.style.background = `var(${sec.tintVar})`;
+      badge.style.color = `var(${sec.colorVar})`;
 
       document.getElementById('readerSourceMeta').textContent = art.source;
+      const rImg = document.getElementById('readerImg');
+      rImg.src = getArticleImage(art);
+      rImg.alt = art.title;
+      rImg.onerror = () => { rImg.onerror = null; rImg.src = getFallbackImage(art.sector); };
       document.getElementById('readerTitle').textContent = art.title;
       document.getElementById('readerDateLine').textContent = `${art.publishedAt} · ${art.readTime || '2 min read'}`;
       document.getElementById('readerSummary').textContent = art.summary;
@@ -1259,7 +1529,6 @@
     }
 
     async function tryLoadLiveEdition() {
-      // Automatically loads ./data/news.json when hosted on GitHub Pages
       if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
         try {
           const res = await fetch(`./data/news.json?v=${Date.now()}`, { cache: 'no-store' });
@@ -1272,13 +1541,12 @@
             }
           }
         } catch (e) {
-          // Graceful fallback to embedded edition in preview mode
+          // Graceful fallback to embedded edition
         }
       }
     }
 
     function bindEvents() {
-      // Sector tabs delegation
       document.getElementById('sectorTabs').addEventListener('click', (e) => {
         const btn = e.target.closest('.sector-tab');
         if (!btn) return;
@@ -1286,7 +1554,6 @@
         renderAll();
       });
 
-      // Card clicks & save buttons delegation on main
       document.querySelector('main').addEventListener('click', (e) => {
         const saveBtn = e.target.closest('[data-save-id]');
         if (saveBtn) {
@@ -1300,7 +1567,6 @@
         }
       });
 
-      // Search input
       const searchInput = document.getElementById('searchInput');
       const clearSearchBtn = document.getElementById('clearSearchBtn');
       searchInput.addEventListener('input', (e) => {
@@ -1316,7 +1582,20 @@
         searchInput.focus();
       });
 
-      // Quick navigation buttons
+      document.getElementById('themeToggleBtn').addEventListener('click', () => {
+        state.theme = state.theme === 'light' ? 'dark' : 'light';
+        persistPrefs();
+        applyAppearance();
+        showToast(state.theme === 'dark' ? 'Dark appearance' : 'Light appearance');
+      });
+
+      document.getElementById('typeScaleBtn').addEventListener('click', () => {
+        state.typeScaleIdx = (state.typeScaleIdx + 1) % TYPE_SCALES.length;
+        persistPrefs();
+        applyAppearance();
+        showToast(`Text size ${TYPE_SCALES[state.typeScaleIdx].label}`);
+      });
+
       document.getElementById('headerSavedBtn').addEventListener('click', () => {
         state.activeSector = 'saved';
         renderAll();
@@ -1346,7 +1625,6 @@
         renderAll();
       });
 
-      // Clear Saved flow (in-page confirmation)
       document.getElementById('clearSavedBtn').addEventListener('click', () => {
         document.getElementById('confirmClearBar').classList.remove('hidden');
       });
@@ -1357,11 +1635,10 @@
         state.savedIds.clear();
         persistSaved();
         document.getElementById('confirmClearBar').classList.add('hidden');
-        showToast('Cleared all saved stories');
+        showToast('Cleared saved stories');
         renderAll();
       });
 
-      // Reader modal controls
       document.getElementById('closeReaderBtn').addEventListener('click', closeReader);
       document.getElementById('readerModal').addEventListener('click', (e) => {
         if (e.target === e.currentTarget) closeReader();
@@ -1374,31 +1651,16 @@
         if (art) copyText(art.url);
       });
 
-      // Deploy Guide modal controls
-      const openDeploy = () => document.getElementById('deployModal').classList.remove('hidden');
-      const closeDeploy = () => document.getElementById('deployModal').classList.add('hidden');
-      document.getElementById('openDeployGuideBtn').addEventListener('click', openDeploy);
-      document.getElementById('footerDeployBtn').addEventListener('click', openDeploy);
-      document.getElementById('closeDeployBtn').addEventListener('click', closeDeploy);
-      document.getElementById('deployModal').addEventListener('click', (e) => {
-        if (e.target === e.currentTarget) closeDeploy();
-      });
-
-      // Scroll to top
       document.getElementById('scrollTopBtn').addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
 
-      // Escape key closes modals
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-          closeReader();
-          closeDeploy();
-        }
+        if (e.key === 'Escape') closeReader();
       });
     }
 
-    loadSaved();
+    loadPrefs();
     bindEvents();
     renderAll();
     updateCountdown();

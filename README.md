@@ -3,8 +3,8 @@
 Your personal daily news dashboard covering **World, India, Karnataka, Current Affairs (India & Karnataka), Business, Tech & AI, Science, Sports, and Culture**.
 
 ## Refresh Schedule (IST)
-- **Every 3 hours during the day:** **6:00 AM, 9:00 AM, 12:00 PM, 3:00 PM, and 6:00 PM IST**
-- **Quiet overnight (6:00 PM – 6:00 AM IST):** No nighttime refreshes run; all overnight news is bundled into the expanded **6:00 AM IST Morning + Overnight Edition**.
+- **Every 2 hours (6:00 AM – 11:00 PM IST):** **6 AM, 8 AM, 10 AM, 12 PM, 2 PM, 4 PM, 6 PM, 8 PM, 10 PM, and 11 PM IST**
+- **Quiet overnight (12:00 AM – 5:59 AM IST):** No refreshes run overnight; all 12 AM–5 AM news is bundled into the expanded **6:00 AM IST Morning + Overnight Edition**.
 - Powered completely free by GitHub Pages + GitHub Actions—no paid APIs, no servers, and no coding required.
 
 ## 5-Minute Setup on GitHub (Browser Only)
