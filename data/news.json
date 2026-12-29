@@ -1,10 +1,23 @@
 {
-  "updated_at_ist": "29 Dec 2026, 01:00 PM IST",
-  "edition_slot": "1:00 PM IST Afternoon Edition",
+  "updated_at_ist": "29 Dec 2026, 10:11 PM IST",
+  "edition_slot": "10:00 PM IST Night Edition",
   "edition_date": "Tuesday, 29 December 2026",
   "articles": [
     {
       "id": "world_1",
+      "sector": "world",
+      "title": "US strike on Havana in maps and images",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "source": "BBC World",
+      "publishedAt": "29 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg",
+      "isLead": true,
+      "isPulse": true
+    },
+    {
+      "id": "world_2",
       "sector": "world",
       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
@@ -12,12 +25,10 @@
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
       "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-      "isLead": true,
-      "isPulse": true
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg"
     },
     {
-      "id": "world_2",
+      "id": "world_3",
       "sector": "world",
       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
       "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
@@ -28,197 +39,197 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg"
     },
     {
-      "id": "world_3",
-      "sector": "world",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "source": "BBC World",
-      "publishedAt": "28 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
       "id": "world_4",
       "sector": "world",
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
       "source": "BBC World",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg"
     },
     {
       "id": "world_5",
       "sector": "world",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
       "source": "BBC World",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "id": "world_6",
       "sector": "world",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
       "source": "BBC World",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg"
     },
     {
       "id": "india_7",
       "sector": "india",
-      "title": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
-      "summary": "Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
+      "title": "Congress sets up coordination panel in Karnataka for healthy government-party relations",
+      "summary": "Panel to discuss policies, recommend political appointments and monitor manifesto implementation",
       "source": "The Hindu — National",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/un-human-rights-experts-welcome-repeal-of-karnatakas-anti-conversion-law-urge-other-states-to-follow/article71867512.ece",
-      "image": "https://th-i.thgim.com/public/incoming/9qyvcf/article71867622.ece/alternates/LANDSCAPE_1200/10505_28_12_2026_18_7_26_2_IMG_9282.JPEG",
+      "url": "https://www.thehindu.com/news/national/karnataka/congress-sets-up-coordination-panel-in-karnataka-for-healthy-government-party-relations/article71869818.ece",
+      "image": "https://th-i.thgim.com/public/incoming/yzioc6/article71870000.ece/alternates/LANDSCAPE_1200/_JAI7007.JPG",
       "isPulse": true
     },
     {
       "id": "india_8",
       "sector": "india",
-      "title": "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
-      "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+      "title": "Officials inspect preparations for Vettri Tamil Nadu Thiruvizha",
+      "summary": "Latest report from The Hindu — National: Officials inspect preparations for Vettri Tamil Nadu Thiruvizha.",
       "source": "The Hindu — National",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/officials-inspect-preparations-for-vettri-tamil-nadu-thiruvizha/article71869981.ece",
+      "image": "https://th-i.thgim.com/public/incoming/6x1pjh/article71869984.ece/alternates/LANDSCAPE_1200/9871_29_12_2026_20_23_8_1_002.JPG"
     },
     {
       "id": "india_9",
       "sector": "india",
-      "title": "K. Jayakumar, former Keralam Chief Secretary and TDB president, cremated with full State honours",
-      "summary": "A large number of people from different walks of life, Ministers, political leaders, religious and social leaders, writers, cultural personalities and members of the public, gathered at Jayakumar’s residence and at crematorium to pay their last respects",
+      "title": "Turning 80, Institution of Engineers (India) -Kerala State Centre seeks to rejuvenate Amayizhanjan canal, end waterlogging in Thiruvananthapuram city",
+      "summary": "IEI Kerala State Centre was established in 1947. Year-long 80th anniversary celebrations to kick off on January 1",
       "source": "The Hindu — National",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-former-keralam-chief-secretary-and-tdb-president-cremated-with-full-state-honours/article71867836.ece",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/5gw46z/article71867847.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-29%20at%2012.24.58.jpeg"
+      "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/turning-80-institution-of-engineers-india-kerala-state-centre-seeks-to-rejuvenate-amayizhanjan-canal-end-waterlogging-in-thiruvananthapuram-city/article71869399.ece",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/lxri8f/article71869389.ece/alternates/LANDSCAPE_1200/IE.jpg"
     },
     {
       "id": "india_10",
       "sector": "india",
-      "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
-      "summary": "Deaths due to cyclones had dropped by 98%, while fatalities from heatwaves had declined from 2,040 in 2015 to 20 in 2025, Minister Nityanand Rai informed Parliament",
+      "title": "LDF alleges disruption in Kochi Corporation’s bulk waste collection",
+      "summary": "Opposition alleges that commercial establishments are being forced to make alternative arrangements for waste disposal; says the disruption is denying the Corporation revenue from user fees; Mayor V.K. Minimol and health wing officials deny any disruption, saying the agency’s...",
       "source": "The Hindu — National",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4uzyen/article71867833.ece/alternates/LANDSCAPE_1200/PTI12_29_2026_000080B.jpg"
+      "url": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
+      "image": "https://th-i.thgim.com/public/incoming/lahfsk/article71869970.ece/alternates/LANDSCAPE_1200/Garbage03.JPG"
     },
     {
       "id": "india_11",
       "sector": "india",
-      "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
-      "summary": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
+      "title": "Bengaluru suburban rail: ICF invites tenders for coach design consultancy",
+      "summary": "Latest report from The Hindu — National: Bengaluru suburban rail: ICF invites tenders for coach design consultancy.",
       "source": "The Hindu — National",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/vwxbgx/article71865366.ece/alternates/LANDSCAPE_1200/Tamil%20cinema%20top%2010%20films%202026.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-suburban-rail-icf-invites-tenders-for-coach-design-consultancy/article71869577.ece",
+      "image": "https://th-i.thgim.com/public/incoming/p71ha2/article71869974.ece/alternates/LANDSCAPE_1200/_JAI0020.JPG"
     },
     {
       "id": "india_12",
       "sector": "india",
-      "title": "Clashes erupt at CITU transport strike called to protest encounter of truck driver",
-      "summary": "Protests witnessed across multiple districts of West Bengal; several injured in Left BJP clashes in Rampurhat",
+      "title": "Minor boys hung from tree, stripped and assaulted in Madhya Pradesh; two held",
+      "summary": "According to the police, the incident took place on December 25 in Semalia village when two boys, around 14 years old, were caught and assaulted by some men on suspicion of stealing soybean",
       "source": "The Hindu — National",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/west-bengal/transport-services-begin-going-back-to-normal-in-west-bengal/article71867743.ece",
-      "image": "https://th-i.thgim.com/public/incoming/38ko6h/article71867840.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000464B.jpg"
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/minor-boys-hung-from-tree-stripped-and-assaulted-in-madhya-pradesh-two-held/article71869883.ece",
+      "image": "https://th-i.thgim.com/public/incoming/7sa53a/article71869964.ece/alternates/LANDSCAPE_1200/iStock-1447145892%2011.jpg"
     },
     {
       "id": "karnataka_13",
       "sector": "karnataka",
-      "title": "Human-animal conflict: ₹8-crore project to radio-collar elephants in Kodagu and Hassan",
-      "summary": "Principal Chief Conservator of Forests (Wildlife), Karnataka, Kumar Pushkar, says this is the biggest such project to be undertaken in India.",
+      "title": "SEC orders GBA polls in ballot papers",
+      "summary": "Latest report from The Hindu — Karnataka: SEC orders GBA polls in ballot papers.",
       "source": "The Hindu — Karnataka",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-8-crore-project-to-radio-collar-elephants-in-kodagu-and-hassan/article71865707.ece",
-      "image": "https://th-i.thgim.com/public/incoming/8qwi9p/article71866019.ece/alternates/LANDSCAPE_1200/MYSRI_8-12-2015_18-53-33_ELEPHANT.JPG",
+      "url": "https://www.thehindu.com/news/national/karnataka/sec-orders-gba-polls-in-ballot-papers/article71869939.ece",
+      "image": "https://th-i.thgim.com/public/incoming/c5mk69/article71870021.ece/alternates/LANDSCAPE_1200/0846hymdy_25_counting.jpg",
       "isPulse": true
     },
     {
       "id": "karnataka_14",
       "sector": "karnataka",
-      "title": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
-      "summary": "Karnataka has scrapped 17,932 vehicles since 2023-24, including 13,111 private and 4,821 government vehicles. However, the State has only three operational Registered Vehicle Scrapping Facilities and three Automated Testing Stations, according to a Union government reply in the...",
+      "title": "‘Shastriya Patha’ captures literary journey of scholar T.V. Venkatachala Sastry",
+      "summary": "Latest report from The Hindu — Karnataka: ‘Shastriya Patha’ captures literary journey of scholar T.V. Venkatachala Sastry.",
       "source": "The Hindu — Karnataka",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
-      "image": "https://th-i.thgim.com/public/incoming/mx16su/article71866123.ece/alternates/LANDSCAPE_1200/Old_Vehicle_02.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/shastriya-patha-captures-literary-journey-of-scholar-tv-venkatachala-sastry/article71869796.ece",
+      "image": "https://th-i.thgim.com/public/incoming/1ix2jl/article71869914.ece/alternates/LANDSCAPE_1200/2303_29_12_2026_21_10_4_1_SCHOLAR.JPG"
     },
     {
       "id": "karnataka_15",
       "sector": "karnataka",
-      "title": "Karnataka Chief Minister rules out release of water for irrigation",
-      "summary": "He said the government was also concerned about conserving groundwater and would not permit the drilling of new borewells except for drinking water purposes",
+      "title": "Devaraj Urs Bhavan to come up in Mysuru at ₹5 crore",
+      "summary": "Facility to serve as a common platform for backward classes to organise programmes and discuss issues",
       "source": "The Hindu — Karnataka",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
-      "image": "https://th-i.thgim.com/public/incoming/vwksaz/article71865399.ece/alternates/LANDSCAPE_1200/TH27-PTI-CongreGDDH07P2N.3.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/devaraj-urs-bhavan-to-come-up-in-mysuru-at-5-crore/article71869685.ece",
+      "image": "https://th-i.thgim.com/public/incoming/hyp2fw/article71869827.ece/alternates/LANDSCAPE_1200/2303_29_12_2026_20_46_6_1_YATHINDRAURSBHAVAN.JPG"
     },
     {
       "id": "karnataka_16",
       "sector": "karnataka",
-      "title": "Karnataka CM seeks appointment with PM Modi for all-party delegation on drought",
-      "summary": "D.K. Shivakumar also invites Leader of the Opposition in the Legislative Assembly R. Ashok to join the delegation in the interest of the State",
+      "title": "Protest in Aland against merger of 17 govt. schools under KPS-MAGNET scheme",
+      "summary": "AIDSO calls upon people to unite and launch a strong movement against the KPS-MAGNET scheme which is anti-people",
       "source": "The Hindu — Karnataka",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ecoehc/article71864452.ece/alternates/LANDSCAPE_1200/PTI11_13_2026_000277B.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/protest-in-aland-against-merger-of-17-govt-schools-under-kps-magnet-scheme/article71869385.ece",
+      "image": "https://th-i.thgim.com/public/incoming/lztjxt/article71869813.ece/alternates/LANDSCAPE_1200/10258_29_12_2026_18_53_39_1_KLB_AIDSO_1.JPEG"
     },
     {
       "id": "karnataka_17",
       "sector": "karnataka",
-      "title": "Food safety inspections during New Year celebrations",
-      "summary": "Latest report from The Hindu — Karnataka: Food safety inspections during New Year celebrations.",
+      "title": "Expedite road widening project and other infrastructure projects, says Greater Bengaluru Authority Chief Commissioner",
+      "summary": "He directed officials to take necessary steps to commence work on widening an approximately 1.4-km stretch from the Old Airport Road/Siddapura Junction to Nallurahalli Circle.",
       "source": "The Hindu — Karnataka",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/food-safety-inspections-during-new-year-celebrations/article71866036.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/news/national/karnataka/expedite-road-widening-project-and-other-infrastructure-projects-says-greater-bengaluru-authority-chief-commissioner/article71869601.ece",
+      "image": "https://th-i.thgim.com/public/incoming/mh0di4/article71869751.ece/alternates/LANDSCAPE_1200/Maheshwar%20Rao.JPEG"
     },
     {
       "id": "karnataka_18",
       "sector": "karnataka",
-      "title": "Lokayukta Trap: Govindarajanagar police inspector caught accepting ₹20,000 bribe",
-      "summary": "Latest report from The Hindu — Karnataka: Lokayukta Trap: Govindarajanagar police inspector caught accepting ₹20,000 bribe.",
+      "title": "Prioritise drinking water, sanitation and employment to prevent distress migration, panchayat officials told",
+      "summary": "With the prevalent drought, Yadgir ZP CEO was chairing a progress review meeting at the Wadagera Taluk Panchayat auditorium",
       "source": "The Hindu — Karnataka",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/lokayukta-trap-govindarajanagar-police-inspector-caught-accepting-20000-bribe/article71866275.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/news/national/karnataka/prioritise-drinking-water-sanitation-and-employment-to-prevent-distress-migration-panchayat-officials-told/article71868940.ece",
+      "image": "https://th-i.thgim.com/public/incoming/gm8dao/article71869768.ece/alternates/LANDSCAPE_1200/Yadgir-ZP-to-prGH8GSUD0C.3.jpg.jpg"
     },
     {
       "id": "business_19",
       "sector": "business",
-      "title": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
-      "summary": "Suresh Gopi, Mos Petroleum told the house that the Saudi CP continues to remain elevated at $766 per metric tonne in December",
+      "title": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+      "summary": "The Standing Committee on Finance also recommended that the tax department should review the current taxation of cryptos, and asked the government to prioritise investor protection",
       "source": "The Hindu — Economy",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece",
-      "image": "https://th-i.thgim.com/public/incoming/we561l/article71866003.ece/alternates/LANDSCAPE_1200/2501_16_11_2026_17_8_32_1_IMG_8604.JPEG",
+      "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
+      "image": "https://th-i.thgim.com/public/business/g6coja/article71869146.ece/alternates/LANDSCAPE_1200/Crypto%20currencies.jpg",
       "isPulse": true
     },
     {
       "id": "business_20",
+      "sector": "business",
+      "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+      "summary": "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit growth, pushing banks to increasingly rely on certificates of deposit (CDs) to bridge the funding gap.",
+      "source": "The Hindu — Economy",
+      "publishedAt": "29 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+      "image": "https://th-i.thgim.com/public/incoming/m9ps5i/article71868278.ece/alternates/LANDSCAPE_1200/RBI-brings-riskG9IGVGUPI.6.jpg.jpg"
+    },
+    {
+      "id": "business_21",
       "sector": "business",
       "title": "Weathering the 2026 storm: Gold and silver’s contrasting journey",
       "summary": "Gold's early-year rally gave way to a steep pullback. Silver suffered an even bigger reversal.",
@@ -229,7 +240,18 @@
       "image": "https://th-i.thgim.com/public/incoming/cnsfat/article71867704.ece/alternates/LANDSCAPE_1200/iStock-2253483135.jpg"
     },
     {
-      "id": "business_21",
+      "id": "business_22",
+      "sector": "business",
+      "title": "LPG under-recovery at ₹339 per cylinder; OMCs’ accumulated losses top ₹74,000 crore",
+      "summary": "Suresh Gopi, Mos Petroleum told the house that the Saudi CP continues to remain elevated at $766 per metric tonne in December",
+      "source": "The Hindu — Economy",
+      "publishedAt": "29 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/lpg-under-recovery-at-339-per-cylinder-omcs-accumulated-losses-top-74000-crore/article71865270.ece",
+      "image": "https://th-i.thgim.com/public/incoming/we561l/article71866003.ece/alternates/LANDSCAPE_1200/2501_16_11_2026_17_8_32_1_IMG_8604.JPEG"
+    },
+    {
+      "id": "business_23",
       "sector": "business",
       "title": "Health and education as job creators",
       "summary": "The two sectors work on both the supply and the demand sides of the labour market; while the supply-side effects of creating a steady pool of healthy and educated/skilled workers is fairly obvious, what is not obvious is their job-creating capacity from the demand side",
@@ -240,7 +262,7 @@
       "image": "https://th-i.thgim.com/public/incoming/si68uv/article71866324.ece/alternates/LANDSCAPE_1200/Expanded-NCD-suGATGRGH5E.3.jpg.jpg"
     },
     {
-      "id": "business_22",
+      "id": "business_24",
       "sector": "business",
       "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
       "summary": "Banks were also asked to implement guidelines issued through various advisories of the government and the Reserve Bank of India (RBI) to safeguard banking services from cyber attacks, the Finance Ministry said in a statement",
@@ -249,28 +271,6 @@
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
       "image": "https://th-i.thgim.com/public/incoming/qlzkkx/article71866505.ece/alternates/LANDSCAPE_1200/2026-12-11T074304Z_1370663693_RC2K8OACWEQM_RTRMADP_3_CYBERSECURITY-BORDER.JPG"
-    },
-    {
-      "id": "business_23",
-      "sector": "business",
-      "title": "Thermal power plants’ coal stocks rise to 27.2 MT; critical units decline to 55",
-      "summary": "The 59 domestic coal-based power plants, with an aggregate installed capacity of around 71,480 MW, had average coal stocks sufficient for only about four days of operation, based on 85% PLF.",
-      "source": "The Hindu — Economy",
-      "publishedAt": "28 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/business/Economy/thermal-power-plants-coal-stocks-rise-to-272-mt-critical-units-decline-to-55/article71865661.ece",
-      "image": "https://th-i.thgim.com/public/incoming/shle8g/article71866143.ece/alternates/LANDSCAPE_1200/IMG_bl04_cleantech_promo_2_1_4GBN0P7D.jpg"
-    },
-    {
-      "id": "business_24",
-      "sector": "business",
-      "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-      "summary": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
-      "source": "The Hindu — Economy",
-      "publishedAt": "28 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-      "image": "https://th-i.thgim.com/public/incoming/6afaia/article71863779.ece/alternates/LANDSCAPE_1200/2026-12-21T110104Z_2074198545_RC2TTGABCATV_RTRMADP_3_USA-FED-COMMUNICATIONS.JPG"
     },
     {
       "id": "tech_25",
@@ -342,6 +342,17 @@
     {
       "id": "science_31",
       "sector": "science",
+      "title": "In 2026, India’s space economy fell out of step with the space programme",
+      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
+      "source": "The Hindu — Science",
+      "publishedAt": "29 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+      "image": "https://th-i.thgim.com/public/incoming/wpmqs8/article71636100.ece/alternates/LANDSCAPE_1200/20261028225L.jpg"
+    },
+    {
+      "id": "science_32",
+      "sector": "science",
       "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
       "summary": "The culprit was found to be a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source",
       "source": "The Hindu — Science",
@@ -351,7 +362,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/g1pteb/article71867283.ece/alternates/LANDSCAPE_1200/dibakar-roy--8-qIgNi67A-unsplash.jpg"
     },
     {
-      "id": "science_32",
+      "id": "science_33",
       "sector": "science",
       "title": "A rooftop sunbath opens a window into the secret life of light",
       "summary": "The nature of light was one of the biggest puzzles of physics as scientists went back and forth between the wave and particle pictures before ending up with the wave-particle duality; now, scientists are playing with the quantum properties of photons in one of the frontiers of...",
@@ -362,7 +373,7 @@
       "image": "https://th-i.thgim.com/public/news/national/yqoflk/article71866088.ece/alternates/LANDSCAPE_1200/iStock-1296359207.jpg"
     },
     {
-      "id": "science_33",
+      "id": "science_34",
       "sector": "science",
       "title": "The sign language, heard at last in India",
       "summary": "Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs",
@@ -373,7 +384,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg"
     },
     {
-      "id": "science_34",
+      "id": "science_35",
       "sector": "science",
       "title": "Listen to music and read books to improve mental health",
       "summary": "The Swiss psychologist Jean Piaget has shown that when young children play with friends and sing rhymes together, they learn languages better",
@@ -384,7 +395,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/1ty26m/article71791141.ece/alternates/LANDSCAPE_1200/christin-hume-k2Kcwkandwg-unsplash.jpg"
     },
     {
-      "id": "science_35",
+      "id": "science_36",
       "sector": "science",
       "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
       "summary": "An RBI report has called on banks to adopt post-quantum cryptography by 2029 to guard against the threat posed by quantum computers; the Controller of Certifying Authorities has directed that all new electronic signature certificates use longer keys as an interim security measure",
@@ -395,225 +406,214 @@
       "image": "https://th-i.thgim.com/public/news/lexi8x/article71824260.ece/alternates/LANDSCAPE_1200/iStock-2273647770.jpg"
     },
     {
-      "id": "science_36",
-      "sector": "science",
-      "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
-      "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infra; the Ukraine experience highlights the need for India to strengthen its sovereign space...",
-      "source": "The Hindu — Science",
-      "publishedAt": "28 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
-      "image": "https://th-i.thgim.com/public/incoming/dt8xch/article71832586.ece/alternates/LANDSCAPE_1200/AFP_D8NT663.jpg"
-    },
-    {
       "id": "sports_37",
       "sector": "sports",
-      "title": "Hyderabad races: Jockey Ashad Asbar in critical state after fall",
-      "summary": "Latest report from The Hindu — Sport: Hyderabad races: Jockey Ashad Asbar in critical state after fall.",
+      "title": "Amended anti-doping law criminalises supply of banned drugs, not athletes: Mansukh Mandaviya",
+      "summary": "Bill cleared by Lok Sabha provides for five to 10 years’ imprisonment and fines of ₹2 lakh to ₹5 lakh for supplying and trafficking prohibited performance-enhancing drugs",
       "source": "The Hindu — Sport",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/races/jockey-ashad-asbar-in-critical-state-after-fall/article71867386.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/news/national/amended-anti-doping-law-criminalises-supply-of-banned-drugs-not-athletes-mansukh-mandaviya/article71869377.ece",
+      "image": "https://th-i.thgim.com/public/incoming/tqio9u/article71560298.ece/alternates/LANDSCAPE_1200/20261008308L.jpg"
     },
     {
       "id": "sports_38",
       "sector": "sports",
-      "title": "Team India showcases its firepower in whitewash",
-      "summary": "Explosive openers Sooryavanshi and Abhishek demonstrate their match-winning prowess in the 3-0 series triumph over the Lankans; Axar emerges as the pick of the bowlers",
+      "title": "Hazare Trophy: Vidarbha eliminates TN; Andhra, too, advances",
+      "summary": "Rathod hits hundred while opener Malewar and Samrath chip in with fifties as the holder chases down 310 to seal its spot in the last eight",
       "source": "The Hindu — Sport",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/team-india-showcases-its-firepower-in-whitewash/article71866048.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4jd0z4/article71866043.ece/alternates/LANDSCAPE_1200/11908_27_12_2026_23_21_58_5_DSC_4925.JPG"
+      "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-vidarbha-eliminates-tn-andhra-too-advances/article71869531.ece",
+      "image": "https://th-i.thgim.com/public/incoming/6t79ce/article71869514.ece/alternates/LANDSCAPE_1200/VIS_7192.JPG"
     },
     {
       "id": "sports_39",
       "sector": "sports",
-      "title": "World rapid chess championship: Undefeated Pranav crowned champion",
-      "summary": "Latest report from The Hindu — Sport: World rapid chess championship: Undefeated Pranav crowned champion.",
+      "title": "Hazare Trophy: Mumbai takes group B top spot after squeaking past Haryana by six runs",
+      "summary": "Gujarat also advances to the knockouts with a crushing 169-run victory over Services while Hyderabad misses out on inferior NRR",
       "source": "The Hindu — Sport",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/world-rapid-chess-championship-pranav-crowned-champion/article71866364.ece",
-      "image": "https://th-i.thgim.com/public/sport/k6oh0b/article71866437.ece/alternates/LANDSCAPE_1200/TH29PRANAV.jpg"
+      "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-mumbai-takes-group-b-top-spot-after-squeaking-past-haryana-by-six-runs/article71869426.ece",
+      "image": "https://th-i.thgim.com/public/incoming/obzp2r/article71869432.ece/alternates/LANDSCAPE_1200/_DSC0080.JPG"
     },
     {
       "id": "sports_40",
       "sector": "sports",
-      "title": "Arteta fumes at sloppy Arsenal after Palace draw",
-      "summary": "Arteta's side led through Kai Havertz's controversial second half goal at Selhurst Park",
+      "title": "Hazare Trophy: Maharashtra’s Arshin Kulkarni turns to LSG coach Justin Langer’s words of wisdom whenever he is in a spot of bother",
+      "summary": "Latest report from The Hindu — Sport: Hazare Trophy: Maharashtra’s Arshin Kulkarni turns to LSG coach Justin Langer’s words of wisdom whenever he is in a spot of bother.",
       "source": "The Hindu — Sport",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
-      "image": "https://th-i.thgim.com/public/incoming/1m0rbn/article71866423.ece/alternates/LANDSCAPE_1200/2026-12-27T211609Z_982181440_UP1EMCR1LD2AZ_RTRMADP_3_SOCCER-ENGLAND-CRY-ARS.JPG"
+      "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-maharashtras-arshin-kulkarni-turns-to-lsg-coach-justin-langers-words-of-wisdom-whenever-he-is-in-a-spot-of-bother/article71869338.ece",
+      "image": "https://th-i.thgim.com/public/sport/q3bbwi/article71869342.ece/alternates/LANDSCAPE_1200/IMG_20261229_171759.jpg"
     },
     {
       "id": "sports_41",
       "sector": "sports",
-      "title": "Bedingham hits 182 as South Africa dominate 2nd Test against England",
-      "summary": "South Africa were 405 for nine in their second innings at the close -- an overall lead of 385 runs",
+      "title": "Vijay Hazare Trophy: Punjab, Chhattisgarh advance; Delhi loses",
+      "summary": "Maharashtra beats Badoni & Co. by 27 runs; Goa misses out on NRR despite beating Himachal Pradesh by 26 runs in the final league fixture",
       "source": "The Hindu — Sport",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/bedingham-hits-182-as-south-africa-dominate-2nd-test-against-england/article71866388.ece",
-      "image": "https://th-i.thgim.com/public/incoming/cw8cdm/article71866411.ece/alternates/LANDSCAPE_1200/2026-12-28T124442Z_994273288_UP1EMCS0ZEGEZ_RTRMADP_3_CRICKET-TEST-ZAF-ENG.JPG"
+      "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-punjab-chhattisgarh-advance-delhi-loses/article71868980.ece",
+      "image": "https://th-i.thgim.com/public/incoming/9u0mmj/article71868986.ece/alternates/LANDSCAPE_1200/14_RVM_3817.jpg"
     },
     {
       "id": "sports_42",
       "sector": "sports",
-      "title": "Blundell century puts New Zealand in charge of third Australia Test",
-      "summary": "New Zealand were 346-7 at stumps at a sweltering Melbourne Cricket Ground with Blundell not out 111, riding his luck after being dropped on 75",
+      "title": "Tamil Nadu wants to bring back athletes who left the State for want of jobs: Sports Minister Aadhav",
+      "summary": "Latest report from The Hindu — Sport: Tamil Nadu wants to bring back athletes who left the State for want of jobs: Sports Minister Aadhav.",
       "source": "The Hindu — Sport",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/blundell-century-puts-new-zealand-in-charge-of-third-australia-test/article71866385.ece",
-      "image": "https://th-i.thgim.com/public/incoming/knlt5c/article71866408.ece/alternates/LANDSCAPE_1200/Australia_New_Zealand_Cricket_12728.jpg"
+      "url": "https://www.thehindu.com/sport/tamil-nadu-wants-to-bring-back-athletes-who-left-the-state-for-want-of-jobs-sports-minister-aadhav/article71868904.ece",
+      "image": "https://th-i.thgim.com/public/sport/fl24co/article71868905.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-29%20at%205.46.52%20PM%201.jpg"
     },
     {
       "id": "culture_43",
       "sector": "culture",
-      "title": "Chennai’s Anglo-Indians keep the Christmas Ball alive",
-      "summary": "Anglo-Indians from Chennai, across generations, are getting ready to groove to live music at the annual Christmas Ball. The waltz and foxtrot may have given way to line dancing, but the community never fails to gather for ball curry, rhythm and romance",
+      "title": "Bengaluru’s Rithu is where seasons find their voice in ragas",
+      "summary": "Rithu, an experimental musical production by EPPO, brings together five musicians who explore the seasons through Hindustani classical music, lighting and visual storytelling",
       "source": "The Hindu — Entertainment",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/society/history-and-culture/chennai-anglo-indian-christmas-ball-tradition/article71840771.ece",
-      "image": "https://th-i.thgim.com/public/life-and-style/5666gt/article71848545.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-23%20at%204.17.54%20PM.jpeg"
+      "url": "https://www.thehindu.com/entertainment/music/bengalurus-rithu-is-where-seasons-find-their-voice-in-ragas/article71865625.ece",
+      "image": "https://th-i.thgim.com/public/incoming/k74429/article71865735.ece/alternates/LANDSCAPE_1200/Sukhad%20Munde.jpg"
     },
     {
       "id": "culture_44",
       "sector": "culture",
-      "title": "‘Baawri’ trailer: Taapsee Pannu and Sakshi Tanwar are quirky cop-duo in murder mystery",
-      "summary": "The film is written by Anubhav Sinha and Manoj Tripathi and directed by Anupam Sinha and Maqbool Khan",
+      "title": "What gives the veena its distinctive tone?",
+      "summary": "Veena artiste Shobana Swaminathan’s lec-dem at the Music Academy turned the spotlight on the precision that goes into the making of a veena.",
       "source": "The Hindu — Entertainment",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/movies/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-are-quirky-cop-duo-in-murder-mystery/article71867719.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/xgngw5/article71867727.ece/alternates/LANDSCAPE_1200/Taapsee%20Pannu%20and%20Sakshi%20Tanwar%20in%20the%20poster%20of%20%E2%80%98Baawri%E2%80%99"
+      "url": "https://www.thehindu.com/entertainment/music/veena-making-craftsmanship-science-behind-its-sound/article71864170.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/music/1um92n/article71868095.ece/alternates/LANDSCAPE_1200/01fr_Shobana%20Swaminathan%201.jpeg"
     },
     {
       "id": "culture_45",
       "sector": "culture",
-      "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
-      "summary": "The director also speaks about his fascination with comic-book-inspired storytelling, Clint Eastwood’s influence on him, and his plans to adapt literary classics such as ‘Kadal Pura’ and ‘Sivagamiyin Sapatham’",
+      "title": "‘Close Enough’: A father’s portrayal through a daughter’s lens",
+      "summary": "Archana Vasudev’s documentary Close Enough: The Way I See It profiles her father, PV Vasudev, a visually-challenged retired medical representative. The film unfolds the pair’s candid dynamics and Vasudev’s resilience as he navigates daily life",
       "source": "The Hindu — Entertainment",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/k7zdb2/article71866336.ece/alternates/LANDSCAPE_1200/Director%20Chimbudeven.jpg"
+      "url": "https://www.thehindu.com/entertainment/movies/close-enough-documentary-a-fathers-portrayal-daughters-lens-blindness-archana-vasudev/article71867827.ece",
+      "image": "https://th-i.thgim.com/public/incoming/kdmo84/article71868240.ece/alternates/LANDSCAPE_1200/DSC_3027.JPG"
     },
     {
       "id": "culture_46",
       "sector": "culture",
-      "title": "Masaba Gupta’s three-act solo showcase celebrates tropical cheer, heritage craft and evolving design",
-      "summary": "At the 2026 Blenders Pride Fashion Tour, designer Masaba Gupta brought her fashion journey to the star-studded ramp with Ananya Panday, Neena Gupta, Jaideep Ahlawat and more, in a three-act solo showcase celebrating nostalgia, evolution and a design journey rooted in identity",
+      "title": "‘King’ co-editor Ruben on film runtimes, cutting Shah Rukh Khan’s trailer and his directorial plans",
+      "summary": "The editor of ‘Jawan’, ‘Bigil’ and ‘Pushpa: The Rise’ on why he prefers films under three hours, and how he cut ‘King’ trailer with Suhana Khan as the central character",
       "source": "The Hindu — Entertainment",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/life-and-style/fashion/masaba-guptas-three-act-solo-showcase-celebrates-tropical-cheer-heritage-craft-and-evolving-design/article71853014.ece",
-      "image": "https://th-i.thgim.com/public/life-and-style/ab6r0l/article71853320.ece/alternates/LANDSCAPE_1200/arjya.jpg32.jpg"
+      "url": "https://www.thehindu.com/entertainment/movies/king-co-editor-ruben-on-film-runtimes-cutting-shah-rukh-khans-trailer-and-his-directorial-plans/article71867764.ece",
+      "image": "https://th-i.thgim.com/public/incoming/15d452/article71868164.ece/alternates/LANDSCAPE_1200/srk%20king-2.jpg"
     },
     {
       "id": "culture_47",
       "sector": "culture",
-      "title": "Mylai Karthikeyan’s nagaswaram shines in an experimental musical setting",
-      "summary": "The nagaswaram artiste, along with B. Ananthakrishnan on the violin, Vijay Ganesh on the mridangam and Sunil Kumar on the kanjira opened up new possibilities for the instrument.",
+      "title": "Shruthi Shankar Kumar sets high expectations with her aesthetic recital",
+      "summary": "A penchant for classicism marked her performance at The Music Academy’s 2026 December Festival",
       "source": "The Hindu — Entertainment",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/music/mylai-karthikeyan-nagaswaram-experimental-chamber-concert-madhuradhwani/article71864873.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/music/ot7cvv/article71865348.ece/alternates/LANDSCAPE_1200/01fr_Mylai%20Karthikeyan%20at%20Madhuradhwani.jpg"
+      "url": "https://www.thehindu.com/entertainment/music/shruthi-shankar-kumar-sets-high-expectations-with-her-aesthetic-recital/article71868076.ece",
+      "image": "https://th-i.thgim.com/public/incoming/i1x7kc/article71868083.ece/alternates/LANDSCAPE_1200/Shruthi%20Shankar%20Kumar.jpg"
     },
     {
       "id": "culture_48",
       "sector": "culture",
-      "title": "Hombale Films announces new Kannada film with Ganesh",
-      "summary": "The film is directed by Santhosh Ananddram",
+      "title": "Nisha Rajagopalan highlighted the importance of proportion in a classical concert",
+      "summary": "Nisha Rajagopalan struck a balance between emotion and melody in her recent concert for the Parthasarathy Swami Sabha’s 2026 December Music Festival.",
       "source": "The Hindu — Entertainment",
-      "publishedAt": "28 Dec 2026",
+      "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/5jnjir/article71865041.ece/alternates/LANDSCAPE_1200/cvr%2039.png"
+      "url": "https://www.thehindu.com/entertainment/music/nisha-rajagopalan-highlighted-the-importance-of-proportion-in-a-classical-concert/article71858766.ece",
+      "image": "https://th-i.thgim.com/public/incoming/w1y4ti/article71858878.ece/alternates/LANDSCAPE_1200/NISHA%20VOCAL%20DT.JPG"
     },
     {
       "id": "ca_1",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
-      "summary": "Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
+      "title": "Congress sets up coordination panel in Karnataka for healthy government-party relations",
+      "summary": "Panel to discuss policies, recommend political appointments and monitor manifesto implementation",
       "keyFact": "Source desk: The Hindu — National (29 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/un-human-rights-experts-welcome-repeal-of-karnatakas-anti-conversion-law-urge-other-states-to-follow/article71867512.ece",
-      "image": "https://th-i.thgim.com/public/incoming/9qyvcf/article71867622.ece/alternates/LANDSCAPE_1200/10505_28_12_2026_18_7_26_2_IMG_9282.JPEG"
+      "url": "https://www.thehindu.com/news/national/karnataka/congress-sets-up-coordination-panel-in-karnataka-for-healthy-government-party-relations/article71869818.ece",
+      "image": "https://th-i.thgim.com/public/incoming/yzioc6/article71870000.ece/alternates/LANDSCAPE_1200/_JAI7007.JPG"
     },
     {
       "id": "ca_2",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
-      "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+      "title": "Bengaluru suburban rail: ICF invites tenders for coach design consultancy",
+      "summary": "Latest report from The Hindu — National: Bengaluru suburban rail: ICF invites tenders for coach design consultancy.",
       "keyFact": "Source desk: The Hindu — National (29 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-suburban-rail-icf-invites-tenders-for-coach-design-consultancy/article71869577.ece",
+      "image": "https://th-i.thgim.com/public/incoming/p71ha2/article71869974.ece/alternates/LANDSCAPE_1200/_JAI0020.JPG"
     },
     {
       "id": "ca_3",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
-      "summary": "Deaths due to cyclones had dropped by 98%, while fatalities from heatwaves had declined from 2,040 in 2015 to 20 in 2025, Minister Nityanand Rai informed Parliament",
-      "keyFact": "Source desk: The Hindu — National (29 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — National · Current Affairs",
+      "title": "SEC orders GBA polls in ballot papers",
+      "summary": "Latest report from The Hindu — Karnataka: SEC orders GBA polls in ballot papers.",
+      "keyFact": "Source desk: The Hindu — Karnataka (29 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — Karnataka · Current Affairs",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4uzyen/article71867833.ece/alternates/LANDSCAPE_1200/PTI12_29_2026_000080B.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/sec-orders-gba-polls-in-ballot-papers/article71869939.ece",
+      "image": "https://th-i.thgim.com/public/incoming/c5mk69/article71870021.ece/alternates/LANDSCAPE_1200/0846hymdy_25_counting.jpg"
     },
     {
       "id": "ca_4",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Human-animal conflict: ₹8-crore project to radio-collar elephants in Kodagu and Hassan",
-      "summary": "Principal Chief Conservator of Forests (Wildlife), Karnataka, Kumar Pushkar, says this is the biggest such project to be undertaken in India.",
+      "title": "‘Shastriya Patha’ captures literary journey of scholar T.V. Venkatachala Sastry",
+      "summary": "Latest report from The Hindu — Karnataka: ‘Shastriya Patha’ captures literary journey of scholar T.V. Venkatachala Sastry.",
       "keyFact": "Source desk: The Hindu — Karnataka (29 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-8-crore-project-to-radio-collar-elephants-in-kodagu-and-hassan/article71865707.ece",
-      "image": "https://th-i.thgim.com/public/incoming/8qwi9p/article71866019.ece/alternates/LANDSCAPE_1200/MYSRI_8-12-2015_18-53-33_ELEPHANT.JPG"
+      "url": "https://www.thehindu.com/news/national/karnataka/shastriya-patha-captures-literary-journey-of-scholar-tv-venkatachala-sastry/article71869796.ece",
+      "image": "https://th-i.thgim.com/public/incoming/1ix2jl/article71869914.ece/alternates/LANDSCAPE_1200/2303_29_12_2026_21_10_4_1_SCHOLAR.JPG"
     },
     {
       "id": "ca_5",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
-      "summary": "Karnataka has scrapped 17,932 vehicles since 2023-24, including 13,111 private and 4,821 government vehicles. However, the State has only three operational Registered Vehicle Scrapping Facilities and three Automated Testing Stations, according to a Union government reply in the...",
+      "title": "Protest in Aland against merger of 17 govt. schools under KPS-MAGNET scheme",
+      "summary": "AIDSO calls upon people to unite and launch a strong movement against the KPS-MAGNET scheme which is anti-people",
       "keyFact": "Source desk: The Hindu — Karnataka (29 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
-      "image": "https://th-i.thgim.com/public/incoming/mx16su/article71866123.ece/alternates/LANDSCAPE_1200/Old_Vehicle_02.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/protest-in-aland-against-merger-of-17-govt-schools-under-kps-magnet-scheme/article71869385.ece",
+      "image": "https://th-i.thgim.com/public/incoming/lztjxt/article71869813.ece/alternates/LANDSCAPE_1200/10258_29_12_2026_18_53_39_1_KLB_AIDSO_1.JPEG"
     },
     {
       "id": "ca_6",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Karnataka Chief Minister rules out release of water for irrigation",
-      "summary": "He said the government was also concerned about conserving groundwater and would not permit the drilling of new borewells except for drinking water purposes",
+      "title": "Expedite road widening project and other infrastructure projects, says Greater Bengaluru Authority Chief Commissioner",
+      "summary": "He directed officials to take necessary steps to commence work on widening an approximately 1.4-km stretch from the Old Airport Road/Siddapura Junction to Nallurahalli Circle.",
       "keyFact": "Source desk: The Hindu — Karnataka (29 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
       "publishedAt": "29 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
-      "image": "https://th-i.thgim.com/public/incoming/vwksaz/article71865399.ece/alternates/LANDSCAPE_1200/TH27-PTI-CongreGDDH07P2N.3.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/expedite-road-widening-project-and-other-infrastructure-projects-says-greater-bengaluru-authority-chief-commissioner/article71869601.ece",
+      "image": "https://th-i.thgim.com/public/incoming/mh0di4/article71869751.ece/alternates/LANDSCAPE_1200/Maheshwar%20Rao.JPEG"
     }
   ]
 }
