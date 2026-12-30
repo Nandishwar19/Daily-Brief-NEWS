@@ -1,10 +1,23 @@
 {
-  "updated_at_ist": "31 Dec 2026, 12:13 AM IST",
+  "updated_at_ist": "31 Dec 2026, 03:46 AM IST",
   "edition_slot": "6:00 AM IST · Morning + Overnight Edition",
   "edition_date": "Thursday, 31 December 2026",
   "articles": [
     {
       "id": "world_1",
+      "sector": "world",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "source": "BBC World",
+      "publishedAt": "30 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "isLead": true,
+      "isPulse": true
+    },
+    {
+      "id": "world_2",
       "sector": "world",
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
@@ -12,31 +25,18 @@
       "publishedAt": "30 Dec 2026",
       "readTime": "2 min read",
       "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-      "isLead": true,
-      "isPulse": true
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
-      "id": "world_2",
+      "id": "world_3",
       "sector": "world",
-      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "source": "BBC World",
       "publishedAt": "30 Dec 2026",
       "readTime": "2 min read",
       "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "id": "world_3",
-      "sector": "world",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "source": "BBC World",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
     },
     {
       "id": "world_4",
@@ -52,39 +52,6 @@
     {
       "id": "world_5",
       "sector": "world",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "source": "BBC World",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "world_6",
-      "sector": "world",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "source": "BBC World",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
-    },
-    {
-      "id": "world_7",
-      "sector": "world",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "source": "BBC World",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg"
-    },
-    {
-      "id": "world_8",
-      "sector": "world",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
       "source": "BBC World",
@@ -94,96 +61,207 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg"
     },
     {
+      "id": "world_6",
+      "sector": "world",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "summary": "The latest attacks have drawn condemnation from countries around the world.",
+      "source": "BBC World",
+      "publishedAt": "30 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "world_7",
+      "sector": "world",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "source": "BBC World",
+      "publishedAt": "30 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "world_8",
+      "sector": "world",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "source": "BBC World",
+      "publishedAt": "30 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
       "id": "india_9",
       "sector": "india",
-      "title": "296 food establishments inspected, notices issued to 78 in Karnataka",
-      "summary": "Special food safety drive ahead of New Year celebrations to continue till January 2; expired food and unhygienic storage found at one hotel",
+      "title": "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
+      "summary": "He emphasises on two non-negotiable points of 1.74 MAF non-monsoon flow and immediate stoppage of the barrages ‘illegally’ undertaken by Chhattisgarh on Mahanadi River",
       "source": "The Hindu — National",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/296-food-establishments-inspected-notices-issued-to-78-in-karnataka/article71873193.ece",
-      "image": "https://th-i.thgim.com/public/incoming/v4578k/article71873894.ece/alternates/LANDSCAPE_1200/13MN-KHADERPAGEGQ8GQ1KH5.3.jpg.jpg",
+      "url": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-again-warns-against-compromising-odisha-interest-in-mahanadi-water-sharing/article71873631.ece",
+      "image": "https://th-i.thgim.com/public/incoming/jv6bax/article71874351.ece/alternates/LANDSCAPE_1200/PTI10_24_2024_000003B.jpg",
       "isPulse": true
     },
     {
       "id": "india_10",
       "sector": "india",
-      "title": "Nellore district records 32.21% drop in crime in 2026",
-      "summary": "Latest report from The Hindu — National: Nellore district records 32.21% drop in crime in 2026.",
+      "title": "Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme",
+      "summary": "A total of 70,876 self-help groups have been covered under the scheme",
       "source": "The Hindu — National",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-district-records-3221-drop-in-crime-in-2026/article71873317.ece",
-      "image": "https://th-i.thgim.com/public/incoming/z1gn9i/article71874071.ece/alternates/LANDSCAPE_1200/9604_30_12_2026_21_39_54_1_WHATSAPPIMAGE2026_12_30AT192936.JPEG"
+      "url": "https://www.thehindu.com/news/national/uttarakhand/over-52-lakh-women-receive-10000-each-under-uttarakhand-self-reliance-scheme/article71873928.ece",
+      "image": ""
     },
     {
       "id": "india_11",
       "sector": "india",
-      "title": "Call to strengthen monitoring system to prevent granite quarry accidents",
-      "summary": "Latest report from The Hindu — National: Call to strengthen monitoring system to prevent granite quarry accidents.",
+      "title": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
+      "summary": "Earlier this month on December 18 ,the Supreme Court had urged Solicitor General Tushar Mehta to “advise” the Bharatiya Janata Party-led West Bengal government not to deny critical welfare benefits and public services to lakhs deleted from the electoral roll in the SIR",
       "source": "The Hindu — National",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/call-to-strengthen-monitoring-system-to-prevent-granite-quarry-accidents/article71873744.ece",
-      "image": "https://th-i.thgim.com/public/incoming/6nxtfl/article71873837.ece/alternates/LANDSCAPE_1200/10215_30_12_2026_15_46_31_1_IMG_20261230_WA0014.JPG"
+      "url": "https://www.thehindu.com/news/national/west-bengal/sir-deleted-voters-must-not-be-deprived-of-welfare-benefits-mamata/article71872985.ece",
+      "image": "https://th-i.thgim.com/public/incoming/445lek/article71873035.ece/alternates/LANDSCAPE_1200/20261217463L.jpg"
     },
     {
       "id": "india_12",
       "sector": "india",
-      "title": "Traffic restrictions on New Year’s eve",
-      "summary": "Latest report from The Hindu — National: Traffic restrictions on New Year’s eve.",
+      "title": "Delhi rolls out elaborate New Year security plan, 45 flying squads to patrol; vehicle curbs in Connaught Place",
+      "summary": "Double barricading, plainclothes spotters and drunk-driving checks planned across the Capital; road closures around Kalkaji and ISKCON, party venues told to regulate entry and provide off-road parking",
       "source": "The Hindu — National",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/traffic-restrictions-on-new-years-eve/article71873810.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/news/cities/Delhi/new-year-traffic-plan-repeat-drunk-driving-can-land-offenders-in-jail-for-2-years-15000-fine/article71873305.ece",
+      "image": "https://th-i.thgim.com/public/incoming/ez097k/article71873351.ece/alternates/LANDSCAPE_1200/Delhi-airport-tGC6GQFO1Q.3.jpg.jpg"
     },
     {
       "id": "india_13",
       "sector": "india",
-      "title": "CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy",
-      "summary": "Latest report from The Hindu — National: CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy.",
+      "title": "Icy weather conditions grip Kashmir; Govt. issues advisories on night flights, frozen lakes, slippery roads, offline classes",
+      "summary": "With temperatures plummeting significantly, icy weather forced older and younger population in the Valley to stay indoors",
       "source": "The Hindu — National",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/telangana/cm-offers-probe-by-sitting-high-court-judge-into-role-of-ktrs-and-his-family-in-oocyte-controversy/article71873913.ece",
-      "image": "https://th-i.thgim.com/public/incoming/9jqemn/article71873967.ece/alternates/LANDSCAPE_1200/20261230513L.jpg"
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/icy-weather-conditions-grip-kashmir-govt-issues-advisories-on-night-flights-frozen-lakes-slippery-roads-offline-classes/article71873634.ece",
+      "image": "https://th-i.thgim.com/public/incoming/zfdqtc/article71874188.ece/alternates/LANDSCAPE_1200/26-Weather-%20Snow%20in%20Srinagar-30-12-2026.JPG"
     },
     {
       "id": "india_14",
       "sector": "india",
-      "title": "When an orphanage shaped Mohammed Kassim’s journey through life",
-      "summary": "From a childhood marked by family hardships and poverty to a career in the Central Excise department, Mohammed Kassim describes his life as a journey of perseverance and determination. In his autobiography, the 76-year-old recounts his struggles and achievements while paying...",
+      "title": "Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate",
+      "summary": "The Court directed team of forensic experts to examine deceased truck driver PM report and submit a report by January 4. The family of the truck driver had approached the Calcutta High Court alleging that Rubel Sheikh was tortured and killed in custody and a second post mortem...",
       "source": "The Hindu — National",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/kerala/when-an-orphanage-shaped-mohammed-kassims-journey-through-life/article71872370.ece",
-      "image": "https://th-i.thgim.com/public/incoming/yady2i/article71873822.ece/alternates/LANDSCAPE_1200/80692_30_12_2026_13_47_12_2_31TVKZBOOK1.JPG"
+      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-in-police-encounter-inadequate/article71873524.ece",
+      "image": "https://th-i.thgim.com/public/incoming/dji53/article71874187.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000130B.jpg"
     },
     {
       "id": "india_15",
       "sector": "india",
-      "title": "‘Govt. will not remain silent if women’s health and dignity are exploited’",
-      "summary": "CM urges BRS leader to ensure surrender of Gadde Suryakiran",
+      "title": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
+      "summary": "Mr. Yadav has reacted over the today’s cabinet decision in which proposal to fill the vacant posts by male candidates if eligible female candidates are not available under the 35% horizontal reservation provided to them (women).",
       "source": "The Hindu — National",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/telangana/govt-will-not-remain-silent-if-womens-health-and-dignity-are-exploited-cm/article71874031.ece",
-      "image": "https://th-i.thgim.com/public/incoming/j0i04u/article71874034.ece/alternates/LANDSCAPE_1200/Stage-set-for-lGSEGQH7QK.3.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/bihar/tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-women-reservation-in-bihar/article71873313.ece",
+      "image": "https://th-i.thgim.com/public/incoming/k4v50t/article71874186.ece/alternates/LANDSCAPE_1200/20261202130L_AjikdLr.jpg"
     },
     {
       "id": "india_16",
       "sector": "india",
-      "title": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-      "summary": "Third-year B.Tech student Ravi was found dead with a head injury in Barak Hostel; students living in the same corridor say they heard no noise or disturbance, while ABVP protests and seeks a time-bound inquiry.",
+      "title": "Death toll in avalanches in J&K, Ladakh touches 23, three others missing",
+      "summary": "Multiple agencies, including the police, Army, Border Roads Organisation, and National Highways are carrying out extensive rescue, recovery, relief and road-restoration operations in the affected areas, officials say",
       "source": "The Hindu — National",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece",
-      "image": "https://th-i.thgim.com/public/incoming/cgug2i/article71873493.ece/alternates/LANDSCAPE_1200/Raviteja.jpeg"
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece",
+      "image": "https://th-i.thgim.com/public/incoming/rvlpcd/article71874179.ece/alternates/LANDSCAPE_1200/20261230473L.jpg"
     },
     {
       "id": "karnataka_17",
+      "sector": "karnataka",
+      "title": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+      "summary": "Deducation of SDRF from central drought assistance angers state government as DCM Parameshwara terms it as financial injustice and betrayal of spirit of cooperative federalism, while seeking the reversal of deduction",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+      "image": "https://th-i.thgim.com/public/incoming/oolvjh/article71874165.ece/alternates/LANDSCAPE_1200/spotlight_G7RGVGC3GVPVQ9.3.jpg.jpg",
+      "isPulse": true
+    },
+    {
+      "id": "karnataka_18",
+      "sector": "karnataka",
+      "title": "Autorickshaw driver ends life in Bengaluru",
+      "summary": "The deceased, identified as Sadashiva, was a resident of Maruthi Nagar and originally belonged to an agricultural family from Yadgir.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/autorickshaw-driver-ends-life-in-bengaluru/article71873992.ece",
+      "image": "https://th-i.thgim.com/public/incoming/8exgx8/article71874153.ece/alternates/LANDSCAPE_1200/iStock-1319284601.jpg"
+    },
+    {
+      "id": "karnataka_19",
+      "sector": "karnataka",
+      "title": "BIFFes from Jan 28 - Feb 5; films to be screened at venues in all five GBA corporations",
+      "summary": "Latest report from The Hindu — Karnataka: BIFFes from Jan 28 - Feb 5; films to be screened at venues in all five GBA corporations.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/biffes-from-jan-28-feb-5-films-to-be-screened-at-venues-in-all-five-gba-corporations/article71873987.ece",
+      "image": "https://th-i.thgim.com/public/incoming/uagdz5/article71874147.ece/alternates/LANDSCAPE_1200/DSC_2379.jpeg"
+    },
+    {
+      "id": "karnataka_20",
+      "sector": "karnataka",
+      "title": "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna",
+      "summary": "The ₹19,200-crore project envisages the establishment of two thermal power generation units of 800 MW each, using supercritical technology, across Godhna, Salkhan and Kukda villages in Janjgir-Champa district of Chhattisgarh.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-power-corporation-limited-partners-with-jsw-to-establish-1600-mw-thermal-power-plant-in-chhattisgarhs-godhna/article71873090.ece",
+      "image": "https://th-i.thgim.com/public/incoming/8yeos0/article71874145.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-30%20at%2018.40.06%201.JPEG"
+    },
+    {
+      "id": "karnataka_21",
+      "sector": "karnataka",
+      "title": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
+      "summary": "The three associations that have been on a strike for two weeks now announced that they will continue the strike till their demands are met.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
+      "image": "https://th-i.thgim.com/public/incoming/9hedr5/article71874019.ece/alternates/LANDSCAPE_1200/DJI_0659.JPG"
+    },
+    {
+      "id": "karnataka_22",
+      "sector": "karnataka",
+      "title": "Karnataka Chief Minister D.K. Shivakumar chairs meeting on Harohalli as fourth site for Bengaluru’s second airport",
+      "summary": "The State government had decided on three sites: Choodahalli and Somanahalli, off Kanakapura Road, and a third site off Nelamangala–Kunigal Road.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-chairs-meeting-on-harohalli-as-fourth-site-for-bengalurus-second-airport/article71873984.ece",
+      "image": "https://th-i.thgim.com/public/incoming/g9gqc1/article71874117.ece/alternates/LANDSCAPE_1200/TH27-PTI-CongreGDDH07P2N.3.jpg.jpg"
+    },
+    {
+      "id": "karnataka_23",
+      "sector": "karnataka",
+      "title": "296 food establishments inspected, notices issued to 78 in Karnataka",
+      "summary": "Special food safety drive ahead of New Year celebrations to continue till January 2; expired food and unhygienic storage found at one hotel",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/296-food-establishments-inspected-notices-issued-to-78-in-karnataka/article71873193.ece",
+      "image": "https://th-i.thgim.com/public/incoming/v4578k/article71873894.ece/alternates/LANDSCAPE_1200/13MN-KHADERPAGEGQ8GQ1KH5.3.jpg.jpg"
+    },
+    {
+      "id": "karnataka_24",
       "sector": "karnataka",
       "title": "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
       "summary": "CWRC directs all riparian States to improve water conservation, reservoir management, use releases for drinking, industrial, and environment flow needs only; Karnataka says it does not have enough for its own priority needs, claims T.N. has enough",
@@ -191,85 +269,7 @@
       "publishedAt": "30 Dec 2026",
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/news/national/karnataka-told-to-ensure-flows-to-tn-as-per-tribunal-award-and-sc-order-till-january-19/article71873350.ece",
-      "image": "https://th-i.thgim.com/public/incoming/fdupy5/article71873551.ece/alternates/LANDSCAPE_1200/10213_3_8_2026_19_25_28_1_KA04WATERFLOWINBELEGUNDULU.JPG",
-      "isPulse": true
-    },
-    {
-      "id": "karnataka_18",
-      "sector": "karnataka",
-      "title": "After prolonged trial, poet Varavara Rao acquitted in 2005 Pavagada Maoist attack case",
-      "summary": "The case originated in February 2005 following the killing of Maoist leader Saket Rajan in a police encounter in Chikkamagaluru district on February 6",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/after-prolonged-trial-poet-varavara-rao-acquitted-in-2005-pavagada-maoist-attack-case/article71873689.ece",
-      "image": "https://th-i.thgim.com/public/incoming/su0qx8/article71873946.ece/alternates/LANDSCAPE_1200/IMG_IMG_FL_-_VARAVARA_RA_2_1_RN9MVCL0.jpg"
-    },
-    {
-      "id": "karnataka_19",
-      "sector": "karnataka",
-      "title": "Over 100 women join night walk in Bengaluru’s Yelahanka to assess footpaths",
-      "summary": "The walk was held between 7.30 p.m. and 9.30 p.m. Women from different parts of Bengaluru participated, checking the condition of the footpaths, cleanliness and lighting along the stretch.",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/over-100-women-join-night-walk-in-bengalurus-yelahankato-assess-footpaths/article71873512.ece",
-      "image": "https://th-i.thgim.com/public/incoming/e4zc6p/article71873757.ece/alternates/LANDSCAPE_1200/IMG_1227.jpeg"
-    },
-    {
-      "id": "karnataka_20",
-      "sector": "karnataka",
-      "title": "Woman falls into gorge at Nandi Hills after crossing safety grill to take selfie",
-      "summary": "Latest report from The Hindu — Karnataka: Woman falls into gorge at Nandi Hills after crossing safety grill to take selfie.",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/woman-falls-into-gorge-at-nandi-hills-after-crossing-safety-grill-to-take-selfie/article71872843.ece",
-      "image": "https://th-i.thgim.com/public/incoming/32zcec/article71873747.ece/alternates/LANDSCAPE_1200/7C3A34DD-4FC0-462B-B0C1-5E5A30FED392.jpeg"
-    },
-    {
-      "id": "karnataka_21",
-      "sector": "karnataka",
-      "title": "Jakanachari commemoration day in Bagalkot tomorrow",
-      "summary": "Latest report from The Hindu — Karnataka: Jakanachari commemoration day in Bagalkot tomorrow.",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/jakanachari-commemoration-day-in-bagalkot-tomorrow/article71873273.ece",
-      "image": ""
-    },
-    {
-      "id": "karnataka_22",
-      "sector": "karnataka",
-      "title": "Migrant labourers accuse police personnel from Anugondanahalli station of harassment, intimidation and demand for money",
-      "summary": "Latest report from The Hindu — Karnataka: Migrant labourers accuse police personnel from Anugondanahalli station of harassment, intimidation and demand for money.",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/migrant-labourers-accuse-police-personnel-from-anugondanahalli-station-of-harassment-intimidation-and-demand-for-money/article71868605.ece",
-      "image": ""
-    },
-    {
-      "id": "karnataka_23",
-      "sector": "karnataka",
-      "title": "From Kashmir to Kanyakumari, Bengaluru runner takes millet message on the road",
-      "summary": "Since setting out from Srinagar’s Lal Chowk on October 27, Mr. Kumar has been running nearly 50 km every day, spending around seven-and-a-half to eight hours on the road. He has now covered over 2,800 km, crossed more than 10 States and has reached Krishnagiri currently (as of...",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/from-kashmir-to-kanyakumari-bengaluru-runner-takes-millet-message-on-the-road/article71873421.ece",
-      "image": "https://th-i.thgim.com/public/incoming/jp8wjh/article71873686.ece/alternates/LANDSCAPE_1200/10745_20_12_2026_11_20_20_3_IMG_20261220_WA0037.JPG"
-    },
-    {
-      "id": "karnataka_24",
-      "sector": "karnataka",
-      "title": "Nagarhole tribals seek written explanation from Karnataka govt. over ‘missing’ National Park record",
-      "summary": "Latest report from The Hindu — Karnataka: Nagarhole tribals seek written explanation from Karnataka govt. over ‘missing’ National Park record.",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/nagarhole-tribals-seek-written-explanation-from-karnataka-govt-over-missing-national-park-record/article71873466.ece",
-      "image": "https://th-i.thgim.com/public/incoming/8rrkby/article71873611.ece/alternates/LANDSCAPE_1200/5964_30_12_2026_20_3_0_2_PONNANNAWITHPROTESTORS.JPEG"
+      "image": "https://th-i.thgim.com/public/incoming/fdupy5/article71873551.ece/alternates/LANDSCAPE_1200/10213_3_8_2026_19_25_28_1_KA04WATERFLOWINBELEGUNDULU.JPG"
     },
     {
       "id": "business_25",
@@ -363,17 +363,28 @@
     {
       "id": "tech_33",
       "sector": "tech",
+      "title": "Snap to pay U.S. States $350 million, strengthen teen safety measures on Snapchat",
+      "summary": "The agreement resolves claims that the company designed the app to lure young people using “abusive” practices and misled the public about dangers of the platform",
+      "source": "The Hindu — Technology",
+      "publishedAt": "30 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/technology/snap-to-pay-us-states-350-million-strengthen-teen-safety-measures-on-snapchat/article71874069.ece",
+      "image": "https://th-i.thgim.com/public/incoming/f02h03/article71874076.ece/alternates/LANDSCAPE_1200/2026-11-06T145649Z_1662866704_RC2UKV9V8FTO_RTRMADP_3_BRITAIN-REGULATIONS-TECH-SNAPCHAT.JPG",
+      "isPulse": true
+    },
+    {
+      "id": "tech_34",
+      "sector": "tech",
       "title": "China’s push to bring robots into everyday life",
       "summary": "From a massive retail ‘Robot Mall’ in E-Town to driverless vehicles navigating city traffic, Beijing is building an ecosystem that bridges the gap between laboratory prototypes and everyday consumer life and takes automation from closed track testing to city streets",
       "source": "The Hindu — Technology",
       "publishedAt": "30 Dec 2026",
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
-      "image": "https://th-i.thgim.com/public/incoming/pwbfvu/article71873824.ece/alternates/LANDSCAPE_1200/AFP_C64D2KW.jpg",
-      "isPulse": true
+      "image": "https://th-i.thgim.com/public/incoming/pwbfvu/article71873824.ece/alternates/LANDSCAPE_1200/AFP_C64D2KW.jpg"
     },
     {
-      "id": "tech_34",
+      "id": "tech_35",
       "sector": "tech",
       "title": "Jio Financial Services reports cyber incident at payments bank unit",
       "summary": "The incident was identified on December ‌19 and the affected system ‌was ⁠shut down within ⁠32 minutes, Jio Financial Services said",
@@ -384,7 +395,7 @@
       "image": "https://th-i.thgim.com/public/incoming/81jy54/article71871934.ece/alternates/LANDSCAPE_1200/Jio-IPO-roadshoG11GKAG1C.4.jpg.jpg"
     },
     {
-      "id": "tech_35",
+      "id": "tech_36",
       "sector": "tech",
       "title": "Google says hacker accessed code from two AI models",
       "summary": "Google did not address whether the underlying model weights were copied",
@@ -395,7 +406,7 @@
       "image": "https://th-i.thgim.com/public/incoming/f6pp09/article71871466.ece/alternates/LANDSCAPE_1200/2026-12-16T191547Z_1776924375_RC25QKAAAP0G_RTRMADP_3_GOOGLE-PARENTS-LAWSUIT.JPG"
     },
     {
-      "id": "tech_36",
+      "id": "tech_37",
       "sector": "tech",
       "title": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
       "summary": "The National Highway Traffic Safety ‌Administration’s Office of Defects Investigation opened the analysis ‌on ⁠Monday",
@@ -406,7 +417,7 @@
       "image": "https://th-i.thgim.com/public/incoming/p63op/article71871214.ece/alternates/LANDSCAPE_1200/2026-12-29T095406Z_1835878798_RC2JSFA09YVT_RTRMADP_3_TESLA-NHTSA-DOORS.JPG"
     },
     {
-      "id": "tech_37",
+      "id": "tech_38",
       "sector": "tech",
       "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
       "summary": "The biggest scare came in July, when some 700 AI agents designed by OpenAI bypassed safeguards and broke into open-source ‌AI platform Hugging Face",
@@ -417,7 +428,7 @@
       "image": "https://th-i.thgim.com/public/incoming/8gueqw/article71871210.ece/alternates/LANDSCAPE_1200/2026-12-29T110204Z_2076176537_RC2IGOAF3OVG_RTRMADP_3_AI-YEARENDER.JPG"
     },
     {
-      "id": "tech_38",
+      "id": "tech_39",
       "sector": "tech",
       "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
       "summary": "For years, Nvidia’s dominance of AI computing gave it extraordinary power over customers, many of whom feared damaging their access to its chips by dealing with rivals",
@@ -428,7 +439,7 @@
       "image": "https://th-i.thgim.com/public/incoming/of7uh6/article71871193.ece/alternates/LANDSCAPE_1200/2026-12-22T182909Z_671879628_RC2MICAKQJ7F_RTRMADP_3_NVIDIA-RATINGS-SPGLOBAL.JPG"
     },
     {
-      "id": "tech_39",
+      "id": "tech_40",
       "sector": "tech",
       "title": "Leaders of top AI companies set to testify before U.S. Congress in February as security fears grow",
       "summary": "The hearing comes at a fraught moment for the industry, as mounting concerns about the rapid pace of AI's development collide with the competitive pressure on the leading American companies to outpace each other and Chinese rivals",
@@ -437,17 +448,6 @@
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece",
       "image": "https://th-i.thgim.com/public/incoming/ihg9q1/article71870164.ece/alternates/LANDSCAPE_1200/2025-05-08T144812Z_1364296782_RC2QDEA2EM2I_RTRMADP_3_TECHAI-USA-CONGRESS.JPG"
-    },
-    {
-      "id": "tech_40",
-      "sector": "tech",
-      "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
-      "summary": "The intrusion took place on December 24 and 25 and involved versions of Gemini 4 Hydrogen and Gemini 4 Carbon, according to a blog post by the company",
-      "source": "The Hindu — Technology",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
-      "image": "https://th-i.thgim.com/public/incoming/l6073s/article71870447.ece/alternates/LANDSCAPE_1200/2025-11-13T120118Z_1467325632_RC2LU7ACSYAB_RTRMADP_3_GOOGLE-AI-HASSABIS.JPG"
     },
     {
       "id": "science_41",
@@ -540,6 +540,50 @@
     {
       "id": "sports_49",
       "sector": "sports",
+      "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
+      "summary": "After restricting India to an under-par 134 for 7, with Tumi Sekhukhune claiming 4/20 on a surface offering variable bounce, the hosts showed far greater intent with the bat",
+      "source": "The Hindu — Sport",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
+      "image": "https://th-i.thgim.com/public/incoming/luzhtf/article71874163.ece/alternates/LANDSCAPE_1200/HazV7pqWkAABBQz.jpg"
+    },
+    {
+      "id": "sports_50",
+      "sector": "sports",
+      "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
+      "summary": "Latest report from The Hindu — Sport: When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi.",
+      "source": "The Hindu — Sport",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
+      "image": "https://th-i.thgim.com/public/incoming/q9w7y9/article71874158.ece/alternates/LANDSCAPE_1200/agri10_27.jpg"
+    },
+    {
+      "id": "sports_51",
+      "sector": "sports",
+      "title": "England mull batting order change after thrashing by South Africa",
+      "summary": "Fleming said he would consider moving Joe Root and Harry Brook up one spot as a temporary measure for the decider against South Africa that starts in Cape Town",
+      "source": "The Hindu — Sport",
+      "publishedAt": "30 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/cricket/england-mull-batting-order-change-after-thrashing-by-south-africa/article71874010.ece",
+      "image": "https://th-i.thgim.com/public/incoming/jjvcop/article71874040.ece/alternates/LANDSCAPE_1200/South_Africa_England_Cricket_58713.jpg"
+    },
+    {
+      "id": "sports_52",
+      "sector": "sports",
+      "title": "Zimbabwe captain Raza excited about landmark India tour",
+      "summary": "The series begins at the Eden Gardens in Kolkata on January 3. The remaining two matches will be held in Hyderabad (January 6) and Mumbai (January 9)",
+      "source": "The Hindu — Sport",
+      "publishedAt": "30 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/cricket/zimbabwe-captain-raza-excited-about-landmark-india-tour/article71874009.ece",
+      "image": "https://th-i.thgim.com/public/incoming/80f1kq/article71874032.ece/alternates/LANDSCAPE_1200/24_RVM_0244.jpg"
+    },
+    {
+      "id": "sports_53",
+      "sector": "sports",
       "title": "Mysuru races for Wednesday cancelled",
       "summary": "Latest report from The Hindu — Sport: Mysuru races for Wednesday cancelled.",
       "source": "The Hindu — Sport",
@@ -549,7 +593,7 @@
       "image": ""
     },
     {
-      "id": "sports_50",
+      "id": "sports_54",
       "sector": "sports",
       "title": "Tamil Nadu fails to seize its moment after yet another group-stage exit in the Hazare Trophy",
       "summary": "While it started with a bang, thanks to Sai Sudharshan’s exploits, the team ended its campaign with a whimper; coach Yo Mahesh flags the players’ lack of game awareness",
@@ -560,7 +604,7 @@
       "image": "https://th-i.thgim.com/public/incoming/67megl/article71872955.ece/alternates/LANDSCAPE_1200/VIS_7097.JPG"
     },
     {
-      "id": "sports_51",
+      "id": "sports_55",
       "sector": "sports",
       "title": "Vijay Hazare Trophy: We have to adapt to the changing demands of the game, says Priyansh Arya",
       "summary": "The Delhi opener has done well in 2026, whether it be the Indian Premier League or the domestic competitions; the southpaw says he always tries to play according to the situation",
@@ -571,7 +615,7 @@
       "image": "https://th-i.thgim.com/public/sport/ls0s9w/article71872916.ece/alternates/LANDSCAPE_1200/TH31PRIYANSH.jpg"
     },
     {
-      "id": "sports_52",
+      "id": "sports_56",
       "sector": "sports",
       "title": "Inability to convert key moments cost Delhi dear in the Vijay Hazare Trophy",
       "summary": "Latest report from The Hindu — Sport: Inability to convert key moments cost Delhi dear in the Vijay Hazare Trophy.",
@@ -580,50 +624,6 @@
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/sport/cricket/inability-to-convert-key-moments-cost-delhi-dear-in-the-vijay-hazare-trophy/article71872797.ece",
       "image": ""
-    },
-    {
-      "id": "sports_53",
-      "sector": "sports",
-      "title": "Jasprit Bumrah expected to play at least first three Tests of BGT",
-      "summary": "Considering how invaluable he is to the team, the management including the selectors have carefully managed the 33-year-old's workload in the lead up to the five-Test series against Australia",
-      "source": "The Hindu — Sport",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/jasprit-bumrah-expected-to-play-at-least-first-three-tests-of-bgt/article71872657.ece",
-      "image": "https://th-i.thgim.com/public/incoming/up0025/article71872722.ece/alternates/LANDSCAPE_1200/PTI12_19_2026_000415B.jpg"
-    },
-    {
-      "id": "sports_54",
-      "sector": "sports",
-      "title": "Bumrah — the postman who seldom fails to deliver",
-      "summary": "Plucked out from anonymity despite an action that could so easily have put the traditionalists off, he took little time to establish himself as a premier paceman; his unique skill-sets allowed him to flourish anywhere in the world, on any kind of track because he can take the...",
-      "source": "The Hindu — Sport",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/bumrah-the-postman-who-seldom-fails-to-deliver/article71721126.ece",
-      "image": "https://th-i.thgim.com/public/sport/630m0s/article71721681.ece/alternates/LANDSCAPE_1200/BUMRAH%20MAIN%2011.jpg"
-    },
-    {
-      "id": "sports_55",
-      "sector": "sports",
-      "title": "Mumbai track: Rosario pleases",
-      "summary": "Latest report from The Hindu — Sport: Mumbai track: Rosario pleases.",
-      "source": "The Hindu — Sport",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/races/mumbai-track-rosario-pleases/article71872711.ece",
-      "image": ""
-    },
-    {
-      "id": "sports_56",
-      "sector": "sports",
-      "title": "It has been a rollercoaster ride for India in sport in 2026",
-      "summary": "From the highs of the men’s T20 World Cup triumph and the hockey teams performing exceptionally well at the Asiad to the low of Gukesh losing the chess World Championship the year has had it all",
-      "source": "The Hindu — Sport",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/it-has-been-a-rollercoaster-ride-for-india-in-sport-in-2026/article71872548.ece",
-      "image": "https://th-i.thgim.com/public/incoming/3779ng/article71872660.ece/alternates/LANDSCAPE_1200/DSC_6283.jpg"
     },
     {
       "id": "culture_57",
@@ -717,79 +717,79 @@
       "id": "ca_1",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "296 food establishments inspected, notices issued to 78 in Karnataka",
-      "summary": "Special food safety drive ahead of New Year celebrations to continue till January 2; expired food and unhygienic storage found at one hotel",
+      "title": "Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme",
+      "summary": "A total of 70,876 self-help groups have been covered under the scheme",
       "keyFact": "Source desk: The Hindu — National (31 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/296-food-establishments-inspected-notices-issued-to-78-in-karnataka/article71873193.ece",
-      "image": "https://th-i.thgim.com/public/incoming/v4578k/article71873894.ece/alternates/LANDSCAPE_1200/13MN-KHADERPAGEGQ8GQ1KH5.3.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/uttarakhand/over-52-lakh-women-receive-10000-each-under-uttarakhand-self-reliance-scheme/article71873928.ece",
+      "image": ""
     },
     {
       "id": "ca_2",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy",
-      "summary": "Latest report from The Hindu — National: CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy.",
-      "keyFact": "Source desk: The Hindu — National (30 Dec 2026). Review policy, governance, or state implications.",
+      "title": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
+      "summary": "Earlier this month on December 18 ,the Supreme Court had urged Solicitor General Tushar Mehta to “advise” the Bharatiya Janata Party-led West Bengal government not to deny critical welfare benefits and public services to lakhs deleted from the electoral roll in the SIR",
+      "keyFact": "Source desk: The Hindu — National (31 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/telangana/cm-offers-probe-by-sitting-high-court-judge-into-role-of-ktrs-and-his-family-in-oocyte-controversy/article71873913.ece",
-      "image": "https://th-i.thgim.com/public/incoming/9jqemn/article71873967.ece/alternates/LANDSCAPE_1200/20261230513L.jpg"
+      "url": "https://www.thehindu.com/news/national/west-bengal/sir-deleted-voters-must-not-be-deprived-of-welfare-benefits-mamata/article71872985.ece",
+      "image": "https://th-i.thgim.com/public/incoming/445lek/article71873035.ece/alternates/LANDSCAPE_1200/20261217463L.jpg"
     },
     {
       "id": "ca_3",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
-      "summary": "CWRC directs all riparian States to improve water conservation, reservoir management, use releases for drinking, industrial, and environment flow needs only; Karnataka says it does not have enough for its own priority needs, claims T.N. has enough",
-      "keyFact": "Source desk: The Hindu — Karnataka (30 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — Karnataka · Current Affairs",
-      "publishedAt": "30 Dec 2026",
+      "title": "Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate",
+      "summary": "The Court directed team of forensic experts to examine deceased truck driver PM report and submit a report by January 4. The family of the truck driver had approached the Calcutta High Court alleging that Rubel Sheikh was tortured and killed in custody and a second post mortem...",
+      "keyFact": "Source desk: The Hindu — National (31 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — National · Current Affairs",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka-told-to-ensure-flows-to-tn-as-per-tribunal-award-and-sc-order-till-january-19/article71873350.ece",
-      "image": "https://th-i.thgim.com/public/incoming/fdupy5/article71873551.ece/alternates/LANDSCAPE_1200/10213_3_8_2026_19_25_28_1_KA04WATERFLOWINBELEGUNDULU.JPG"
+      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-in-police-encounter-inadequate/article71873524.ece",
+      "image": "https://th-i.thgim.com/public/incoming/dji53/article71874187.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000130B.jpg"
     },
     {
       "id": "ca_4",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Over 100 women join night walk in Bengaluru’s Yelahanka to assess footpaths",
-      "summary": "The walk was held between 7.30 p.m. and 9.30 p.m. Women from different parts of Bengaluru participated, checking the condition of the footpaths, cleanliness and lighting along the stretch.",
-      "keyFact": "Source desk: The Hindu — Karnataka (30 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — Karnataka · Current Affairs",
-      "publishedAt": "30 Dec 2026",
+      "title": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
+      "summary": "Mr. Yadav has reacted over the today’s cabinet decision in which proposal to fill the vacant posts by male candidates if eligible female candidates are not available under the 35% horizontal reservation provided to them (women).",
+      "keyFact": "Source desk: The Hindu — National (31 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — National · Current Affairs",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/over-100-women-join-night-walk-in-bengalurus-yelahankato-assess-footpaths/article71873512.ece",
-      "image": "https://th-i.thgim.com/public/incoming/e4zc6p/article71873757.ece/alternates/LANDSCAPE_1200/IMG_1227.jpeg"
+      "url": "https://www.thehindu.com/news/national/bihar/tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-women-reservation-in-bihar/article71873313.ece",
+      "image": "https://th-i.thgim.com/public/incoming/k4v50t/article71874186.ece/alternates/LANDSCAPE_1200/20261202130L_AjikdLr.jpg"
     },
     {
       "id": "ca_5",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Woman falls into gorge at Nandi Hills after crossing safety grill to take selfie",
-      "summary": "Latest report from The Hindu — Karnataka: Woman falls into gorge at Nandi Hills after crossing safety grill to take selfie.",
-      "keyFact": "Source desk: The Hindu — Karnataka (30 Dec 2026). Review policy, governance, or state implications.",
+      "title": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+      "summary": "Deducation of SDRF from central drought assistance angers state government as DCM Parameshwara terms it as financial injustice and betrayal of spirit of cooperative federalism, while seeking the reversal of deduction",
+      "keyFact": "Source desk: The Hindu — Karnataka (31 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/woman-falls-into-gorge-at-nandi-hills-after-crossing-safety-grill-to-take-selfie/article71872843.ece",
-      "image": "https://th-i.thgim.com/public/incoming/32zcec/article71873747.ece/alternates/LANDSCAPE_1200/7C3A34DD-4FC0-462B-B0C1-5E5A30FED392.jpeg"
+      "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+      "image": "https://th-i.thgim.com/public/incoming/oolvjh/article71874165.ece/alternates/LANDSCAPE_1200/spotlight_G7RGVGC3GVPVQ9.3.jpg.jpg"
     },
     {
       "id": "ca_6",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Jakanachari commemoration day in Bagalkot tomorrow",
-      "summary": "Latest report from The Hindu — Karnataka: Jakanachari commemoration day in Bagalkot tomorrow.",
-      "keyFact": "Source desk: The Hindu — Karnataka (30 Dec 2026). Review policy, governance, or state implications.",
+      "title": "Autorickshaw driver ends life in Bengaluru",
+      "summary": "The deceased, identified as Sadashiva, was a resident of Maruthi Nagar and originally belonged to an agricultural family from Yadgir.",
+      "keyFact": "Source desk: The Hindu — Karnataka (31 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/jakanachari-commemoration-day-in-bagalkot-tomorrow/article71873273.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/news/national/karnataka/autorickshaw-driver-ends-life-in-bengaluru/article71873992.ece",
+      "image": "https://th-i.thgim.com/public/incoming/8exgx8/article71874153.ece/alternates/LANDSCAPE_1200/iStock-1319284601.jpg"
     }
   ]
 }
