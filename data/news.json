@@ -1,26 +1,37 @@
 {
-  "updated_at_ist": "31 Dec 2026, 12:29 PM IST",
-  "edition_slot": "12:00 PM IST Afternoon Edition",
+  "updated_at_ist": "31 Dec 2026, 10:06 PM IST",
+  "edition_slot": "10:00 PM IST Night Edition",
   "edition_date": "Thursday, 31 December 2026",
   "articles": [
     {
       "id": "world_1",
       "sector": "world",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
       "source": "BBC World",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
       "isLead": true,
       "isPulse": true
     },
     {
       "id": "world_2",
       "sector": "world",
-      "title": "New year ceasefire between Russia and Ukraine appears to hold",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "source": "BBC World",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "world_3",
+      "sector": "world",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
       "source": "BBC World",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
@@ -28,219 +39,219 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
-      "id": "world_3",
+      "id": "world_4",
       "sector": "world",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "source": "BBC World",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
-    },
-    {
-      "id": "world_4",
-      "sector": "world",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "source": "BBC World",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "id": "world_5",
       "sector": "world",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "source": "BBC World",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
     },
     {
       "id": "world_6",
       "sector": "world",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
       "source": "BBC World",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "id": "india_7",
       "sector": "india",
-      "title": "Top 10 most-read articles of The Hindu in 2026",
-      "summary": "A concise roundup of The Hindu’s 10 most-read articles of 2026, from State elections to nationwide political shifts and CJP-led student protests",
+      "title": "Why Kashmir is reeling against a succession of avalanches | Explained",
+      "summary": "What is responsible for the heavy snowing this time? Does climate change have a role? How prepared is J&K?",
       "source": "The Hindu — National",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece",
-      "image": "https://th-i.thgim.com/public/news/national/h3o4y8/article71845081.ece/alternates/LANDSCAPE_1200/image%2018.jpeg",
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/why-kashmir-is-reeling-against-a-succession-of-avalanches-explained/article71877583.ece",
+      "image": "https://th-i.thgim.com/public/incoming/o0h2i0/article71877597.ece/alternates/LANDSCAPE_1200/India_Kashmir_Avalanche_415_8.jpg",
       "isPulse": true
     },
     {
       "id": "india_8",
       "sector": "india",
-      "title": "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
-      "summary": "Kanchi Kamakoti Peetham seer Sri Vijayendra Saraswati asks for drinking water, shade and facilities for elderly pilgrims, and less plastic along the river",
+      "title": "Rahul Gandhi attempting to derail delimitation, says BJP",
+      "summary": "BJP leader Sambit Patra said Narendra Modi ‘has resolved that women will get reservation’ and dismissed allegations levelled by Congress’s Rahul Gandhi",
       "source": "The Hindu — National",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-seer-vijayendra-saraswati-calls-for-spiritually-enriching-godavari-pushkarams/article71875369.ece",
-      "image": "https://th-i.thgim.com/public/society/3ym50h/article53390240.ece/alternates/LANDSCAPE_1200/17FRSANKARACHARYA"
+      "url": "https://www.thehindu.com/news/national/gandhi-family-cant-be-judge-of-constitutional-propriety-bjp-hits-back-at-rahul-over-delimitation-claims/article71876265.ece",
+      "image": "https://th-i.thgim.com/public/incoming/f8txd1/article71877567.ece/alternates/LANDSCAPE_1200/20261101534L.jpg"
     },
     {
       "id": "india_9",
       "sector": "india",
-      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
-      "summary": "According to an official notification, retired Supreme Court judge Satish Chandra Sharma will be the chairperson of the panel, which will have CEC Gyanesh Kumar as its ex-officio member",
+      "title": "Efforts to induct heavy machinery on sixth day of avalanche rescue ops in Ladakh",
+      "summary": "Specialised Army avalanche rescue teams are continuing systematic search operations at the incident site; essential food supplies and medicines have been air-dropped at Minamarg and Matayan; the district administration has established shelters at multiple locations",
       "source": "The Hindu — National",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
-      "image": "https://th-i.thgim.com/public/incoming/lzrmrz/article71875669.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000266B.jpg"
+      "url": "https://www.thehindu.com/news/national/ladakh/efforts-to-induct-heavy-machinery-on-sixth-day-of-avalanche-rescue-ops-in-ladakh/article71877494.ece",
+      "image": "https://th-i.thgim.com/public/incoming/8xzkqj/article71877603.ece/alternates/LANDSCAPE_1200/20261230751L.jpg"
     },
     {
       "id": "india_10",
       "sector": "india",
-      "title": "Madurai Central Prison riot: Normality returns, cells unlocked in remand blocks",
-      "summary": "Madurai City Police sends reinforcement for jail authorities to open cells on December 31 morning",
+      "title": "Uniformed cops cannot sing devotional songs while on duty, says Karnataka Home Minister Priyank Kharge",
+      "summary": "Minister says police personnel interested in singing could do so in private but should not forget their professional responsibilities while in uniform",
       "source": "The Hindu — National",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riot-normality-returns-cells-unlocked-in-remand-blocks/article71875151.ece",
-      "image": "https://th-i.thgim.com/public/incoming/orh3rs/article71875648.ece/alternates/LANDSCAPE_1200/9871_30_12_2026_21_18_55_1_DSC_7189.JPEG"
+      "url": "https://www.thehindu.com/news/national/karnataka/uniformed-cops-cannot-sing-devotional-songs-while-on-duty-says-karnataka-home-minister-priyank-kharge/article71876198.ece",
+      "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-karnataka/q6s550/article71871082.ece/alternates/LANDSCAPE_1200/Three-FIRs-fileGNRH0DSIE.3.jpg.jpg"
     },
     {
       "id": "india_11",
       "sector": "india",
-      "title": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
-      "summary": "Nainar Nagenthran demanded the resignation of Chief Minister C. Joseph Vijay and Nirmal Kumar for having “failed” to uphold the rule of law and ensure public safety",
+      "title": "How did Nicobar port cost double in nine months, Jairam Ramesh asks Minister",
+      "summary": "Galathea Bay project cost rose from ₹48,000 crore to over ₹1.06 lakh crore, says former Environment Minister",
       "source": "The Hindu — National",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riots-expose-tvk-led-governments-administrative-failure-nainar-nagenthran/article71875244.ece",
-      "image": "https://th-i.thgim.com/public/incoming/flz9a5/article71875663.ece/alternates/LANDSCAPE_1200/DSC_7701.JPG"
+      "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/how-did-nicobar-port-cost-double-in-nine-months-jairam-ramesh-asks-minister/article71877027.ece",
+      "image": "https://th-i.thgim.com/public/incoming/5drnxf/article71877599.ece/alternates/LANDSCAPE_1200/iStock-2288098904.jpg"
     },
     {
       "id": "india_12",
       "sector": "india",
-      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
-      "summary": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
+      "title": "11-year-old girl killed, nine injured after vehicle overturns in Idukki",
+      "summary": "The girl sustained critical injuries and was taken to a private hospital in Vannappuram, where she was pronounced dead",
       "source": "The Hindu — National",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
-      "image": "https://th-i.thgim.com/public/incoming/8bu78/article71875337.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/kerala/11-year-old-girl-killed-nine-injured-after-vehicle-overturns-in-idukki/article71877447.ece",
+      "image": ""
     },
     {
       "id": "karnataka_13",
       "sector": "karnataka",
-      "title": "Students of Yalagudige village school in Chikkamagaluru experience flight journey as part of study trip",
-      "summary": "The trip was supported by the Rotary and Round Table organisations of Chikkamagaluru, Ashakirana School for Blind Children, J.P. Krishnegowda, Sundara Bharatha Trust, Bengaluru, and Koushik, former vice-president of Aldur Gram Panchayat",
+      "title": "Pencil Kore’s death: Inquiry finds severe injury led to death, says tusker should have been ‘stabilised before transport’",
+      "summary": "The post-mortem attributed the death to trauma-related shock, followed by damage to multiple organs and, finally, failure of the heart and lungs",
       "source": "The Hindu — Karnataka",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/students-of-yalagudige-village-school-in-chikkamagaluru-experience-flight-journey-as-part-of-study-trip/article71875310.ece",
-      "image": "https://th-i.thgim.com/public/incoming/z22xyw/article71875345.ece/alternates/LANDSCAPE_1200/9911_31_12_2026_9_55_59_4_TRIP_PHOTOS_4_FLIGHT.JPEG",
+      "url": "https://www.thehindu.com/news/national/karnataka/pencil-kores-death-inquiry-finds-severe-injury-led-to-death-says-tusker-should-have-been-stabilised-before-transport/article71877277.ece",
+      "image": "https://th-i.thgim.com/public/incoming/acppvf/article71877501.ece/alternates/LANDSCAPE_1200/9911_11_12_2026_19_28_50_1_IMG_20261211_WA0490.JPG",
       "isPulse": true
     },
     {
       "id": "karnataka_14",
       "sector": "karnataka",
-      "title": "Woman falls into gorge at Nandi Hills after crossing safety grill to take selfie",
-      "summary": "The woman reportedly crossed the barricade and grill installed along the edge of the cliff to click a photograph",
+      "title": "Central assistance given as per drought manual prepared in UPA regime, says BJP",
+      "summary": "It also maintains that the present assistance was much higher than that provided by the erstwhile UPA regime",
       "source": "The Hindu — Karnataka",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/woman-falls-into-gorge-at-nandi-hills-after-crossing-safety-grill-to-take-selfie/article71872843.ece",
-      "image": "https://th-i.thgim.com/public/incoming/32zcec/article71873747.ece/alternates/LANDSCAPE_1200/7C3A34DD-4FC0-462B-B0C1-5E5A30FED392.jpeg"
+      "url": "https://www.thehindu.com/news/national/karnataka//article71877295.ece",
+      "image": "https://th-i.thgim.com/public/incoming/6ufhtp/article71877403.ece/alternates/LANDSCAPE_1200/R%20Ashoka%20BJP%203.JPEG"
     },
     {
       "id": "karnataka_15",
       "sector": "karnataka",
-      "title": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
-      "summary": "They see a conspiracy to hand over public schools to corporates",
+      "title": "Policeman seeks revocation of suspension; BJP backs him over devotional song",
+      "summary": "Latest report from The Hindu — Karnataka: Policeman seeks revocation of suspension; BJP backs him over devotional song.",
       "source": "The Hindu — Karnataka",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/parents-stage-protest-against-school-closure-under-kps-magnet-scheme-in-hubballi/article71872821.ece",
-      "image": "https://th-i.thgim.com/public/incoming/aayztm/article71873773.ece/alternates/LANDSCAPE_1200/9727_30_12_2026_18_16_24_1_31BGMKPSPROTEST1.JPG"
+      "url": "https://www.thehindu.com/news/national/karnataka/police-seeks-revocation-of-suspension-bjp-backs-him-over-devotional-song/article71877309.ece",
+      "image": "https://th-i.thgim.com/public/incoming/6q225q/article71877370.ece/alternates/LANDSCAPE_1200/5964_31_12_2026_20_34_52_1_BJPPROTESTATLAKSHMIPURAMSTATION.JPG"
     },
     {
       "id": "karnataka_16",
       "sector": "karnataka",
-      "title": "Fire in Hassan Institute of Medical Sciences’ cellar triggers panic",
-      "summary": "The cause of the fire was not yet clear. There had been no short circuit, and the gas cylinders in the canteen area were intact",
+      "title": "Vehicle inspector suspended for bid to burn woman alive in Kalaburagi",
+      "summary": "Police announce ₹25,000 reward for information leading to his arrest",
       "source": "The Hindu — Karnataka",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/fire-in-hassan-institute-of-medical-sciences-cellar-triggers-panic/article71875165.ece",
-      "image": "https://th-i.thgim.com/public/news/national/karnataka/jxy00j/article71875209.ece/alternates/LANDSCAPE_1200/HIMSfire.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/vehicle-inspector-suspended-for-bid-to-burn-woman-alive-in-kalaburagi/article71877089.ece",
+      "image": "https://th-i.thgim.com/public/incoming/ssy6vt/article71877405.ece/alternates/LANDSCAPE_1200/10258_31_12_2026_19_38_43_1_KLB_RTO_MANJUNATH_KORAVI_1.JPEG"
     },
     {
       "id": "karnataka_17",
       "sector": "karnataka",
-      "title": "Nagarhole tribals seek written explanation from Karnataka govt. over ‘missing’ National Park record",
-      "summary": "The tribals’ organisation also claimed that Virajpet MLA A.S. Ponnanna, who visited them on December 28, had acknowledged that the government did not possess the documents they were demanding",
+      "title": "Forest Dept. denies social media posts on fire in Bandipur, Nagarahole",
+      "summary": "Latest report from The Hindu — Karnataka: Forest Dept. denies social media posts on fire in Bandipur, Nagarahole.",
       "source": "The Hindu — Karnataka",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/nagarhole-tribals-seek-written-explanation-from-karnataka-govt-over-missing-national-park-record/article71873466.ece",
-      "image": "https://th-i.thgim.com/public/incoming/8rrkby/article71873611.ece/alternates/LANDSCAPE_1200/5964_30_12_2026_20_3_0_2_PONNANNAWITHPROTESTORS.JPEG"
+      "url": "https://www.thehindu.com/news/national/karnataka/forest-dept-denies-social-media-posts-on-fire-in-bandipur-nagarahole/article71876897.ece",
+      "image": ""
     },
     {
       "id": "karnataka_18",
       "sector": "karnataka",
-      "title": "Cannot afford a meal, medicines: Senior citizens, widows go months without social security pensions in Bengaluru",
-      "summary": "The increase in the income ceiling this year from ₹32,000 to ₹1.2 lakh was intended to bring more people under the social security pension schemes; however, beneficiaries say even those already covered are struggling to receive their payments.",
+      "title": "BJP stages protest in Belagavi against Minister Tangadagi over Vande Mataram",
+      "summary": "ABVP members also stage protest in Vijayapura and Bagalkot",
       "source": "The Hindu — Karnataka",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/cannot-afford-a-meal-medicines-senior-citizens-widows-go-months-without-social-security-pensions-in-bengaluru/article71873170.ece",
-      "image": "https://th-i.thgim.com/public/incoming/v5i3p4/article71873606.ece/alternates/LANDSCAPE_1200/NIMHANS-study-fGHPGL3CO3.3.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/bjp-stages-protest-in-belagavi-against-minister-tangadagi-over-vande-mataram/article71877061.ece",
+      "image": "https://th-i.thgim.com/public/incoming/wva0a9/article71877302.ece/alternates/LANDSCAPE_1200/9727_31_12_2026_18_53_25_1_01BGMBJPTANGADAGIPROTEST1.JPEG"
     },
     {
       "id": "business_19",
       "sector": "business",
-      "title": "Govt. expenditure on solar energy development rises while wind and hydro spends fall",
-      "summary": "Solar capacity added between April and November in the current fiscal until November 30 has increased while that of wind and hydropower has declined.",
+      "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
+      "summary": "New back-series data shows the Modi government’s second term saw the second-slowest growth despite the COVID-19 impact being smaller and the recovery being better than earlier estimated",
       "source": "The Hindu — Economy",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
-      "image": "",
+      "url": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
+      "image": "https://th-i.thgim.com/public/incoming/idou3f/article71876758.ece/alternates/LANDSCAPE_1200/PTI05_19_2026_000289B.jpg",
       "isPulse": true
     },
     {
       "id": "business_20",
       "sector": "business",
+      "title": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+      "summary": "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.",
+      "source": "The Hindu — Economy",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
+      "image": "https://th-i.thgim.com/public/incoming/mqyrw4/article71876617.ece/alternates/LANDSCAPE_1200/PO23_Petronet_2.jpg"
+    },
+    {
+      "id": "business_21",
+      "sector": "business",
       "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
       "summary": "This is unlike the investment commitments made by Canada, the EFTA nations, and New Zealand in their respective trade deals with India, under which India can suspend tariff concessions if the commitments are not met",
       "source": "The Hindu — Economy",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
       "image": "https://th-i.thgim.com/public/incoming/6vbslb/article71872990.ece/alternates/LANDSCAPE_1200/20261216084L.jpg"
     },
     {
-      "id": "business_21",
+      "id": "business_22",
       "sector": "business",
-      "title": "Centre sets up panel to review National Mineral Policy",
-      "summary": "The revised framework sought to enhance transparency, strengthen regulation and enforcement, promote balanced social and economic development, and encourage sustainable mining practices.",
+      "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+      "summary": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount",
       "source": "The Hindu — Economy",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece",
-      "image": "https://th-i.thgim.com/public/incoming/qrjsbm/article71872427.ece/alternates/LANDSCAPE_1200/2026-12-21T160721Z_1515497130_RC2ZAPAOYLKY_RTRMADP_3_INDIA-BLAST-MINE.JPG"
+      "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+      "image": "https://th-i.thgim.com/public/incoming/zbdzoa/article71876212.ece/alternates/LANDSCAPE_1200/iStock-2193126705.jpg"
     },
     {
-      "id": "business_22",
+      "id": "business_23",
       "sector": "business",
       "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
       "summary": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
@@ -251,29 +262,41 @@
       "image": "https://th-i.thgim.com/public/incoming/bj1mp/article71870454.ece/alternates/LANDSCAPE_1200/2026-12-18T132412Z_2006676163_RC2V80AVAAC5_RTRMADP_3_INDIA-ECONOMY-RATES-MINUTES.JPG"
     },
     {
-      "id": "business_23",
-      "sector": "business",
-      "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
-      "summary": "According to data presented to the committee by the Indian Bureau of Mines (IBM), twelve states cumulatively detected 62,960 cases of illegal mining in fiscal year 2025-26",
-      "source": "The Hindu — Economy",
-      "publishedAt": "29 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ise6vt/article71870016.ece/alternates/LANDSCAPE_1200/20261226185L.jpg"
-    },
-    {
       "id": "business_24",
       "sector": "business",
-      "title": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
-      "summary": "The Standing Committee on Finance also recommended that the tax department should review the current taxation of cryptos, and asked the government to prioritise investor protection",
+      "title": "Govt. expenditure on solar energy development rises while wind and hydro spends fall",
+      "summary": "Solar capacity added between April and November in the current fiscal until November 30 has increased while that of wind and hydropower has declined.",
       "source": "The Hindu — Economy",
-      "publishedAt": "29 Dec 2026",
+      "publishedAt": "30 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
-      "image": "https://th-i.thgim.com/public/business/g6coja/article71869146.ece/alternates/LANDSCAPE_1200/Crypto%20currencies.jpg"
+      "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
+      "image": ""
     },
     {
       "id": "tech_25",
+      "sector": "tech",
+      "title": "Australia's Woolworths reveals massive sales hit after cyberattack",
+      "summary": "The firm said a number of critical systems were now operational and that inventory management was \"progressively improving\".",
+      "source": "The Hindu — Technology",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/technology/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/article71876068.ece",
+      "image": "https://th-i.thgim.com/public/incoming/wunrni/article71876083.ece/alternates/LANDSCAPE_1200/2026-12-31T004132Z_1971989992_RC2T8PA94XWR_RTRMADP_3_WOOLWORTHS-GROUP-CYBER.JPG",
+      "isPulse": true
+    },
+    {
+      "id": "tech_26",
+      "sector": "tech",
+      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "summary": "On Tuesday, Alphabet unit Google said in a blog post that an attacker on December 24 and 25 stole software code from two of Google’s recently released AI models; Reuters could not establish whether the ​same actor was responsible for the intrusion at Google and the attempted...",
+      "source": "The Hindu — Technology",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+      "image": "https://th-i.thgim.com/public/incoming/c296cr/article71875713.ece/alternates/LANDSCAPE_1200/iStock-817486028%201.jpg"
+    },
+    {
+      "id": "tech_27",
       "sector": "tech",
       "title": "Zoho reports data breach, says customer passwords not exposed",
       "summary": "The notification added that “Data stored in applications remain unaffected”",
@@ -281,11 +304,10 @@
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
-      "image": "https://th-i.thgim.com/public/incoming/69vgo8/article71875446.ece/alternates/LANDSCAPE_1200/2025-05-01T103446Z_403336557_RC2TXU9E908X_RTRMADP_3_ZOHO-SEMICONDUCTOR.JPG",
-      "isPulse": true
+      "image": "https://th-i.thgim.com/public/incoming/69vgo8/article71875446.ece/alternates/LANDSCAPE_1200/2025-05-01T103446Z_403336557_RC2TXU9E908X_RTRMADP_3_ZOHO-SEMICONDUCTOR.JPG"
     },
     {
-      "id": "tech_26",
+      "id": "tech_28",
       "sector": "tech",
       "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
       "summary": "\"Some microscopic number of Anthropic coding examples is irrelevant,\" compared with the roughly 130 trillion tokens that are used to train Grok, the SpaceX and Tesla CEO wrote on X",
@@ -296,7 +318,7 @@
       "image": "https://th-i.thgim.com/public/incoming/v218ih/article71875166.ece/alternates/LANDSCAPE_1200/2026-12-11T234106Z_612188576_RC2Y5PA9KQKL_RTRMADP_3_PEOPLE-ELON-MUSK.JPG"
     },
     {
-      "id": "tech_27",
+      "id": "tech_29",
       "sector": "tech",
       "title": "Anthropic CEO says hack prevented, days after Google code stolen",
       "summary": "Dario Amodei said that his company Anthropic had blocked an attempted hack of its systems",
@@ -307,7 +329,7 @@
       "image": "https://th-i.thgim.com/public/incoming/e6y9z/article71875158.ece/alternates/LANDSCAPE_1200/2026-12-31T023544Z_1429638144_RC2CCPASTKTY_RTRMADP_3_USA-CYBER-ANTHROPIC.JPG"
     },
     {
-      "id": "tech_28",
+      "id": "tech_30",
       "sector": "tech",
       "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
       "summary": "Mustafa Suleyman also predicted a cyberattack on critical infrastructure and said a disaster would push world leaders to agree to a pause on AI development",
@@ -318,29 +340,18 @@
       "image": "https://th-i.thgim.com/public/incoming/umbwyc/article71875173.ece/alternates/LANDSCAPE_1200/2026-12-14T110008Z_1304374198_RC2C0PAYJVTW_RTRMADP_3_USA-CYBERSECURITY-AI.JPG"
     },
     {
-      "id": "tech_29",
-      "sector": "tech",
-      "title": "Crypto in 2026: From a $6.3 billion Binance hack to Bitcoin’s fall",
-      "summary": "From the largest crypto heist on record to AI advances affecting current cryptographic standards, 2026 was an eventful year in the crypto sector",
-      "source": "The Hindu — Technology",
-      "publishedAt": "31 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sci-tech/technology/crypto-in-2026-from-a-63-billion-binance-hack-to-bitcoins-fall/article71830017.ece",
-      "image": "https://th-i.thgim.com/public/incoming/adkam0/article71830014.ece/alternates/LANDSCAPE_1200/2026-12-17T140007Z_1655805485_RC271PAXS3R4_RTRMADP_3_FINTECH-CRYPTO-CRIME.JPG"
-    },
-    {
-      "id": "tech_30",
-      "sector": "tech",
-      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-      "summary": "Cryptographic algorithms make the digital economy possible by protecting users’ ‌data and authenticating servers and devices as they exchange information across the internet.",
-      "source": "The Hindu — Technology",
-      "publishedAt": "31 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/international/after-weeks-of-speculation-nsa-identifies-vulnerablecryptographic-algorithms/article71875218.ece",
-      "image": "https://th-i.thgim.com/public/incoming/df000/article71875233.ece/alternates/LANDSCAPE_1200/iStock-2160144459.jpg"
-    },
-    {
       "id": "science_31",
+      "sector": "science",
+      "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
+      "summary": "The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle...",
+      "source": "The Hindu — Science",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
+      "image": "https://th-i.thgim.com/public/incoming/gdfjno/article71875756.ece/alternates/LANDSCAPE_1200/9864_16-7-2018_17-11-24_1_NEUTRINO-4.JPG"
+    },
+    {
+      "id": "science_32",
       "sector": "science",
       "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
       "summary": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
@@ -351,7 +362,7 @@
       "image": "https://th-i.thgim.com/public/incoming/bdr3fm/article71872360.ece/alternates/LANDSCAPE_1200/20261230127L.jpg"
     },
     {
-      "id": "science_32",
+      "id": "science_33",
       "sector": "science",
       "title": "From Africa to Arunachal, local guardians rewrite rules for research",
       "summary": "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
@@ -362,7 +373,7 @@
       "image": "https://th-i.thgim.com/public/incoming/5v4ama/article71867264.ece/alternates/LANDSCAPE_1200/AFP_69YQ3W7.jpg"
     },
     {
-      "id": "science_33",
+      "id": "science_34",
       "sector": "science",
       "title": "In 2026, India’s space economy fell out of step with the space programme",
       "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
@@ -373,7 +384,7 @@
       "image": "https://th-i.thgim.com/public/incoming/wpmqs8/article71636100.ece/alternates/LANDSCAPE_1200/20261028225L.jpg"
     },
     {
-      "id": "science_34",
+      "id": "science_35",
       "sector": "science",
       "title": "How can some painful internal injuries be treated by ‘external’ sprays?",
       "summary": "Latest report from The Hindu — Science: How can some painful internal injuries be treated by ‘external’ sprays?.",
@@ -384,7 +395,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/90zev/article71867309.ece/alternates/LANDSCAPE_1200/Navy%20teal%20pain%20relief%20spray.png"
     },
     {
-      "id": "science_35",
+      "id": "science_36",
       "sector": "science",
       "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
       "summary": "The culprit was found to be a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source",
@@ -395,18 +406,62 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/g1pteb/article71867283.ece/alternates/LANDSCAPE_1200/dibakar-roy--8-qIgNi67A-unsplash.jpg"
     },
     {
-      "id": "science_36",
-      "sector": "science",
-      "title": "A rooftop sunbath opens a window into the secret life of light",
-      "summary": "The nature of light was one of the biggest puzzles of physics as scientists went back and forth between the wave and particle pictures before ending up with the wave-particle duality; now, scientists are playing with the quantum properties of photons in one of the frontiers of...",
-      "source": "The Hindu — Science",
-      "publishedAt": "28 Dec 2026",
+      "id": "sports_37",
+      "sector": "sports",
+      "title": "HIL: APL Pipers men and women exude confidence",
+      "summary": "Latest report from The Hindu — Sport: HIL: APL Pipers men and women exude confidence.",
+      "source": "The Hindu — Sport",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-      "image": "https://th-i.thgim.com/public/news/national/yqoflk/article71866088.ece/alternates/LANDSCAPE_1200/iStock-1296359207.jpg"
+      "url": "https://www.thehindu.com/sport/hockey/hil-apl-pipers-men-and-women-exude-confidence/article71877238.ece",
+      "image": "https://th-i.thgim.com/public/incoming/p7sxmc/article71877261.ece/alternates/LANDSCAPE_1200/TH11-SANTA-HIL_G00FE3BMO.3.jpg.jpg"
     },
     {
-      "id": "sports_37",
+      "id": "sports_38",
+      "sector": "sports",
+      "title": "Jockey Ashad Asbar succumbs to his injuries",
+      "summary": "Latest report from The Hindu — Sport: Jockey Ashad Asbar succumbs to his injuries.",
+      "source": "The Hindu — Sport",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/races/jockey-ashad-asbar-succumbs-to-his-injuries/article71877203.ece",
+      "image": "https://th-i.thgim.com/public/sport/c7nrvo/article71877211.ece/alternates/LANDSCAPE_1200/TH01ASBAR.jpg"
+    },
+    {
+      "id": "sports_39",
+      "sector": "sports",
+      "title": "Montalvo, Zuccaro, Pride’s Prince and The Milenium Force show out",
+      "summary": "Latest report from The Hindu — Sport: Montalvo, Zuccaro, Pride’s Prince and The Milenium Force show out.",
+      "source": "The Hindu — Sport",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/races/montalvo-zuccaro-prides-prince-and-the-milenium-force-show-out/article71876580.ece",
+      "image": ""
+    },
+    {
+      "id": "sports_40",
+      "sector": "sports",
+      "title": "Bengaluru track: Ruler Of Hearts, Zariya and The Archer impress",
+      "summary": "Latest report from The Hindu — Sport: Bengaluru track: Ruler Of Hearts, Zariya and The Archer impress.",
+      "source": "The Hindu — Sport",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/races/bengaluru-track-ruler-of-hearts-zariya-and-the-archer-impress/article71876567.ece",
+      "image": ""
+    },
+    {
+      "id": "sports_41",
+      "sector": "sports",
+      "title": "Newsmakers of 2026",
+      "summary": "The faces that defined 2026, from politics and protest to sport and cinema",
+      "source": "The Hindu — Sport",
+      "publishedAt": "31 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+      "image": "https://th-i.thgim.com/public/news/national/e94eue/article71871530.ece/alternates/LANDSCAPE_1200/neha%20pti%20pattinson%20ap%20huang%20reuters.png"
+    },
+    {
+      "id": "sports_42",
       "sector": "sports",
       "title": "New Zealand great Kane Williamson knighted for services to cricket",
       "summary": "He becomes “Sir” Kane Williamson in recognition of a career in which he became New Zealand's leading test run-scorer with 9,515 runs, including 33 centuries and 38 half-centuries",
@@ -417,203 +472,148 @@
       "image": "https://th-i.thgim.com/public/incoming/k81jja/article71875259.ece/alternates/LANDSCAPE_1200/New_Zealand_Williamson_Knighthood_Cricket_35441.jpg"
     },
     {
-      "id": "sports_38",
-      "sector": "sports",
-      "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
-      "summary": "Mandhana top-scored with 37 as India suffered a batting collapse in the series-deciding third T20I",
-      "source": "The Hindu — Sport",
-      "publishedAt": "31 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
-      "image": "https://th-i.thgim.com/public/incoming/74dps9/article71874176.ece/alternates/LANDSCAPE_1200/IMG_TH23SMRITI_NO.1_2_1_JUGVHFL6.jpg"
-    },
-    {
-      "id": "sports_39",
-      "sector": "sports",
-      "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
-      "summary": "After restricting India to an under-par 134 for 7, with Tumi Sekhukhune claiming 4/20 on a surface offering variable bounce, the hosts showed far greater intent with the bat",
-      "source": "The Hindu — Sport",
-      "publishedAt": "31 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
-      "image": "https://th-i.thgim.com/public/incoming/luzhtf/article71874163.ece/alternates/LANDSCAPE_1200/HazV7pqWkAABBQz.jpg"
-    },
-    {
-      "id": "sports_40",
-      "sector": "sports",
-      "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
-      "summary": "Latest report from The Hindu — Sport: When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi.",
-      "source": "The Hindu — Sport",
-      "publishedAt": "31 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
-      "image": "https://th-i.thgim.com/public/incoming/q9w7y9/article71874158.ece/alternates/LANDSCAPE_1200/agri10_27.jpg"
-    },
-    {
-      "id": "sports_41",
-      "sector": "sports",
-      "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
-      "summary": "The matches against Zimbabwe could be the last few outings on Indian soil for the champion batters; the three-game series will present an opportunity for stand-in skipper Shreyas to nail down a spot in the playing XI",
-      "source": "The Hindu — Sport",
-      "publishedAt": "31 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
-      "image": "https://th-i.thgim.com/public/incoming/x90gwo/article71874116.ece/alternates/LANDSCAPE_1200/VIS_1756.JPG"
-    },
-    {
-      "id": "sports_42",
-      "sector": "sports",
-      "title": "England mull batting order change after thrashing by South Africa",
-      "summary": "Fleming said he would consider moving Joe Root and Harry Brook up one spot as a temporary measure for the decider against South Africa that starts in Cape Town",
-      "source": "The Hindu — Sport",
-      "publishedAt": "30 Dec 2026",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/england-mull-batting-order-change-after-thrashing-by-south-africa/article71874010.ece",
-      "image": "https://th-i.thgim.com/public/incoming/jjvcop/article71874040.ece/alternates/LANDSCAPE_1200/South_Africa_England_Cricket_58713.jpg"
-    },
-    {
       "id": "culture_43",
       "sector": "culture",
-      "title": "Singer Anju Joseph on her journey, live shows and being candid about her mental health",
-      "summary": "Anju Joseph talks about her band, Anju Joseph Live, her stage shows and being open about her mental and emotional well-being on social media and public forums. She is set to release four original tracks in February",
+      "title": "‘Jumanji: Open World’ movie review: For a final throw of the CGI dice",
+      "summary": "Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan gamely keep the proceedings interesting even as the law of diminishing returns is aggressively in play",
       "source": "The Hindu — Entertainment",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/music/singer-anju-joseph-stage-shows-candid-mental-health-discussions/article71872345.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ql71u3/article71873775.ece/alternates/LANDSCAPE_1200/01tvm%20aj.jpg"
+      "url": "https://www.thehindu.com/entertainment/movies/jumanji-open-world-movie-review-for-a-final-throw-of-the-cgi-dice-dwanye-johnson-jack-black-kevin-hart/article71876533.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/7monzk/article71876706.ece/alternates/LANDSCAPE_1200/Dwayne%20Johnson%20and%20Karen%20Gillan%20%E2%80%98Jumanji%20Open%20World%E2%80%99%20"
     },
     {
       "id": "culture_44",
       "sector": "culture",
-      "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
-      "summary": "2026 was a drought year for Malayalam cinema with few decent titles to make a top 10 list. Yet, once in a while, the industry managed to throw up gems which will stand the test of time",
+      "title": "‘King’ makers issue public apology for controversial Durga Puja scene, confirm CBFC recertification",
+      "summary": "In a notice published in newspapers on Thursday the makers said they received several messages from viewers expressing concern over the sequence and had decided to delete it.",
       "source": "The Hindu — Entertainment",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/movies/zbag2q/article71868371.ece/alternates/LANDSCAPE_1200/Stills%20from%20%E2%80%98Bethlehem%20Kudumba%20Unit%E2%80%99%20and%20%E2%80%98Balan%20The%20Boy%E2%80%99%20"
+      "url": "https://www.thehindu.com/entertainment/movies/king-makers-issue-public-apology-for-controversial-durga-puja-scene-confirm-cbfc-recertification/article71875887.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/czwbv1/article71875902.ece/alternates/LANDSCAPE_1200/Shah%20Rukh%20Khan%20in%20the%20now-deleted%20scene%20from%20%E2%80%98King%E2%80%99"
     },
     {
       "id": "culture_45",
       "sector": "culture",
-      "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
-      "summary": "The exhibition, Egg Nest House Country Universe, features 14 artists and works that explore shelter versus entrapment through sculpture, paintings, photography, and installations",
+      "title": "The Best Anime of 2026",
+      "summary": "Between an embarrassment of new releases and a medium growing more adventurous by the season, 2026 gave otakus very little reason to look away. Here are the titles that made the strongest case for anime at its finest this year",
       "source": "The Hindu — Entertainment",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
-      "image": "https://th-i.thgim.com/public/incoming/dqq72f/article71872419.ece/alternates/LANDSCAPE_1200/IMG_9492.JPG"
+      "url": "https://www.thehindu.com/entertainment/movies/the-best-anime-of-2026-apothecary-diaries-jujutsu-kaisen-witch-hat-atelier-steel-ball-run-nippon-sangoku/article71867648.ece",
+      "image": "https://th-i.thgim.com/public/entertainment/movies/di7aja/article71876280.ece/alternates/LANDSCAPE_1200/Copy%20of%20G2%20Cover.jpg"
     },
     {
       "id": "culture_46",
       "sector": "culture",
-      "title": "Kim Seon-ho interview: On ‘Can This Love Be Translated?’ and all things romance",
-      "summary": "Following the release of ‘Can This Love Be Translated?,’ actor Kim Seon-ho reflects on what it takes to be a romantic lead, preparing to play a polyglot, and his chemistry with co-star Go Youn-jung",
+      "title": "C-Dramas of 2026: From ‘Pursuit of Jade’ to ‘The Early Spring’, the year India pressed play",
+      "summary": "A butcher’s daughter, a steamy workplace romance, and an emotional relationship trilogy that came to a conclusion; 2026 gave even the sceptics a C-drama to love",
       "source": "The Hindu — Entertainment",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/movies/kim-seon-ho-interview-can-this-love-be-translated-go-youn-jung-yoo-young-eun-netflix-kdrama/article70564852.ece",
-      "image": "https://th-i.thgim.com/public/life-and-style/56rujq/article70564867.ece/alternates/LANDSCAPE_1200/Romance_Can%20This%20Love%20Be%20Translated_still%202.jpg"
+      "url": "https://www.thehindu.com/entertainment/c-dramas-of-2026-top-c-dramas-the-pursuit-of-jade-the-early-spring-the-lament-of-autumn/article71871802.ece",
+      "image": "https://th-i.thgim.com/public/life-and-style/b2x8j3/article71871937.ece/alternates/LANDSCAPE_1200/FotoJet%201.jpg"
     },
     {
       "id": "culture_47",
       "sector": "culture",
-      "title": "Sahil Vasudeva brings an unconventional piano performance to Hyderabad",
-      "summary": "At the Piano Reimagined – Qinara concert, Sahil Vasudeva is set to showcase experimental piano compositions while offering a glimpse of his debut album",
+      "title": "Quiz | Easy like Sunday morning — All you need to know about weird wildlife",
+      "summary": "Latest report from The Hindu — Entertainment: Quiz | Easy like Sunday morning — All you need to know about weird wildlife.",
       "source": "The Hindu — Entertainment",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/music/sahil-vasudeva-brings-an-unconventional-piano-performance-to-hyderabad/article71867649.ece",
-      "image": "https://th-i.thgim.com/public/incoming/nn56mv/article71872587.ece/alternates/LANDSCAPE_1200/1%20sahil.jpg"
+      "url": "https://www.thehindu.com/entertainment/quiz-easy-like-sunday-morning-all-you-need-to-know-about-weird-wildlife/article71868421.ece",
+      "image": "https://th-i.thgim.com/public/society/l3sejm/article71876130.ece/alternates/LANDSCAPE_1200/GettyImages-1204652206.jpg"
     },
     {
       "id": "culture_48",
       "sector": "culture",
-      "title": "Srekala Bharath reimagines the margam through a spiritual narrative",
-      "summary": "The thematic production traced the journeys of Akka Mahadevi, Ramanujar and Raghavendrar at Kartik Fine Arts’ Annual Art Festival - 2026",
+      "title": "Best K-Dramas of 2026: ‘100 Days Of Deception,’ ‘Teach You A Lesson,’ ‘Make Me Tingle,’ and more",
+      "summary": "From period dramas and political thrillers holding their ground to messy romances and old-school action finding new fans, we round up the best K-Dramas of 2026 across genres (at least the ones streaming in India)",
       "source": "The Hindu — Entertainment",
-      "publishedAt": "30 Dec 2026",
+      "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/entertainment/dance/srekala-bharath-moksha-margam-bharatanatyam-review/article71864726.ece",
-      "image": "https://th-i.thgim.com/public/entertainment/music/gfqvvm/article71864762.ece/alternates/LANDSCAPE_1200/01fr_Moksha%20Margam%201.jpeg"
+      "url": "https://www.thehindu.com/entertainment/movies/best-k-dramas-2026-100-days-of-deception-jinyoung-teach-you-a-lesson-gong-yoo-song-hye-kyo-tantara-kdrama/article71875346.ece",
+      "image": "https://th-i.thgim.com/public/life-and-style/wco2uo/article71875313.ece/alternates/LANDSCAPE_1200/Best%20K-dramas%202026.jpg"
     },
     {
       "id": "ca_1",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Top 10 most-read articles of The Hindu in 2026",
-      "summary": "A concise roundup of The Hindu’s 10 most-read articles of 2026, from State elections to nationwide political shifts and CJP-led student protests",
+      "title": "Uniformed cops cannot sing devotional songs while on duty, says Karnataka Home Minister Priyank Kharge",
+      "summary": "Minister says police personnel interested in singing could do so in private but should not forget their professional responsibilities while in uniform",
       "keyFact": "Source desk: The Hindu — National (31 Dec 2026). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/top-10-most-read-articles-of-the-hindu-in-2026/article71844566.ece",
-      "image": "https://th-i.thgim.com/public/news/national/h3o4y8/article71845081.ece/alternates/LANDSCAPE_1200/image%2018.jpeg"
+      "url": "https://www.thehindu.com/news/national/karnataka/uniformed-cops-cannot-sing-devotional-songs-while-on-duty-says-karnataka-home-minister-priyank-kharge/article71876198.ece",
+      "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-karnataka/q6s550/article71871082.ece/alternates/LANDSCAPE_1200/Three-FIRs-fileGNRH0DSIE.3.jpg.jpg"
     },
     {
       "id": "ca_2",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
-      "summary": "According to an official notification, retired Supreme Court judge Satish Chandra Sharma will be the chairperson of the panel, which will have CEC Gyanesh Kumar as its ex-officio member",
-      "keyFact": "Source desk: The Hindu — National (31 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — National · Current Affairs",
+      "title": "Policeman seeks revocation of suspension; BJP backs him over devotional song",
+      "summary": "Latest report from The Hindu — Karnataka: Policeman seeks revocation of suspension; BJP backs him over devotional song.",
+      "keyFact": "Source desk: The Hindu — Karnataka (31 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — Karnataka · Current Affairs",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
-      "image": "https://th-i.thgim.com/public/incoming/lzrmrz/article71875669.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000266B.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/police-seeks-revocation-of-suspension-bjp-backs-him-over-devotional-song/article71877309.ece",
+      "image": "https://th-i.thgim.com/public/incoming/6q225q/article71877370.ece/alternates/LANDSCAPE_1200/5964_31_12_2026_20_34_52_1_BJPPROTESTATLAKSHMIPURAMSTATION.JPG"
     },
     {
       "id": "ca_3",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
-      "summary": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
-      "keyFact": "Source desk: The Hindu — National (31 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — National · Current Affairs",
+      "title": "Forest Dept. denies social media posts on fire in Bandipur, Nagarahole",
+      "summary": "Latest report from The Hindu — Karnataka: Forest Dept. denies social media posts on fire in Bandipur, Nagarahole.",
+      "keyFact": "Source desk: The Hindu — Karnataka (31 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — Karnataka · Current Affairs",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
-      "image": "https://th-i.thgim.com/public/incoming/8bu78/article71875337.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/forest-dept-denies-social-media-posts-on-fire-in-bandipur-nagarahole/article71876897.ece",
+      "image": ""
     },
     {
       "id": "ca_4",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Students of Yalagudige village school in Chikkamagaluru experience flight journey as part of study trip",
-      "summary": "The trip was supported by the Rotary and Round Table organisations of Chikkamagaluru, Ashakirana School for Blind Children, J.P. Krishnegowda, Sundara Bharatha Trust, Bengaluru, and Koushik, former vice-president of Aldur Gram Panchayat",
-      "keyFact": "Source desk: The Hindu — Karnataka (31 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — Karnataka · Current Affairs",
+      "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
+      "summary": "New back-series data shows the Modi government’s second term saw the second-slowest growth despite the COVID-19 impact being smaller and the recovery being better than earlier estimated",
+      "keyFact": "Source desk: The Hindu — Economy (31 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — Economy · Current Affairs",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/students-of-yalagudige-village-school-in-chikkamagaluru-experience-flight-journey-as-part-of-study-trip/article71875310.ece",
-      "image": "https://th-i.thgim.com/public/incoming/z22xyw/article71875345.ece/alternates/LANDSCAPE_1200/9911_31_12_2026_9_55_59_4_TRIP_PHOTOS_4_FLIGHT.JPEG"
+      "url": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
+      "image": "https://th-i.thgim.com/public/incoming/idou3f/article71876758.ece/alternates/LANDSCAPE_1200/PTI05_19_2026_000289B.jpg"
     },
     {
       "id": "ca_5",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
-      "summary": "They see a conspiracy to hand over public schools to corporates",
-      "keyFact": "Source desk: The Hindu — Karnataka (31 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — Karnataka · Current Affairs",
+      "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+      "summary": "This is unlike the investment commitments made by Canada, the EFTA nations, and New Zealand in their respective trade deals with India, under which India can suspend tariff concessions if the commitments are not met",
+      "keyFact": "Source desk: The Hindu — Economy (31 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — Economy · Current Affairs",
       "publishedAt": "31 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/parents-stage-protest-against-school-closure-under-kps-magnet-scheme-in-hubballi/article71872821.ece",
-      "image": "https://th-i.thgim.com/public/incoming/aayztm/article71873773.ece/alternates/LANDSCAPE_1200/9727_30_12_2026_18_16_24_1_31BGMKPSPROTEST1.JPG"
+      "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+      "image": "https://th-i.thgim.com/public/incoming/6vbslb/article71872990.ece/alternates/LANDSCAPE_1200/20261216084L.jpg"
     },
     {
       "id": "ca_6",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Fire in Hassan Institute of Medical Sciences’ cellar triggers panic",
-      "summary": "The cause of the fire was not yet clear. There had been no short circuit, and the gas cylinders in the canteen area were intact",
-      "keyFact": "Source desk: The Hindu — Karnataka (31 Dec 2026). Review policy, governance, or state implications.",
-      "source": "The Hindu — Karnataka · Current Affairs",
-      "publishedAt": "31 Dec 2026",
+      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+      "summary": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
+      "keyFact": "Source desk: The Hindu — Economy (30 Dec 2026). Review policy, governance, or state implications.",
+      "source": "The Hindu — Economy · Current Affairs",
+      "publishedAt": "30 Dec 2026",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/fire-in-hassan-institute-of-medical-sciences-cellar-triggers-panic/article71875165.ece",
-      "image": "https://th-i.thgim.com/public/news/national/karnataka/jxy00j/article71875209.ece/alternates/LANDSCAPE_1200/HIMSfire.jpg"
+      "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+      "image": "https://th-i.thgim.com/public/incoming/bj1mp/article71870454.ece/alternates/LANDSCAPE_1200/2026-12-18T132412Z_2006676163_RC2V80AVAAC5_RTRMADP_3_INDIA-ECONOMY-RATES-MINUTES.JPG"
     }
   ]
 }
