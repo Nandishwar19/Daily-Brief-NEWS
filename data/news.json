@@ -1,36 +1,47 @@
 {
-  "updated_at_ist": "01 Jan 2027, 10:21 PM IST",
-  "edition_slot": "10:00 PM IST Night Edition",
-  "edition_date": "Friday, 01 January 2027",
+  "updated_at_ist": "02 Jan 2027, 04:20 AM IST",
+  "edition_slot": "6:00 AM IST · Morning + Overnight Edition",
+  "edition_date": "Saturday, 02 January 2027",
   "articles": [
     {
       "id": "world_1",
       "sector": "world",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "source": "BBC World",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
       "isLead": true,
       "isPulse": true
     },
     {
       "id": "world_2",
       "sector": "world",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "source": "BBC World",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg"
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png"
     },
     {
       "id": "world_3",
       "sector": "world",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "source": "BBC World",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
+    },
+    {
+      "id": "world_4",
+      "sector": "world",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "source": "BBC World",
       "publishedAt": "01 Jan 2027",
@@ -39,7 +50,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
     },
     {
-      "id": "world_4",
+      "id": "world_5",
       "sector": "world",
       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
@@ -50,7 +61,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg"
     },
     {
-      "id": "world_5",
+      "id": "world_6",
+      "sector": "world",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "source": "BBC World",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg"
+    },
+    {
+      "id": "world_7",
       "sector": "world",
       "title": "In pictures: World rings in new year with spectacular celebrations",
       "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
@@ -61,108 +83,185 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "world_6",
+      "id": "world_8",
       "sector": "world",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
       "source": "BBC World",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "india_7",
-      "sector": "india",
-      "title": "Officer passing orders using AI is responsible for legality, consequences: HC",
-      "summary": "Latest report from The Hindu — National: Officer passing orders using AI is responsible for legality, consequences: HC.",
-      "source": "The Hindu — National",
-      "publishedAt": "01 Jan 2027",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
-      "image": "https://th-i.thgim.com/public/incoming/34os73/article71881331.ece/alternates/LANDSCAPE_1200/Election-petitiGUAGV43TT.3.jpg.jpg",
-      "isPulse": true
-    },
-    {
-      "id": "india_8",
-      "sector": "india",
-      "title": "Seven people burnt alive as container lorry crushes two cars in Sri Sathya Sai district of Andhra Pradesh",
-      "summary": "The container lorry reportedly entered the highway from the wrong direction before ramming the cars and a bike; the victims were returning after Sabarimala pilgrimage; five of them belonged to Karimnagar in Telangana",
-      "source": "The Hindu — National",
-      "publishedAt": "01 Jan 2027",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-people-burnt-alive-as-container-lorry-crushes-two-cars-in-sri-sathya-sai-district-of-andhra-pradesh/article71880250.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ltby8e/article71880808.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2017.10.20.jpeg"
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg"
     },
     {
       "id": "india_9",
       "sector": "india",
-      "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
-      "summary": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
+      "title": "Karnataka gets new Chief Justice",
+      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
       "source": "The Hindu — National",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
-      "image": "https://th-i.thgim.com/public/incoming/44plky/article71881299.ece/alternates/LANDSCAPE_1200/20270101449L.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+      "image": "",
+      "isPulse": true
     },
     {
       "id": "india_10",
       "sector": "india",
-      "title": "Storm water drainage masterplan commissioned for CURE",
-      "summary": "Latest report from The Hindu — National: Storm water drainage masterplan commissioned for CURE.",
+      "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+      "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
       "source": "The Hindu — National",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/storm-water-drainage-masterplan-commissioned-for-cure/article71880917.ece",
-      "image": "https://th-i.thgim.com/public/incoming/68goo1/article71881296.ece/alternates/LANDSCAPE_1200/16hyngg_NALA%20Works%20%2003.jpg"
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+      "image": ""
     },
     {
       "id": "india_11",
       "sector": "india",
-      "title": "Rahul Gandhi‘s tough line on allies raises Ekla Chalo question but the party’s poll performance calls for caution",
-      "summary": "Former Rajasthan Chief Minister Ashok Gehlot added to the speculation on Thursday, arguing for a two-party system",
+      "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+      "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
       "source": "The Hindu — National",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/rahul-gandhis-tough-line-on-allies-raises-ekla-chalo-question-but-the-partys-poll-performance-calls-for-caution/article71880175.ece",
-      "image": "https://th-i.thgim.com/public/incoming/rxlsml/article71880245.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000293B.jpg"
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
+      "image": "https://th-i.thgim.com/public/incoming/pex8t2/article71881527.ece/alternates/LANDSCAPE_1200/MEDICINE_BOXES_AND_DRUG_WAREHOUSE_04.jpg"
     },
     {
       "id": "india_12",
       "sector": "india",
-      "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
-      "summary": "BJP leader and former MLA Udaybhan Karwariya calls for a deadline to end reservation, triggering criticism from the Opposition amid protests against UGC equity regulations",
+      "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+      "summary": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
       "source": "The Hindu — National",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/ugc-equity-rules-reservation-debates-gain-momentum-in-up-as-assembly-election-approaches/article71880526.ece",
-      "image": "https://th-i.thgim.com/public/incoming/v08l2c/article71881255.ece/alternates/LANDSCAPE_1200/TH10-A-LakshmanGFFG7VPPH.3.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
+      "image": ""
     },
     {
-      "id": "karnataka_13",
-      "sector": "karnataka",
-      "title": "Praja Seva in Belagavi: Minister asks officers to resolve public issues swiftly",
-      "summary": "Latest report from The Hindu — Karnataka: Praja Seva in Belagavi: Minister asks officers to resolve public issues swiftly.",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "01 Jan 2027",
+      "id": "india_13",
+      "sector": "india",
+      "title": "U.P. government forms panel to probe alleged irregularities in TGT-PGT exam",
+      "summary": "Aspirants of Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continued protest in Prayagraj alleging irregularities in the examination held between December 15-24",
+      "source": "The Hindu — National",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/praja-seva-in-belagavi-minister-asks-officers-to-resolve-public-issues-swiftly/article71880741.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ixnfu6/article71881223.ece/alternates/LANDSCAPE_1200/9727_1_1_2027_19_34_8_1_02BGMSJPRAJASEVE1.JPG",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-government-forms-panel-to-probe-alleged-irregularities-in-tgt-pgt-exam/article71881172.ece",
+      "image": "https://th-i.thgim.com/public/incoming/flh5nn/article71881525.ece/alternates/LANDSCAPE_1200/20270101748L.jpg"
+    },
+    {
+      "id": "india_14",
+      "sector": "india",
+      "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+      "summary": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
+      "source": "The Hindu — National",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+      "image": "https://th-i.thgim.com/public/incoming/213nz8/article71881523.ece/alternates/LANDSCAPE_1200/3col_with_2col_G7MGM561B.3.jpg.jpg"
+    },
+    {
+      "id": "india_15",
+      "sector": "india",
+      "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+      "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+      "source": "The Hindu — National",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+      "image": "https://th-i.thgim.com/public/incoming/vf9c1b/article71881522.ece/alternates/LANDSCAPE_1200/20270101186L.jpg"
+    },
+    {
+      "id": "india_16",
+      "sector": "india",
+      "title": "Two teenagers drown during New Year sea outing in Kollam",
+      "summary": "Latest report from The Hindu — National: Two teenagers drown during New Year sea outing in Kollam.",
+      "source": "The Hindu — National",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece",
+      "image": ""
+    },
+    {
+      "id": "karnataka_17",
+      "sector": "karnataka",
+      "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+      "summary": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+      "image": "https://th-i.thgim.com/public/incoming/jvwxeh/article71881490.ece/alternates/LANDSCAPE_1200/IMG-20270101-WA0034.JPG",
       "isPulse": true
     },
     {
-      "id": "karnataka_14",
+      "id": "karnataka_18",
       "sector": "karnataka",
-      "title": "Karnataka government will act against private finance companies that harass farmers: Minister",
-      "summary": "Latest report from The Hindu — Karnataka: Karnataka government will act against private finance companies that harass farmers: Minister.",
+      "title": "Civic body clears over 10 tonnes of waste in CBD after New Year celebrations",
+      "summary": "A special cleanliness drive was undertaken between 2.30 a.m. and 7 a.m. on Friday across major roads, including Church Street, Brigade Road, M.G. Road and Residency Road",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/civic-body-clears-over-10-tonnes-of-waste-in-cbd-after-new-year-celebrations/article71880502.ece",
+      "image": "https://th-i.thgim.com/public/incoming/ti65yz/article71881487.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2018.34.36.jpeg"
+    },
+    {
+      "id": "karnataka_19",
+      "sector": "karnataka",
+      "title": "Bengaluru’s Koramangala records unprecedented 3.5 lakh footfall on New Year’s Eve",
+      "summary": "The 4th B Cross Road and connecting roads in Koramangala, which are home to over 25 pubs, began witnessing large crowds as early as 7 p.m., while the police had anticipated the gathering to begin after 9 p.m.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/cities/bangalore/bengalurus-koramangala-records-unprecedented-35-lakh-footfall-on-new-years-eve/article71881340.ece",
+      "image": "https://th-i.thgim.com/public/incoming/uzjk1k/article71881373.ece/alternates/LANDSCAPE_1200/ALL_7630.jpeg"
+    },
+    {
+      "id": "karnataka_20",
+      "sector": "karnataka",
+      "title": "Karnataka Lokayukta issues notice to former Bengaluru West City Corporation Joint Commissioner",
+      "summary": "The notice follows allegations made by M.S.N. Babu against Lokayukta B.S. Patil while speaking to a Kannada news channel on Thursday.",
       "source": "The Hindu — Karnataka",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
-      "image": "https://th-i.thgim.com/public/incoming/xex4bp/article71881202.ece/alternates/LANDSCAPE_1200/9727_1_1_2027_19_34_8_1_02BGMSJPRAJASEVE1.JPG"
+      "url": "https://www.thehindu.com/news/cities/bangalore/lokayukta-issues-notice-to-former-west-corporation-joint-commissioner/article71881425.ece",
+      "image": "https://th-i.thgim.com/public/incoming/7zv0d3/article71881433.ece/alternates/LANDSCAPE_1200/IMG_IMG_Karnataka_Lokayu_2_1_D8EPDBED.jpg"
     },
     {
-      "id": "karnataka_15",
+      "id": "karnataka_21",
+      "sector": "karnataka",
+      "title": "‘Nadeyuva Doni’ premiere show in Hubballi on January 2",
+      "summary": "The premiere show of Kannada film ‘Nadeyuva Doni’, shot mostly in Belagavi district and a village in Maharashtra will be held in Hubballi on January 2",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/nadeyuva-doni-premiere-show-in-hubballi-on-january-2/article71880455.ece",
+      "image": ""
+    },
+    {
+      "id": "karnataka_22",
+      "sector": "karnataka",
+      "title": "Three killed, two injured in road accidents following New Year celebrations in Bengaluru",
+      "summary": "The accidents involved two-wheelers and were reported in Devanahalli and South Bengaluru",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/cities/bangalore/three-killed-two-injured-in-road-accidents-following-new-year-celebrations-in-bengaluru/article71881380.ece",
+      "image": "https://th-i.thgim.com/public/incoming/a8n9wv/article71881412.ece/alternates/LANDSCAPE_1200/Accident%20stock.jpeg"
+    },
+    {
+      "id": "karnataka_23",
+      "sector": "karnataka",
+      "title": "Liquor sales revenue rises nearly 10% on NYE compared to previous year in Karnataka",
+      "summary": "Excise Department says the overall turnover was ₹639.99 crore from December 29–31, 2026, up 9.17% compared to ₹586.21 crore during the same period in 2025.",
+      "source": "The Hindu — Karnataka",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/news/national/karnataka/liquor-sales-revenue-rises-nearly-10-on-nye-compared-to-previous-year/article71880982.ece",
+      "image": "https://th-i.thgim.com/public/incoming/xqejt/article71881407.ece/alternates/LANDSCAPE_1200/IMG_iStock-2215916311.jp_2_1_2FFSM8O5.jpg"
+    },
+    {
+      "id": "karnataka_24",
       "sector": "karnataka",
       "title": "Partnership scales up volunteer network for youth mental health",
       "summary": "Mind and Matter expands preventive mental well-being programmes across Karnataka, Tamil Nadu, and Sikkim, reaching nearly 99,000 people in 2026.",
@@ -170,43 +269,10 @@
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
       "url": "https://www.thehindu.com/news/national/karnataka/partnership-scales-up-volunteer-network-for-youth-mental-health/article71881038.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4k6476/article71881120.ece/alternates/LANDSCAPE_1200/IMG_vbk-stock-WORKFROMHO_2_1_P88M0VQ9.jpg"
+      "image": "https://th-i.thgim.com/public/incoming/23fcgi/article71881395.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-29%20at%2014.03.36.JPEG"
     },
     {
-      "id": "karnataka_16",
-      "sector": "karnataka",
-      "title": "To mark golden jubilee, Bangalore Development Authority gets new logo",
-      "summary": "The new identity is inspired by the landmark Kempegowda towers. The Authority said that its renewed focus is on faster execution of infrastructure projects, transparent governance, and environmentally sustainable urban growth.",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "01 Jan 2027",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/cities/bangalore/to-mark-golden-jubilee-bangalore-development-authority-gets-new-logo/article71881056.ece",
-      "image": "https://th-i.thgim.com/public/incoming/8njmhy/article71881100.ece/alternates/LANDSCAPE_1200/_DSC5992.JPG"
-    },
-    {
-      "id": "karnataka_17",
-      "sector": "karnataka",
-      "title": "Bidar ZP CEO launches ‘Nammuralle Dudiyona Baa’ campaign at Mandakanalli",
-      "summary": "Eligible rural households can earn up to ₹66,850 annually through 175 days of wage employment",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "01 Jan 2027",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/bidar-zp-ceo-launches-nammuralle-dudiyona-baa-campaign-at-mandakanalli/article71880636.ece",
-      "image": "https://th-i.thgim.com/public/incoming/c7wvk9/article71881086.ece/alternates/LANDSCAPE_1200/10258_1_1_2027_19_23_55_1_KLB_VB_G_RAM_G_LAUNCH_1.JPEG"
-    },
-    {
-      "id": "karnataka_18",
-      "sector": "karnataka",
-      "title": "Centre approves four-lane highway construction of Ballari-Moka; ₹1,489.76 crore sanctioned for 23.87-km stretch on NH-167",
-      "summary": "The Union government has approved the construction of a four-lane highway between Ballari and Moka on National Highway 167 in Karnataka at an estimated cost of ₹1,489.76 crore, says Union Minister for Parliamentary Affairs Pralhad Joshi",
-      "source": "The Hindu — Karnataka",
-      "publishedAt": "01 Jan 2027",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-four-lane-highway-construction-of-ballari-moka-148976-crore-sanctioned-for-2387-km-stretch-on-nh-167/article71880818.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4g0hsa/article71881067.ece/alternates/LANDSCAPE_1200/20261223121L.jpg"
-    },
-    {
-      "id": "business_19",
+      "id": "business_25",
       "sector": "business",
       "title": "NMDC iron ore output rose 19.5% to 44 MT upto Q3",
       "summary": "“We remain focused on strengthening evacuation efficiencies to match our robust production momentum,” CMD Amitava Mukherjee said.",
@@ -218,7 +284,7 @@
       "isPulse": true
     },
     {
-      "id": "business_20",
+      "id": "business_26",
       "sector": "business",
       "title": "India's forex kitty jumps $1.56 bn to $702.43 bn",
       "summary": "The reserves touched an all-time high of $785.706 billion during the week ended September 4, 2026",
@@ -229,7 +295,7 @@
       "image": "https://th-i.thgim.com/public/incoming/z9gtg1/article71878928.ece/alternates/LANDSCAPE_1200/2027-01-01T030310Z_567237854_RC2V80AHE8SO_RTRMADP_3_INDIA-CENBANK-RATES.JPG"
     },
     {
-      "id": "business_21",
+      "id": "business_27",
       "sector": "business",
       "title": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
       "summary": "While some tax experts said that revenue from imports outpacing domestic revenue was a concern, others said that domestic revenue itself showcases economic strength",
@@ -240,7 +306,7 @@
       "image": "https://th-i.thgim.com/public/incoming/n7tvdi/article71879463.ece/alternates/LANDSCAPE_1200/iStock-2256615351.jpg"
     },
     {
-      "id": "business_22",
+      "id": "business_28",
       "sector": "business",
       "title": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
       "summary": "In addition to the improved security features, the new ₹10 and ₹20 banknotes will be slightly thicker for improved durability",
@@ -251,7 +317,7 @@
       "image": "https://th-i.thgim.com/public/incoming/th0dyv/article71879925.ece/alternates/LANDSCAPE_1200/2024-06-20T094608Z_1738812319_RC2VW7AH8CLF_RTRMADP_3_INDIA-MARKETS-RUPEE.JPG"
     },
     {
-      "id": "business_23",
+      "id": "business_29",
       "sector": "business",
       "title": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
       "summary": "This is the second straight monthly reduction, with rates being cut by ₹23.5 a litre on December 1, 2026.",
@@ -262,7 +328,7 @@
       "image": "https://th-i.thgim.com/public/incoming/gvqlnz/article71878916.ece/alternates/LANDSCAPE_1200/IMG_AVIATION_TURBINE_FUE_2_1_BSA292VG.jpg"
     },
     {
-      "id": "business_24",
+      "id": "business_30",
       "sector": "business",
       "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
       "summary": "A key highlight is the revamped customer liability framework under the Responsible Business Conduct Third Amendment Directions, 2026",
@@ -273,7 +339,29 @@
       "image": "https://th-i.thgim.com/public/incoming/zfusli/article71877869.ece/alternates/LANDSCAPE_1200/2026-10-13T041541Z_773111364_RC242OA7V668_RTRMADP_3_INDIA-CENBANK-RUPEE.JPG"
     },
     {
-      "id": "tech_25",
+      "id": "business_31",
+      "sector": "business",
+      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
+      "summary": "India had about 1.8 crore D-PNG connection households until October 31, 2026",
+      "source": "The Hindu — Economy",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
+      "image": "https://th-i.thgim.com/public/incoming/lcjfea/article71879239.ece/alternates/LANDSCAPE_1200/HY16-SPOTLIGHT_GF8FS34MD.3.jpg.jpg"
+    },
+    {
+      "id": "business_32",
+      "sector": "business",
+      "title": "Modi’s first term saw lowest average growth since 1999, new government data show",
+      "summary": "New back-series data shows the Modi government’s second term saw the second-slowest growth despite the COVID-19 impact being smaller and the recovery being better than earlier estimated",
+      "source": "The Hindu — Economy",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/business/Economy/modis-first-term-saw-lowest-average-growth-since-1999-new-government-data-shows/article71876584.ece",
+      "image": "https://th-i.thgim.com/public/incoming/idou3f/article71876758.ece/alternates/LANDSCAPE_1200/PTI05_19_2026_000289B.jpg"
+    },
+    {
+      "id": "tech_33",
       "sector": "tech",
       "title": "Parliamentary committee asks govt. to consider new law for women’s online safety",
       "summary": "Cybercrimes impacting women and children are presently addressed through different laws, resulting in procedural delays and enforcement gaps",
@@ -285,7 +373,7 @@
       "isPulse": true
     },
     {
-      "id": "tech_26",
+      "id": "tech_34",
       "sector": "tech",
       "title": "Why is the government seeking citizens’ inputs on online safety? | Explained",
       "summary": "The paper seeks wider deliberation on whether to have a dedicated statutory framework given the rapid evolution of online harms arising from both the conduct of individual offenders and the design of digital services",
@@ -296,7 +384,7 @@
       "image": "https://th-i.thgim.com/public/news/national/g81f63/article71879392.ece/alternates/LANDSCAPE_1200/Onlinesafety.jpg"
     },
     {
-      "id": "tech_27",
+      "id": "tech_35",
       "sector": "tech",
       "title": "How SIM-binding will change the way India messages",
       "summary": "The government says that the move is aimed at reducing online scams where cybercriminals register into a messaging app using a phone number, discard the SIM and continue to operate it from elsewhere",
@@ -307,7 +395,7 @@
       "image": "https://th-i.thgim.com/public/incoming/85cjr3/article71813222.ece/alternates/LANDSCAPE_1200/Social_Media_Parent_Tips_01044.jpg"
     },
     {
-      "id": "tech_28",
+      "id": "tech_36",
       "sector": "tech",
       "title": "‘SIM-binding’ rules: How does it impact WhatsApp, other messaging apps",
       "summary": "SIM-binding rules have been part of the discussion for much of 2025 with platforms like WhatsApp resisting the move",
@@ -318,7 +406,7 @@
       "image": "https://th-i.thgim.com/public/incoming/nwhcuy/article71786323.ece/alternates/LANDSCAPE_1200/image%2010.jpeg"
     },
     {
-      "id": "tech_29",
+      "id": "tech_37",
       "sector": "tech",
       "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
       "summary": "Anthropic’s CTO, Rahul Patil, apologised for the company’s handling of ​the incidents and ‌delays in informing users",
@@ -329,7 +417,7 @@
       "image": "https://th-i.thgim.com/public/incoming/5sm8r9/article71879430.ece/alternates/LANDSCAPE_1200/2025-09-25T223814Z_474966659_RC29ZGADRRK3_RTRMADP_3_ANTHROPIC-AI-COPYRIGHT-SETTLEMENT.JPG"
     },
     {
-      "id": "tech_30",
+      "id": "tech_38",
       "sector": "tech",
       "title": "AI dreams take stage at CES exhibit but fears lurk in background",
       "summary": "This year will be dominated by AI, with manufacturers from around the world touting the technology's extraordinary promise against the background of growing questions over whether AI is more a danger than help",
@@ -340,7 +428,29 @@
       "image": "https://th-i.thgim.com/public/incoming/aas90s/article71878915.ece/alternates/LANDSCAPE_1200/2026-12-30T153556Z_1093961372_RC25PNAHQ3IE_RTRMADP_3_ITALY-CYBERSECURITY.JPG"
     },
     {
-      "id": "science_31",
+      "id": "tech_39",
+      "sector": "tech",
+      "title": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
+      "summary": "The scandal led to a $5 billion fine against the company, imposed in 2019 by the Federal Trade Commission, the U.S. consumer protection agency",
+      "source": "The Hindu — Technology",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/technology/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal/article71878905.ece",
+      "image": "https://th-i.thgim.com/public/incoming/vyeogr/article71878910.ece/alternates/LANDSCAPE_1200/2026-12-30T112403Z_660368923_RC28DLAUJ8H8_RTRMADP_3_ITALY-META-PLATFORMS-FINE.JPG"
+    },
+    {
+      "id": "tech_40",
+      "sector": "tech",
+      "title": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
+      "summary": "The exploit, if successfully developed, could be delivered to phones ⁠via compromised websites and would not require any downloads or clicks, the researchers ⁠said",
+      "source": "The Hindu — Technology",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/technology/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-researchers-say/article71878919.ece",
+      "image": "https://th-i.thgim.com/public/incoming/avr4ao/article71878921.ece/alternates/LANDSCAPE_1200/2026-12-31T075033Z_64310719_RC2VIPAPOHH8_RTRMADP_3_ALPHABET-HACK-AI.JPG"
+    },
+    {
+      "id": "science_41",
       "sector": "science",
       "title": "ISRO invites proposals to study data from XPoSat mission",
       "summary": "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
@@ -351,7 +461,7 @@
       "image": "https://th-i.thgim.com/public/incoming/22zih7/article71879641.ece/alternates/LANDSCAPE_1200/20231231071L.jpg"
     },
     {
-      "id": "science_32",
+      "id": "science_42",
       "sector": "science",
       "title": "First usable electricity from nuclear energy",
       "summary": "Seventy five years ago, on December 20, 1951, usable electricity was produced for the first time from nuclear energy. The Experimental Breeder Reactor-I (EBR-I) that made it happen, however, wasn’t built for this purpose. A.S.Ganesh tells you what the EBR-I was built for and how...",
@@ -362,7 +472,7 @@
       "image": "https://th-i.thgim.com/public/incoming/8h3emu/article71799180.ece/alternates/LANDSCAPE_1200/20istb%20EBR1%20four%20bulbs.jpg"
     },
     {
-      "id": "science_33",
+      "id": "science_43",
       "sector": "science",
       "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
       "summary": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars. The long communication delays further complicate the task of...",
@@ -373,7 +483,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/p2q185/article71861493.ece/alternates/LANDSCAPE_1200/Valhalla_crater_on_Callisto.jpg"
     },
     {
-      "id": "science_34",
+      "id": "science_44",
       "sector": "science",
       "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
       "summary": "The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle...",
@@ -384,7 +494,7 @@
       "image": "https://th-i.thgim.com/public/incoming/gdfjno/article71875756.ece/alternates/LANDSCAPE_1200/9864_16-7-2018_17-11-24_1_NEUTRINO-4.JPG"
     },
     {
-      "id": "science_35",
+      "id": "science_45",
       "sector": "science",
       "title": "What can hospitals teach artificial intelligence?",
       "summary": "A new, U.S.-based study demonstrated the capability of an AI model in identifying diseased individuals from CT and MRI scans, while preserving patient privacy. In India, where there is a wealth of information in government hospitals, with the right safeguards, the possibilities...",
@@ -395,7 +505,7 @@
       "image": "https://th-i.thgim.com/public/incoming/toj7gm/article71875503.ece/alternates/LANDSCAPE_1200/IMG_iStock-1298315191_2_1_7HBG0CEV.jpg"
     },
     {
-      "id": "science_36",
+      "id": "science_46",
       "sector": "science",
       "title": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
       "summary": "India's space economy is now around $9 billion and “no disruptions are happening”, the Minister said in Parliament",
@@ -406,40 +516,73 @@
       "image": "https://th-i.thgim.com/public/incoming/bdr3fm/article71872360.ece/alternates/LANDSCAPE_1200/20261230127L.jpg"
     },
     {
-      "id": "sports_37",
+      "id": "science_47",
+      "sector": "science",
+      "title": "From Africa to Arunachal, local guardians rewrite rules for research",
+      "summary": "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
+      "source": "The Hindu — Science",
+      "publishedAt": "29 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
+      "image": "https://th-i.thgim.com/public/incoming/5v4ama/article71867264.ece/alternates/LANDSCAPE_1200/AFP_69YQ3W7.jpg"
+    },
+    {
+      "id": "science_48",
+      "sector": "science",
+      "title": "In 2026, India’s space economy fell out of step with the space programme",
+      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that even if the space economy grows, it is no more the case that the space programme advances as well",
+      "source": "The Hindu — Science",
+      "publishedAt": "29 Dec 2026",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+      "image": "https://th-i.thgim.com/public/incoming/wpmqs8/article71636100.ece/alternates/LANDSCAPE_1200/20261028225L.jpg"
+    },
+    {
+      "id": "sports_49",
       "sector": "sports",
-      "title": "Hazare Trophy: Powerhouses run into giant-killers in last eight",
-      "summary": "Latest report from The Hindu — Sport: Hazare Trophy: Powerhouses run into giant-killers in last eight.",
+      "title": "Woman bites cop as husband tries to breach Eden Gardens security to reach Kohli; couple booked",
+      "summary": "The incident occurred as Indian cricketers alighted from their team bus for a practice session for the India-Zimbabwe one-day international match scheduled on January 3",
+      "source": "The Hindu — Sport",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/cricket/woman-bites-cop-as-husband-tries-to-breach-eden-gardens-security-to-reach-kohli-couple-booked/article71881454.ece",
+      "image": "https://th-i.thgim.com/public/incoming/7gip2k/article71881515.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_000438B.jpg"
+    },
+    {
+      "id": "sports_50",
+      "sector": "sports",
+      "title": "Sports Ministry invites IPL stakeholders for brainstorming session on Jan 13",
+      "summary": "The meeting, to be held at the Sports Authority of India headquarters in New Delhi, will be chaired by Sports Minister Mansukh Mandaviya",
+      "source": "The Hindu — Sport",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/cricket/sports-ministry-invites-ipl-stakeholders-for-brainstorming-session-on-jan-13/article71881456.ece",
+      "image": "https://th-i.thgim.com/public/incoming/yrxc2q/article71881495.ece/alternates/LANDSCAPE_1200/NKV-TataIPL.JPG"
+    },
+    {
+      "id": "sports_51",
+      "sector": "sports",
+      "title": "Alcaraz, Rybakina eye more success as new tennis season begins in Australia",
+      "summary": "The new tennis campaign gets under way with the mixed-teams United Cup in Perth and Sydney, headlined by American world number fours Ben Shelton and Coco Gauff",
       "source": "The Hindu — Sport",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/powerhouses-run-into-giant-killers-in-last-eight/article71881320.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4tkm06/article71881329.ece/alternates/LANDSCAPE_1200/_DSC0082.JPG"
+      "url": "https://www.thehindu.com/sport/tennis/alcaraz-rybakina-eye-more-success-as-new-tennis-season-begins-in-australia/article71881418.ece",
+      "image": "https://th-i.thgim.com/public/incoming/e5mh5o/article71881448.ece/alternates/LANDSCAPE_1200/2026-12-13T023950Z_868125781_UP1EMCD07ED10_RTRMADP_3_TENNIS-EXHIBITION-ALCARAZ-WILLIAMS.JPG"
     },
     {
-      "id": "sports_38",
+      "id": "sports_52",
       "sector": "sports",
-      "title": "Will try to play more freely, next goal is to make the Candidates: Pranav",
-      "summary": "Latest report from The Hindu — Sport: Will try to play more freely, next goal is to make the Candidates: Pranav.",
+      "title": "Man Utd face stiff Brighton test as Liverpool eye second spot",
+      "summary": "Inspired by a rejuvenated Marcus Rashford, United have beaten Nottingham Forest and Sunderland over the festive period",
       "source": "The Hindu — Sport",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/will-try-to-play-more-freely-next-goal-is-to-make-the-candidates-pranav/article71881326.ece",
-      "image": "https://th-i.thgim.com/public/incoming/848jni/article71881339.ece/alternates/LANDSCAPE_1200/TH02%20PRANAV.jpg"
+      "url": "https://www.thehindu.com/sport/football/man-utd-face-stiff-brighton-test-as-liverpool-eye-second-spot/article71881420.ece",
+      "image": "https://th-i.thgim.com/public/incoming/qa0nvm/article71881446.ece/alternates/LANDSCAPE_1200/Britain_Premier_League_Soccer_27837.jpg"
     },
     {
-      "id": "sports_39",
-      "sector": "sports",
-      "title": "Cue Sports: Alok Kumar steps away from the baize",
-      "summary": "Latest report from The Hindu — Sport: Cue Sports: Alok Kumar steps away from the baize.",
-      "source": "The Hindu — Sport",
-      "publishedAt": "01 Jan 2027",
-      "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cue-sports-alok-kumar-steps-away-from-the-baize/article71881152.ece",
-      "image": "https://th-i.thgim.com/public/sport/jndylj/article71881154.ece/alternates/LANDSCAPE_1200/TH02ALOK.jpg"
-    },
-    {
-      "id": "sports_40",
+      "id": "sports_53",
       "sector": "sports",
       "title": "India vs Zimbabwe ODIs: Kanitkar downplays Shreyas’ ‘vulnerability’ against short-pitched deliveries",
       "summary": "The interim batting coach also lauds the massive impact that Kohli and Rohit have on the up and coming crop of batters",
@@ -450,29 +593,51 @@
       "image": "https://th-i.thgim.com/public/incoming/xlwvpo/article71880910.ece/alternates/LANDSCAPE_1200/India_Zimbabwe_Cricket_4_689.jpg"
     },
     {
-      "id": "sports_41",
+      "id": "sports_54",
       "sector": "sports",
-      "title": "Hazare Trophy: Vidarbha eyeing an encore, says coach Ghani",
-      "summary": "He is glad the law of averages caught up with the team in the league stage itself, in a narrow one-run loss to Andhra",
+      "title": "Laura the ‘Wolfie’ back in the hunt",
+      "summary": "Latest report from The Hindu — Sport: Laura the ‘Wolfie’ back in the hunt.",
       "source": "The Hindu — Sport",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-vidarbha-eyeing-an-encore-says-coach-ghani/article71880880.ece",
-      "image": "https://th-i.thgim.com/public/incoming/m482ry/article71880866.ece/alternates/LANDSCAPE_1200/NH02UsmanGhaniseqn.JPG"
+      "url": "https://www.thehindu.com/sport/laura-the-wolfie-back-in-the-hunt/article71881437.ece",
+      "image": "https://th-i.thgim.com/public/incoming/x7gzuf/article71881442.ece/alternates/LANDSCAPE_1200/Laura.jpg"
     },
     {
-      "id": "sports_42",
+      "id": "sports_55",
       "sector": "sports",
-      "title": "Sergeant King wins feature event",
-      "summary": "Latest report from The Hindu — Sport: Sergeant King wins feature event.",
+      "title": "Hazare Trophy: Powerhouses run into giant-killers in last eight",
+      "summary": "Latest report from The Hindu — Sport: Hazare Trophy: Powerhouses run into giant-killers in last eight.",
       "source": "The Hindu — Sport",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/sport/races/sergeant-king-wins-feature-event/article71880530.ece",
-      "image": ""
+      "url": "https://www.thehindu.com/sport/powerhouses-run-into-giant-killers-in-last-eight/article71881320.ece",
+      "image": "https://th-i.thgim.com/public/incoming/4tkm06/article71881329.ece/alternates/LANDSCAPE_1200/_DSC0082.JPG"
     },
     {
-      "id": "culture_43",
+      "id": "sports_56",
+      "sector": "sports",
+      "title": "Will try to play more freely, next goal is to make the Candidates: Pranav",
+      "summary": "Latest report from The Hindu — Sport: Will try to play more freely, next goal is to make the Candidates: Pranav.",
+      "source": "The Hindu — Sport",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/sport/will-try-to-play-more-freely-next-goal-is-to-make-the-candidates-pranav/article71881326.ece",
+      "image": "https://th-i.thgim.com/public/incoming/848jni/article71881339.ece/alternates/LANDSCAPE_1200/TH02%20PRANAV.jpg"
+    },
+    {
+      "id": "culture_57",
+      "sector": "culture",
+      "title": "Sangita Kalanidhi conferred on veena exponent Jayanthi Kumaresh",
+      "summary": "Jayanthi Kumaresh announces launch of Saraswathi Veena Research Grant, jointly with the Music Academy",
+      "source": "The Hindu — Entertainment",
+      "publishedAt": "02 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/entertainment/music/sangita-kalanidhi-conferred-on-veena-exponent-jayanthi-kumaresh/article71881130.ece",
+      "image": "https://th-i.thgim.com/public/incoming/kxvev2/article71881482.ece/alternates/LANDSCAPE_1200/SADAS_VELANKANNI%20RAJ.JPG"
+    },
+    {
+      "id": "culture_58",
       "sector": "culture",
       "title": "Telugu cinema in 2027: ‘Varanasi’, ‘Spirit’, ‘Dragon’ and other releases to look out for",
       "summary": "From tentpole films starring Mahesh Babu, Prabhas and Jr NTR to fresh genre bets, here’s what Telugu cinema has in store",
@@ -483,7 +648,7 @@
       "image": "https://th-i.thgim.com/public/incoming/ye0vuf/article71872317.ece/alternates/LANDSCAPE_1200/Varanasi.jpeg"
     },
     {
-      "id": "culture_44",
+      "id": "culture_59",
       "sector": "culture",
       "title": "‘Mysaa’ movie review: An undercooked action saga that milks a worn-out formula",
       "summary": "Rashmika Mandanna struggles to salvage an aimless film that has little freshness to offer",
@@ -494,7 +659,7 @@
       "image": "https://th-i.thgim.com/public/incoming/odllo/article71876249.ece/alternates/LANDSCAPE_1200/Mysaa%20PLAIN.jpg.jpeg"
     },
     {
-      "id": "culture_45",
+      "id": "culture_60",
       "sector": "culture",
       "title": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
       "summary": "The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, but the niggling question of whether another adaptation is strictly necessary remains",
@@ -505,7 +670,7 @@
       "image": "https://th-i.thgim.com/public/entertainment/movies/96bq1e/article71858701.ece/alternates/LANDSCAPE_1200/Dominic%20McLaughlin%20in%20%E2%80%98Harry%20Potter%20and%20the%20Philosopher%E2%80%99s%20Stone%E2%80%99"
     },
     {
-      "id": "culture_46",
+      "id": "culture_61",
       "sector": "culture",
       "title": "‘12 12 12’ series review: Anthony Mackie hunts Jamie Dornan in convoluted heist thriller",
       "summary": "The three-timeline approach with a dizzying amount of back and forth makes this thriller not so much of a guilty pleasure as a trigonometry problem",
@@ -516,7 +681,7 @@
       "image": "https://th-i.thgim.com/public/entertainment/movies/h4b8yt/article71880050.ece/alternates/LANDSCAPE_1200/121212_Photo_010802.jpg.photo_modal_show_home_large.jpg"
     },
     {
-      "id": "culture_47",
+      "id": "culture_62",
       "sector": "culture",
       "title": "Margazhi Unsung by Sahanas promotes a diverse, inclusive stage in Chennai",
       "summary": "Margazhi Unsung festival presented by Sahanas – Art your way, will bring more than 20 performers from Carnatic and Hindustani music, devotional singing, instrumental genres and Bharatanatyam on January 3",
@@ -527,7 +692,7 @@
       "image": "https://th-i.thgim.com/public/news/national/karnataka/auonkf/article71876455.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-31%20at%204.30.05%20PM.jpeg"
     },
     {
-      "id": "culture_48",
+      "id": "culture_63",
       "sector": "culture",
       "title": "The Best Anime of 2026",
       "summary": "Between an embarrassment of new releases and a medium growing more adventurous by the season, 2026 gave otakus very little reason to look away. Here are the titles that made the strongest case for anime at its finest this year",
@@ -538,82 +703,93 @@
       "image": "https://th-i.thgim.com/public/entertainment/movies/di7aja/article71876280.ece/alternates/LANDSCAPE_1200/Copy%20of%20G2%20Cover.jpg"
     },
     {
+      "id": "culture_64",
+      "sector": "culture",
+      "title": "Singer-songwriter Arjun Dev on following his musical dreams and his latest single ‘Minsaara kaadhal’",
+      "summary": "Arjun Dev talks about quitting a corporate job for music, his love for songwriting and his latest single, ‘Minsaara kaadhal’",
+      "source": "The Hindu — Entertainment",
+      "publishedAt": "01 Jan 2027",
+      "readTime": "2 min read",
+      "url": "https://www.thehindu.com/entertainment/music/singer-songwriter-arjun-dev-on-following-his-musical-dreams-and-his-latest-single-minsaara-kaadhal/article71868591.ece",
+      "image": "https://th-i.thgim.com/public/incoming/6235m5/article71872432.ece/alternates/LANDSCAPE_1200/A3.jpg"
+    },
+    {
       "id": "ca_1",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
-      "summary": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
-      "keyFact": "Source desk: The Hindu — National (01 Jan 2027). Review policy, governance, or state implications.",
+      "title": "Karnataka gets new Chief Justice",
+      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+      "keyFact": "Source desk: The Hindu — National (02 Jan 2027). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
-      "image": "https://th-i.thgim.com/public/incoming/44plky/article71881299.ece/alternates/LANDSCAPE_1200/20270101449L.jpg"
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+      "image": ""
     },
     {
       "id": "ca_2",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Storm water drainage masterplan commissioned for CURE",
-      "summary": "Latest report from The Hindu — National: Storm water drainage masterplan commissioned for CURE.",
-      "keyFact": "Source desk: The Hindu — National (01 Jan 2027). Review policy, governance, or state implications.",
+      "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+      "summary": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
+      "keyFact": "Source desk: The Hindu — National (02 Jan 2027). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/storm-water-drainage-masterplan-commissioned-for-cure/article71880917.ece",
-      "image": "https://th-i.thgim.com/public/incoming/68goo1/article71881296.ece/alternates/LANDSCAPE_1200/16hyngg_NALA%20Works%20%2003.jpg"
+      "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+      "image": "https://th-i.thgim.com/public/incoming/213nz8/article71881523.ece/alternates/LANDSCAPE_1200/3col_with_2col_G7MGM561B.3.jpg.jpg"
     },
     {
       "id": "ca_3",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
-      "summary": "BJP leader and former MLA Udaybhan Karwariya calls for a deadline to end reservation, triggering criticism from the Opposition amid protests against UGC equity regulations",
-      "keyFact": "Source desk: The Hindu — National (01 Jan 2027). Review policy, governance, or state implications.",
+      "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+      "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+      "keyFact": "Source desk: The Hindu — National (02 Jan 2027). Review policy, governance, or state implications.",
       "source": "The Hindu — National · Current Affairs",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/ugc-equity-rules-reservation-debates-gain-momentum-in-up-as-assembly-election-approaches/article71880526.ece",
-      "image": "https://th-i.thgim.com/public/incoming/v08l2c/article71881255.ece/alternates/LANDSCAPE_1200/TH10-A-LakshmanGFFG7VPPH.3.jpg.jpg"
+      "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+      "image": "https://th-i.thgim.com/public/incoming/vf9c1b/article71881522.ece/alternates/LANDSCAPE_1200/20270101186L.jpg"
     },
     {
       "id": "ca_4",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Praja Seva in Belagavi: Minister asks officers to resolve public issues swiftly",
-      "summary": "Latest report from The Hindu — Karnataka: Praja Seva in Belagavi: Minister asks officers to resolve public issues swiftly.",
-      "keyFact": "Source desk: The Hindu — Karnataka (01 Jan 2027). Review policy, governance, or state implications.",
+      "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+      "summary": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
+      "keyFact": "Source desk: The Hindu — Karnataka (02 Jan 2027). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/praja-seva-in-belagavi-minister-asks-officers-to-resolve-public-issues-swiftly/article71880741.ece",
-      "image": "https://th-i.thgim.com/public/incoming/ixnfu6/article71881223.ece/alternates/LANDSCAPE_1200/9727_1_1_2027_19_34_8_1_02BGMSJPRAJASEVE1.JPG"
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
+      "image": "https://th-i.thgim.com/public/incoming/jvwxeh/article71881490.ece/alternates/LANDSCAPE_1200/IMG-20270101-WA0034.JPG"
     },
     {
       "id": "ca_5",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Karnataka government will act against private finance companies that harass farmers: Minister",
-      "summary": "Latest report from The Hindu — Karnataka: Karnataka government will act against private finance companies that harass farmers: Minister.",
-      "keyFact": "Source desk: The Hindu — Karnataka (01 Jan 2027). Review policy, governance, or state implications.",
+      "title": "Bengaluru’s Koramangala records unprecedented 3.5 lakh footfall on New Year’s Eve",
+      "summary": "The 4th B Cross Road and connecting roads in Koramangala, which are home to over 25 pubs, began witnessing large crowds as early as 7 p.m., while the police had anticipated the gathering to begin after 9 p.m.",
+      "keyFact": "Source desk: The Hindu — Karnataka (02 Jan 2027). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
-      "publishedAt": "01 Jan 2027",
+      "publishedAt": "02 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
-      "image": "https://th-i.thgim.com/public/incoming/xex4bp/article71881202.ece/alternates/LANDSCAPE_1200/9727_1_1_2027_19_34_8_1_02BGMSJPRAJASEVE1.JPG"
+      "url": "https://www.thehindu.com/news/cities/bangalore/bengalurus-koramangala-records-unprecedented-35-lakh-footfall-on-new-years-eve/article71881340.ece",
+      "image": "https://th-i.thgim.com/public/incoming/uzjk1k/article71881373.ece/alternates/LANDSCAPE_1200/ALL_7630.jpeg"
     },
     {
       "id": "ca_6",
       "sector": "current_affairs",
       "isCurrentAffairs": true,
-      "title": "Partnership scales up volunteer network for youth mental health",
-      "summary": "Mind and Matter expands preventive mental well-being programmes across Karnataka, Tamil Nadu, and Sikkim, reaching nearly 99,000 people in 2026.",
+      "title": "Karnataka Lokayukta issues notice to former Bengaluru West City Corporation Joint Commissioner",
+      "summary": "The notice follows allegations made by M.S.N. Babu against Lokayukta B.S. Patil while speaking to a Kannada news channel on Thursday.",
       "keyFact": "Source desk: The Hindu — Karnataka (01 Jan 2027). Review policy, governance, or state implications.",
       "source": "The Hindu — Karnataka · Current Affairs",
       "publishedAt": "01 Jan 2027",
       "readTime": "2 min read",
-      "url": "https://www.thehindu.com/news/national/karnataka/partnership-scales-up-volunteer-network-for-youth-mental-health/article71881038.ece",
-      "image": "https://th-i.thgim.com/public/incoming/4k6476/article71881120.ece/alternates/LANDSCAPE_1200/IMG_vbk-stock-WORKFROMHO_2_1_P88M0VQ9.jpg"
+      "url": "https://www.thehindu.com/news/cities/bangalore/lokayukta-issues-notice-to-former-west-corporation-joint-commissioner/article71881425.ece",
+      "image": "https://th-i.thgim.com/public/incoming/7zv0d3/article71881433.ece/alternates/LANDSCAPE_1200/IMG_IMG_Karnataka_Lokayu_2_1_D8EPDBED.jpg"
     }
   ]
 }
